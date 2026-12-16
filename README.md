@@ -7,14 +7,14 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
 ## Qué hace
 
 - **Ruleta de categorías**: cada pregunta empieza girando una ruleta que elige la categoría (misma mecánica que [ruleta-estudio](https://github.com/franvigna/ruleta-estudio)).
-- **Modo supervivencia**: como en la fiesta, una respuesta mal y *¡a la pileta!* El puntaje es la racha.
+- **Modo supervivencia** (siempre con opciones): una respuesta mal y *¡a la pileta!* El puntaje es la cantidad de respuestas correctas seguidas.
 - **Partida de 10**: 10 preguntas al azar. Respuesta **escrita** correcta = **3 pts**, con **opciones** = **1 pt**. Se elige antes de responder; si escribís y le errás, son 0 pts.
 - **Corrección automática tolerante**: no distingue tildes, mayúsculas ni artículos, acepta variantes ("Bolívar" / "Simón Bolívar") y errores de tipeo chicos. Los números tienen que ser exactos, y si lo escrito se parece más a una opción incorrecta, cuenta como error.
 - **Dos rankings compartidos** en la home:
   - **Top supervivencia**: la mayor cantidad de respuestas correctas seguidas.
   - **Top 10 preguntas**: el mayor puntaje en una partida de 10 (máximo 30).
 
-  Los intentos son ilimitados: sirve para practicar. El ranking es informativo: cada equipo elige sus representantes mirando el top.
+  Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo: cada equipo elige sus representantes mirando el top.
 - **480 preguntas** en 8 categorías: Historia, Geografía, Ciencia y Naturaleza, Arte y Literatura, Deportes, Entretenimiento, Argentina y Latam, Tecnología. Al practicar se priorizan las preguntas que todavía no viste.
 
 ## Reglas del concurso (referencia)
@@ -51,18 +51,20 @@ npm run build            # tests + bundle de producción + sharepoint/solution/p
 1. Subí `sharepoint/solution/preguntas-cultura-general.sppkg` al App Catalog del sitio (`/sites/CircoStudia/AppCatalog`). Si ya había una versión, reemplazala. En el diálogo de implementación tildá **"Poner esta solución a disposición de todos los sitios"** y tocá **Implementar**.
 2. Si no tildaste esa opción: en CircoStudia, *⚙ → Agregar una aplicación →* **preguntas-cultura-general-client-side-solution**.
 3. Editá una página del sitio, recargala (Ctrl+F5), tocá **+** y buscá **Trivia**. El web part **Trivia Cultura General (CircoFest)** está en el grupo *Avanzado*. Conviene ponerlo en una sección de una columna. Publicá la página.
-4. **Abrí la página vos primero** (como propietario del sitio): el web part crea solo la lista **TriviaIntentos** con sus columnas. Si la abre primero alguien sin permiso para crear listas, puede jugar, pero se le avisa que no se guarda nada.
+4. **Abrí la página vos primero** (como propietario del sitio): el web part crea solo la lista **TriviaRanking** con sus columnas. Si la abre primero alguien sin permiso para crear listas, puede jugar, pero se le avisa que no se guarda nada.
 5. Los miembros del sitio necesitan permiso de **Colaborar** (agregar elementos) en la lista.
 
 ### Propiedades del web part
 
 | Propiedad | Default | Para qué |
 |---|---|---|
-| Lista de SharePoint | `TriviaIntentos` | Dónde se guardan las partidas |
+| Lista de SharePoint | `TriviaRanking` | Dónde se guarda el mejor resultado de cada persona |
 
-## Lista `TriviaIntentos`
+## Lista `TriviaRanking`
 
-Una fila por partida terminada: `Title` (nombre), `JugadorLogin`, `Equipo`, `Modo` (`Partida20` = partida de 10, nombre histórico / `Supervivencia`), `Puntaje`, `Racha`, `AciertosEscritos`, `AciertosOpciones`, `Errores`, `DuracionSeg` y `Detalle`. `Detalle` es un JSON con cada respuesta (`id`, `categoria`, `modo`, `correcta`, `puntos`), del que salen las estadísticas por categoría.
+**Una fila por persona.** Columnas: `Title` (nombre), `JugadorLogin`, `Equipo`, `MejorPuntaje`, `IntentosPartida`, `FechaMejorPuntaje`, `MejorRacha`, `IntentosSupervivencia` y `FechaMejorRacha`.
+
+Al terminar una partida, la app busca la fila de la persona (o la crea), suma el intento y **reescribe `MejorPuntaje` o `MejorRacha` solo si lo superó**. Si empata, no lo reescribe, así se conserva la fecha original, que sirve de desempate: a igual marca gana quien la logró primero.
 
 ## Agregar o corregir preguntas
 

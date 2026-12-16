@@ -13,8 +13,9 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 
 - **Dos modos**: *Supervivencia* (hasta el primer error, igual que el concurso) y *Partida de 10* (3 pts escrita, 1 pt con opciones, máximo 30). Empezó siendo de 20 y la bajaste a 10. Las partidas viejas de 20 quedan fuera del ranking para que los puntajes sean comparables. En la lista se siguen guardando con `Modo = Partida20` (nombre histórico) para no romper la columna.
 - **Se elige antes de responder**: "Escribir" (3 o 0 pts) o "Ver opciones" (1 o 0). Si escribís y le errás, no hay segunda oportunidad (lo elegiste vos).
-- En **supervivencia** también se pueden pedir opciones. Una respuesta correcta con opciones suma a la racha. ¿Querés que en supervivencia solo valgan las escritas, como en la fiesta?
-- **Ranking de la home**: mejor resultado por persona (no por intento). Desempate: mejor puntaje → más aciertos escritos → quien lo logró primero. Muestra el top 10 y tu posición si quedaste más abajo.
+- En **supervivencia**: **Decidido: supervivencia es siempre con opciones.** Después de girar la ruleta aparecen directo las 4 opciones (teclas 1–4).
+- **Ranking de la home**: un registro por persona con su mejor resultado. Los intentos son ilimitados, y el mejor puntaje (o la mejor racha) se reescribe solo si se supera. Desempate: quien logró la marca primero. Muestra el top 10 y tu posición si quedaste más abajo.
+- Al terminar, la pantalla de resultado avisa si fue **récord personal** o cuál sigue siendo tu mejor marca.
 - **"Abandonar" una partida no la guarda**, para que no ensucie el ranking. ¿Querés que en supervivencia cuente como caída?
 - **Preguntas no vistas primero**: se recuerdan por navegador (localStorage). Cuando viste casi todo el banco, se reinicia.
 - La **ruleta** gira en ~3,2 s (la de ruleta-estudio tarda 5,2 s) para que la partida no se haga eterna. Con *reduced motion* gira en 0,7 s.
@@ -28,8 +29,8 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 ## Decisiones técnicas
 
 - **SPFx 1.24.2** (la última), React 18, Heft, PnPjs v4.
-- **Lista `TriviaIntentos`**: en la v1.0.0.0 la creaba el paquete al instalarse (feature framework), pero el web part no aparecía en el cuadro de herramientas. El registro del web part viaja en la misma feature que la lista, así que si falla la creación de la lista no se registra el web part. **Desde la v1.0.0.1** el paquete no trae la lista: la crea el propio web part (PnPjs) la primera vez que lo abre alguien con permiso para crear listas (el propietario del sitio). Además `skipFeatureDeployment: true`, para que se pueda poner a disposición de todos los sitios sin el paso "Agregar una aplicación".
-- El **detalle de cada partida** se guarda como JSON en una columna de texto multilínea (de ahí salen las estadísticas por categoría). Para cientos de partidas alcanza. Se leen las últimas 5000 en una sola consulta (el umbral de vista de SharePoint), que alcanza de sobra para el concurso.
+- **Lista `TriviaRanking`** (desde la v1.0.0.3): **una fila por persona** con `MejorPuntaje`, `MejorRacha`, intentos y fechas. Reemplaza a `TriviaIntentos` (una fila por partida). Esa lista vieja quedó sin uso: **la podés borrar del sitio**. La crea el propio web part (PnPjs) la primera vez que lo abre alguien con permiso para crear listas. El paquete no la provisiona: en la v1.0.0.0 eso impedía que el web part apareciera en el cuadro de herramientas. Además `skipFeatureDeployment: true`.
+- Puede pasar que una misma persona termine dos partidas en el mismo segundo y una pise a la otra. Para el uso real es despreciable.
 - **Banco de preguntas** en `content/*.json` (fuente de verdad). Un script lo valida y genera `src/content/banco.generado.ts`, que es lo que se empaqueta. El archivo generado se versiona para que el build no dependa del paso previo.
 - **Tests del dominio con vitest** en `tests/`, fuera del pipeline de heft/jest de SPFx, para no mezclar toolchains.
 - `supportedHosts`: solo SharePoint (web part y página completa). Saqué Teams para no complicar el deploy.
@@ -51,7 +52,7 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 
 ## Verificación hecha
 
-- `npm run build` pasa: valida el contenido, corre los 24 tests (vitest), hace el build de producción con heft y genera `sharepoint/solution/preguntas-cultura-general.sppkg`.
+- `npm run build` pasa: valida el contenido, corre los 30 tests (vitest), hace el build de producción con heft y genera `sharepoint/solution/preguntas-cultura-general.sppkg`.
 - Tests de la UI en jsdom: una partida completa de supervivencia y otra de 10 con opciones, guardado y ranking.
 - Test del banco real: las 480 preguntas aceptan todas sus variantes y rechazan sus 3 distractores con el corrector.
 - **No probado todavía en SharePoint real** (no tengo acceso al tenant). Hay que verificar en el sitio: que se instale el paquete, que se cree la lista y que se lea y escriba en ella.

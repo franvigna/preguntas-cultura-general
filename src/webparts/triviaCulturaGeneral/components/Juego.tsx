@@ -21,7 +21,7 @@ export interface JuegoProps {
   categorias: readonly Categoria[];
   preguntas: readonly Pregunta[];
   vistas: ReadonlySet<string>;
-  alTerminar(estado: EstadoPartida, duracionSeg: number): void;
+  alTerminar(estado: EstadoPartida): void;
   alSalir(): void;
 }
 
@@ -56,7 +56,6 @@ export function Juego(props: JuegoProps): JSX.Element {
   const [opciones, setOpciones] = React.useState<string[]>([]);
   const [texto, setTexto] = React.useState('');
   const [feedback, setFeedback] = React.useState<Feedback | null>(null);
-  const inicio = React.useRef(Date.now());
   const refInput = React.useRef<HTMLInputElement>(null);
   const refSiguiente = React.useRef<HTMLButtonElement>(null);
 
@@ -87,10 +86,16 @@ export function Juego(props: JuegoProps): JSX.Element {
       window.setTimeout(() => {
         setPregunta(p);
         setTexto('');
-        setFase('elegir');
+        // Supervivencia: siempre con opciones. Partida de 10: se elige escribir u opciones.
+        if (modo === 'Supervivencia' && p) {
+          setOpciones(armarOpciones(p, rng));
+          setFase('opciones');
+        } else {
+          setFase('elegir');
+        }
       }, 650);
     },
-    [giro, ids, preguntas, estado.usadas, vistas],
+    [giro, ids, preguntas, estado.usadas, vistas, modo],
   );
 
   const responder = (modoResp: ModoRespuesta, dada: string): void => {
@@ -105,7 +110,7 @@ export function Juego(props: JuegoProps): JSX.Element {
 
   const siguiente = (): void => {
     if (estado.terminada) {
-      alTerminar(estado, Math.round((Date.now() - inicio.current) / 1000));
+      alTerminar(estado);
       return;
     }
     setPregunta(null);

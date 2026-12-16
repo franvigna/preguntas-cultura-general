@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
 import * as React from 'react';
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, beforeAll, describe, expect, it } from 'vitest';
 import { CATEGORIAS, PREGUNTAS } from '../src/content/banco.generado';
-import { IntentosEnMemoria } from '../src/infra/intentos-repo';
+import { RankingEnMemoria } from '../src/infra/ranking-repo';
 import TriviaApp from '../src/webparts/triviaCulturaGeneral/components/TriviaApp';
 
 beforeAll(() => {
@@ -20,7 +20,7 @@ afterEach(() => {
 
 const usuario = { login: 'ana@circo.com', nombre: 'Ana' };
 
-function montar(repo = new IntentosEnMemoria()) {
+function montar(repo = new RankingEnMemoria()) {
   render(<TriviaApp repo={repo} usuario={usuario} categorias={CATEGORIAS} preguntas={PREGUNTAS} />);
   return repo;
 }
@@ -30,26 +30,33 @@ async function elegirEquipo(nombre: string) {
   fireEvent.click(screen.getByRole('button', { name: 'Guardar' }));
 }
 
+function opcionesVisibles(): HTMLElement[] {
+  return screen.queryAllByRole('button').filter((b) => /^\d /.test(b.textContent ?? ''));
+}
+
 async function girarHastaPregunta() {
   fireEvent.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
   await screen.findByRole('button', { name: /Escribir respuesta/ }, { timeout: 4000 });
 }
 
 describe('flujo completo de la UI', () => {
-  it('supervivencia: una respuesta mal termina la partida y se guarda', async () => {
+  it('supervivencia: va directo a las opciones y una mal termina la partida', async () => {
     const repo = montar();
     await elegirEquipo('Equipo Test');
     fireEvent.click(await screen.findByRole('button', { name: /Modo supervivencia/ }));
-    await girarHastaPregunta();
-    fireEvent.click(screen.getByRole('button', { name: /Escribir respuesta/ }));
-    fireEvent.change(screen.getByLabelText('Tu respuesta'), { target: { value: 'qwxz respuesta imposible' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Responder' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
+    // Sin paso de elegir: aparecen las 4 opciones.
+    await waitFor(() => expect(opcionesVisibles()).toHaveLength(4), { timeout: 4000 });
+    expect(screen.queryByRole('button', { name: /Escribir respuesta/ })).toBeNull();
+    const texto = (await screen.findByRole('heading', { level: 2 })).textContent ?? '';
+    const pregunta = PREGUNTAS.find((p) => p.pregunta === texto)!;
+    const mala = opcionesVisibles().find((b) => !b.textContent!.endsWith(pregunta.respuesta))!;
+    fireEvent.click(mala);
     expect(await screen.findByText(/a la pileta/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Ver resultado' }));
     await screen.findByText('✓ Resultado guardado');
-    const guardados = await repo.listarTodos();
-    expect(guardados).toHaveLength(1);
-    expect(guardados[0]).toMatchObject({ modo: 'Supervivencia', racha: 0, equipo: 'Equipo Test', jugadorNombre: 'Ana' });
+    const [registro] = await repo.listar();
+    expect(registro).toMatchObject({ mejorRacha: 0, intentosSupervivencia: 1, equipo: 'Equipo Test', nombre: 'Ana' });
   });
 
   it('partida de 10 con opciones: 10 preguntas y vuelve al ranking', async () => {
@@ -59,21 +66,38 @@ describe('flujo completo de la UI', () => {
     for (let i = 0; i < 10; i++) {
       await girarHastaPregunta();
       fireEvent.click(screen.getByRole('button', { name: /Ver opciones/ }));
-      const opciones = screen.getAllByRole('button').filter((b) => /^\d /.test(b.textContent ?? ''));
+      const opciones = opcionesVisibles();
       expect(opciones).toHaveLength(4);
       fireEvent.click(opciones[0]);
       fireEvent.click(await screen.findByRole('button', { name: i === 9 ? 'Ver resultado' : 'Siguiente' }));
     }
     await screen.findByText('✓ Resultado guardado');
-    const [intento] = await repo.listarTodos();
-    expect(intento.modo).toBe('Partida20');
-    expect(intento.detalle).toHaveLength(10);
-    expect(new Set(intento.detalle.map((d) => d.id)).size).toBe(10);
-    expect(intento.puntaje).toBe(intento.aciertosOpciones);
+    const [registro] = await repo.listar();
+    expect(registro.intentosPartida).toBe(1);
+    expect(registro.mejorPuntaje).toBeLessThanOrEqual(10);
+    expect(screen.getByText(/Primera marca registrada/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Ver ranking' }));
     await screen.findByRole('tab', { name: /Top 10 preguntas/ });
     fireEvent.click(screen.getByRole('tab', { name: /Top 10 preguntas/ }));
     expect(within(await screen.findByRole('table')).getByText('Ana')).toBeTruthy();
   }, 120000);
 
+
+  it('si no supera su mejor puntaje, el ranking conserva el anterior', async () => {
+    const repo = new RankingEnMemoria();
+    await repo.registrarResultado({ login: usuario.login, nombre: 'Ana', equipo: 'Equipo Test' }, { modo: 'Partida20', puntaje: 30, racha: 10, fecha: '2026-12-16T10:00:00Z' });
+    window.localStorage.setItem('trivia-cg:equipo:ana@circo.com', 'Equipo Test');
+    montar(repo);
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 10/ }));
+    for (let i = 0; i < 10; i++) {
+      await girarHastaPregunta();
+      fireEvent.click(screen.getByRole('button', { name: /Ver opciones/ }));
+      fireEvent.click(opcionesVisibles()[0]);
+      fireEvent.click(await screen.findByRole('button', { name: i === 9 ? 'Ver resultado' : 'Siguiente' }));
+    }
+    await screen.findByText('✓ Resultado guardado');
+    expect(screen.getByText(/Tu mejor marca sigue siendo/)).toBeTruthy();
+    const [registro] = await repo.listar();
+    expect(registro).toMatchObject({ mejorPuntaje: 30, intentosPartida: 2 });
+  }, 120000);
 });

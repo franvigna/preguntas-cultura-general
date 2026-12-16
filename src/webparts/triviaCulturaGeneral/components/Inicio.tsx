@@ -1,13 +1,13 @@
 import * as React from 'react';
 import { rankingPuntaje, rankingSupervivencia, type FilaRanking } from '../../../domain/ranking';
 import { PUNTAJE_MAXIMO } from '../../../domain/puntaje';
-import type { Intento, ModoJuego } from '../../../domain/types';
+import type { ModoJuego, RegistroJugador } from '../../../domain/types';
 import styles from './Trivia.module.scss';
 
 export interface InicioProps {
   usuario: { login: string; nombre: string };
   equipo: string;
-  intentos: readonly Intento[];
+  registros: readonly RegistroJugador[];
   cargando: boolean;
   error: string | null;
   totalPreguntas: number;
@@ -38,7 +38,6 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: stri
         {maximo ? <small>/{maximo}</small> : <small> {unidad}</small>}
       </td>
       <td className={styles.num}>{f.intentos}</td>
-      <td className={styles.num}>{f.promedio}</td>
     </tr>
   );
   return (
@@ -49,7 +48,6 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: stri
           <th>Jugador</th>
           <th className={styles.num}>{columna}</th>
           <th className={styles.num}>Intentos</th>
-          <th className={styles.num}>Prom.</th>
         </tr>
       </thead>
       <tbody>
@@ -61,10 +59,10 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: stri
 }
 
 export function Inicio(props: InicioProps): JSX.Element {
-  const { usuario, equipo, intentos, cargando, error, totalPreguntas, alJugar, alCambiarEquipo, alRecargar } = props;
+  const { usuario, equipo, registros, cargando, error, totalPreguntas, alJugar, alCambiarEquipo, alRecargar } = props;
   const [pestania, setPestania] = React.useState<Pestania>('supervivencia');
-  const filasPuntaje = React.useMemo(() => rankingPuntaje(intentos), [intentos]);
-  const filasSup = React.useMemo(() => rankingSupervivencia(intentos), [intentos]);
+  const filasPuntaje = React.useMemo(() => rankingPuntaje(registros), [registros]);
+  const filasSup = React.useMemo(() => rankingSupervivencia(registros), [registros]);
 
   return (
     <div className={styles.inicio}>
@@ -85,7 +83,7 @@ export function Inicio(props: InicioProps): JSX.Element {
         <button type="button" className={styles.modoSupervivencia} onClick={() => alJugar('Supervivencia')}>
           <span className={styles.modoIcono}>🏊</span>
           <span className={styles.modoNombre}>Modo supervivencia</span>
-          <span className={styles.modoDesc}>Como en la fiesta: una respuesta mal y a la pileta. ¿Cuánto aguantás?</span>
+          <span className={styles.modoDesc}>Con opciones. Una respuesta mal y a la pileta. ¿Cuántas seguidas aguantás?</span>
         </button>
         <button type="button" className={styles.modoPartida} onClick={() => alJugar('Partida20')}>
           <span className={styles.modoIcono}>🎯</span>
@@ -111,8 +109,8 @@ export function Inicio(props: InicioProps): JSX.Element {
         {error ? <p className={styles.error}>{error}</p> : null}
         <p className={styles.explicacionTop}>
           {pestania === 'supervivencia'
-            ? 'La mayor cantidad de respuestas correctas seguidas en modo supervivencia.'
-            : `El mayor puntaje en una partida de 10 preguntas (escrita = 3 pts, con opciones = 1 pt, máximo ${PUNTAJE_MAXIMO}).`}
+            ? 'La mayor cantidad de respuestas correctas seguidas en modo supervivencia. Se muestra la mejor marca de cada persona.'
+            : `El mayor puntaje en una partida de 10 preguntas (escrita = 3 pts, con opciones = 1 pt, máximo ${PUNTAJE_MAXIMO}). Se muestra el mejor resultado de cada persona.`}
         </p>
         {pestania === 'supervivencia' ? (
           <TablaRanking filas={filasSup} login={usuario.login} unidad="seguidas" columna="Correctas seguidas" />

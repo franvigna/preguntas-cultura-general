@@ -1,12 +1,16 @@
 import * as React from 'react';
 import { PUNTAJE_MAXIMO, resumir } from '../../../domain/puntaje';
-import type { Categoria, Intento } from '../../../domain/types';
+import type { Actualizacion } from '../../../domain/registro';
+import type { Categoria, ModoJuego, RespuestaRegistrada } from '../../../domain/types';
 import styles from './Trivia.module.scss';
 
 export type EstadoGuardado = 'guardando' | 'ok' | 'error';
 
 export interface ResultadoProps {
-  intento: Intento;
+  modo: ModoJuego;
+  respuestas: readonly RespuestaRegistrada[];
+  /** Como quedo el registro de la persona (null mientras se guarda o si fallo). */
+  actualizacion: Actualizacion | null;
   categorias: readonly Categoria[];
   guardado: EstadoGuardado;
   posicion: number | null;
@@ -15,9 +19,10 @@ export interface ResultadoProps {
 }
 
 export function Resultado(props: ResultadoProps): JSX.Element {
-  const { intento, categorias, guardado, posicion, alJugarDeNuevo, alInicio } = props;
-  const r = resumir(intento.detalle);
-  const sup = intento.modo === 'Supervivencia';
+  const { modo, respuestas, actualizacion, categorias, guardado, posicion, alJugarDeNuevo, alInicio } = props;
+  const r = resumir(respuestas);
+  const sup = modo === 'Supervivencia';
+  const unidad = sup ? '' : ' pts';
   return (
     <div className={styles.inicio}>
       <section className={`${styles.panel} ${styles.resultado}`}>
@@ -38,6 +43,17 @@ export function Resultado(props: ResultadoProps): JSX.Element {
             </p>
           </>
         )}
+        {actualizacion ? (
+          actualizacion.nuevoRecord ? (
+            <p className={styles.record}>
+              🏆 {actualizacion.mejorAnterior === null ? '¡Primera marca registrada!' : `¡Nuevo récord personal! (antes: ${actualizacion.mejorAnterior}${unidad})`}
+            </p>
+          ) : (
+            <p className={styles.bajada}>
+              Tu mejor marca sigue siendo <b>{sup ? actualizacion.registro.mejorRacha : actualizacion.registro.mejorPuntaje}{unidad}</b>: en el ranking queda tu mejor resultado.
+            </p>
+          )
+        ) : null}
         {posicion !== null ? <p className={styles.posicionRanking}>Estás #{posicion} en el ranking</p> : null}
         <p className={styles.guardado}>
           {guardado === 'guardando' ? 'Guardando resultado…' : guardado === 'ok' ? '✓ Resultado guardado' : '⚠ No se pudo guardar en SharePoint'}

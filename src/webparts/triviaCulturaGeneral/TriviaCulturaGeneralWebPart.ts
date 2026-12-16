@@ -6,17 +6,18 @@ import { BaseClientSideWebPart } from '@microsoft/sp-webpart-base';
 
 import * as strings from 'TriviaCulturaGeneralWebPartStrings';
 import { CATEGORIAS, PREGUNTAS } from '../../content/banco.generado';
-import { IntentosEnMemoria, type IntentosRepositorio } from '../../infra/intentos-repo';
-import { IntentosSharePoint, LISTA_INTENTOS } from '../../infra/intentos-sharepoint';
+import { RankingEnMemoria, type RankingRepositorio } from '../../infra/ranking-repo';
+import { LISTA_RANKING, RankingSharePoint } from '../../infra/ranking-sharepoint';
 import TriviaApp, { type TriviaAppProps } from './components/TriviaApp';
 
 export interface ITriviaCulturaGeneralWebPartProps {
-  nombreLista: string;
+  /** Lista con una fila por persona (mejor puntaje y mejor racha). */
+  listaRanking: string;
 }
 
 export default class TriviaCulturaGeneralWebPart extends BaseClientSideWebPart<ITriviaCulturaGeneralWebPartProps> {
   private _root: Root | undefined;
-  private _repo: IntentosRepositorio = new IntentosEnMemoria();
+  private _repo: RankingRepositorio = new RankingEnMemoria();
   private _aviso: string | undefined;
 
   protected async onInit(): Promise<void> {
@@ -31,14 +32,15 @@ export default class TriviaCulturaGeneralWebPart extends BaseClientSideWebPart<I
       // eslint-disable-next-line @typescript-eslint/no-require-imports
       require('../../core/ui/css/formatWorkbench.css');
     }
-    const sp = new IntentosSharePoint(this.context, this.properties.nombreLista || LISTA_INTENTOS);
+    const lista = this.properties.listaRanking || LISTA_RANKING;
+    const sp = new RankingSharePoint(this.context, lista);
     try {
       await sp.asegurarLista();
       this._repo = sp;
     } catch (e) {
       // Sin lista ni permisos para crearla: se juega igual, pero sin guardar.
-      this._repo = new IntentosEnMemoria();
-      this._aviso = strings.AvisoSinLista.replace('{0}', this.properties.nombreLista || LISTA_INTENTOS);
+      this._repo = new RankingEnMemoria();
+      this._aviso = strings.AvisoSinLista.replace('{0}', lista);
       console.warn('[Trivia] No se pudo usar la lista de SharePoint', e);
     }
   }
@@ -77,7 +79,7 @@ export default class TriviaCulturaGeneralWebPart extends BaseClientSideWebPart<I
           groups: [
             {
               groupName: strings.GrupoDatos,
-              groupFields: [PropertyPaneTextField('nombreLista', { label: strings.CampoNombreLista })],
+              groupFields: [PropertyPaneTextField('listaRanking', { label: strings.CampoNombreLista })],
             },
           ],
         },

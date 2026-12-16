@@ -22,7 +22,7 @@
     "description": { "default": "Trivia de cultura general con ruleta, ranking y armado de equipo" },
     "officeFabricIconFontName": "Lightbulb",
     "properties": {
-      "nombreLista": "TriviaIntentos"
+      "listaRanking": "TriviaRanking"
     }
   }]
 }
