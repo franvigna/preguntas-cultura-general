@@ -1,3 +1,4 @@
+import { PREGUNTAS_POR_PARTIDA } from './puntaje';
 import type { Intento } from './types';
 
 export interface FilaRanking {
@@ -87,10 +88,13 @@ function aFilas(
     }));
 }
 
-/** Ranking de partidas de 20 preguntas: mejor puntaje por persona. */
+/**
+ * Ranking de la partida de 10 preguntas: mejor puntaje por persona.
+ * Se ignoran las partidas viejas de 20 preguntas para que el puntaje sea comparable.
+ */
 export function rankingPuntaje(intentos: readonly Intento[]): FilaRanking[] {
   const valor = (i: Intento): number => i.puntaje;
-  const p20 = intentos.filter((i) => i.modo === 'Partida20');
+  const p20 = intentos.filter((i) => i.modo === 'Partida20' && i.detalle.length <= PREGUNTAS_POR_PARTIDA);
   return aFilas(agrupar(p20, valor, mejorPartida), valor, mejorPartida);
 }
 

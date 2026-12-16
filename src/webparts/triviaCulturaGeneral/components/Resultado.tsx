@@ -21,7 +21,7 @@ export function Resultado(props: ResultadoProps): JSX.Element {
   return (
     <div className={styles.inicio}>
       <section className={`${styles.panel} ${styles.resultado}`}>
-        <p className={styles.sobretitulo}>{sup ? '🏊 Modo supervivencia' : '🎯 Partida de 20'}</p>
+        <p className={styles.sobretitulo}>{sup ? '🏊 Modo supervivencia' : '🎯 Partida de 10'}</p>
         {sup ? (
           <>
             <h2 className={styles.numeroGrande}>{r.racha}</h2>

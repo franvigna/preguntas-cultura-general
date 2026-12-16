@@ -25,7 +25,7 @@ export interface Pregunta {
 /** Como se respondio: escribiendo (3 pts) o eligiendo entre opciones (1 pt). */
 export type ModoRespuesta = 'escrita' | 'opciones';
 
-/** Tipo de partida. */
+/** Tipo de partida. 'Partida20' es el valor historico guardado en la lista (hoy la partida es de 10). */
 export type ModoJuego = 'Partida20' | 'Supervivencia';
 
 export interface RespuestaRegistrada {

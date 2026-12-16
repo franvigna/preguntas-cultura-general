@@ -13,7 +13,6 @@ export interface InicioProps {
   totalPreguntas: number;
   alJugar(modo: ModoJuego): void;
   alCambiarEquipo(): void;
-  alVerEquipo(): void;
   alRecargar(): void;
 }
 
@@ -21,8 +20,8 @@ type Pestania = 'puntaje' | 'supervivencia';
 
 const TOP = 10;
 
-function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: string; maximo?: number }): JSX.Element {
-  const { filas, login, unidad, maximo } = props;
+function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: string; columna: string; maximo?: number }): JSX.Element {
+  const { filas, login, unidad, columna, maximo } = props;
   if (filas.length === 0) return <p className={styles.vacio}>Todavía nadie jugó este modo. ¡Estrenalo!</p>;
   const propia = filas.findIndex((f) => f.login.toLowerCase() === login.toLowerCase());
   const visibles = filas.slice(0, TOP);
@@ -48,7 +47,7 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: stri
         <tr>
           <th>#</th>
           <th>Jugador</th>
-          <th className={styles.num}>Mejor</th>
+          <th className={styles.num}>{columna}</th>
           <th className={styles.num}>Intentos</th>
           <th className={styles.num}>Prom.</th>
         </tr>
@@ -62,7 +61,7 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: stri
 }
 
 export function Inicio(props: InicioProps): JSX.Element {
-  const { usuario, equipo, intentos, cargando, error, totalPreguntas, alJugar, alCambiarEquipo, alVerEquipo, alRecargar } = props;
+  const { usuario, equipo, intentos, cargando, error, totalPreguntas, alJugar, alCambiarEquipo, alRecargar } = props;
   const [pestania, setPestania] = React.useState<Pestania>('supervivencia');
   const filasPuntaje = React.useMemo(() => rankingPuntaje(intentos), [intentos]);
   const filasSup = React.useMemo(() => rankingSupervivencia(intentos), [intentos]);
@@ -90,13 +89,8 @@ export function Inicio(props: InicioProps): JSX.Element {
         </button>
         <button type="button" className={styles.modoPartida} onClick={() => alJugar('Partida20')}>
           <span className={styles.modoIcono}>🎯</span>
-          <span className={styles.modoNombre}>Partida de 20</span>
-          <span className={styles.modoDesc}>20 preguntas. Escrita = 3 pts, con opciones = 1 pt. Máximo {PUNTAJE_MAXIMO}.</span>
-        </button>
-        <button type="button" className={styles.modoEquipo} onClick={alVerEquipo}>
-          <span className={styles.modoIcono}>🧠</span>
-          <span className={styles.modoNombre}>Armar mi equipo</span>
-          <span className={styles.modoDesc}>Quiénes conviene que jueguen y quién es el mejor comodín.</span>
+          <span className={styles.modoNombre}>Partida de 10</span>
+          <span className={styles.modoDesc}>10 preguntas. Escrita = 3 pts, con opciones = 1 pt. Máximo {PUNTAJE_MAXIMO}.</span>
         </button>
       </div>
 
@@ -107,7 +101,7 @@ export function Inicio(props: InicioProps): JSX.Element {
               🏊 Top supervivencia
             </button>
             <button type="button" role="tab" aria-selected={pestania === 'puntaje'} className={pestania === 'puntaje' ? styles.pestaniaActiva : styles.pestania} onClick={() => setPestania('puntaje')}>
-              🎯 Top partida de 20
+              🎯 Top 10 preguntas
             </button>
           </div>
           <button type="button" className={styles.botonLink} onClick={alRecargar} disabled={cargando}>
@@ -115,10 +109,15 @@ export function Inicio(props: InicioProps): JSX.Element {
           </button>
         </div>
         {error ? <p className={styles.error}>{error}</p> : null}
+        <p className={styles.explicacionTop}>
+          {pestania === 'supervivencia'
+            ? 'La mayor cantidad de respuestas correctas seguidas en modo supervivencia.'
+            : `El mayor puntaje en una partida de 10 preguntas (escrita = 3 pts, con opciones = 1 pt, máximo ${PUNTAJE_MAXIMO}).`}
+        </p>
         {pestania === 'supervivencia' ? (
-          <TablaRanking filas={filasSup} login={usuario.login} unidad="seguidas" />
+          <TablaRanking filas={filasSup} login={usuario.login} unidad="seguidas" columna="Correctas seguidas" />
         ) : (
-          <TablaRanking filas={filasPuntaje} login={usuario.login} unidad="pts" maximo={PUNTAJE_MAXIMO} />
+          <TablaRanking filas={filasPuntaje} login={usuario.login} unidad="pts" columna="Puntaje" maximo={PUNTAJE_MAXIMO} />
         )}
       </section>
       <p className={styles.pie}>{totalPreguntas} preguntas en el banco · Podés jugar todas las veces que quieras.</p>

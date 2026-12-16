@@ -146,7 +146,7 @@ export function Juego(props: JuegoProps): JSX.Element {
 
   const marcador = (
     <div className={styles.marcador}>
-      <span className={styles.chipModo}>{modo === 'Supervivencia' ? '🏊 Supervivencia' : '🎯 Partida de 20'}</span>
+      <span className={styles.chipModo}>{modo === 'Supervivencia' ? '🏊 Supervivencia' : '🎯 Partida de 10'}</span>
       <span>
         Pregunta <b>{modo === 'Supervivencia' ? numero : `${Math.min(numero, total)}/${total}`}</b>
       </span>

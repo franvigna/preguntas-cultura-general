@@ -3,7 +3,7 @@
   "solution": {
     "name": "preguntas-cultura-general-client-side-solution",
     "id": "55efa0ad-d3de-425d-8ed1-9198681f2fc4",
-    "version": "1.0.0.1",
+    "version": "1.0.0.2",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "developer": {
@@ -18,7 +18,7 @@
         "default": "Trivia de cultura general para la CircoFest 2026"
       },
       "longDescription": {
-        "default": "Ruleta de categorías, modo supervivencia, partida de 20 preguntas, ranking compartido y recomendación de representantes + comodín por equipo. La lista TriviaIntentos se crea sola la primera vez que un propietario abre el web part."
+        "default": "Ruleta de categorías, modo supervivencia, partida de 10 preguntas y ranking compartido (top supervivencia y top 10 preguntas). La lista TriviaIntentos se crea sola la primera vez que un propietario abre el web part."
       },
       "screenshotPaths": [],
       "videoUrl": "",
@@ -29,7 +29,7 @@
         "title": "Trivia Cultura General",
         "description": "Registra el web part Trivia Cultura General.",
         "id": "68aa15a7-7a13-43a2-8157-e53c4b67c7f2",
-        "version": "1.0.0.1"
+        "version": "1.0.0.2"
       }
     ]
   },

@@ -25,6 +25,10 @@ describe('ranking', () => {
     expect(r[0].login).toBe('beto');
     expect(r[0].mejor).toBe(12);
   });
+  it('ignora partidas viejas de 20 preguntas', () => {
+    const detalle = Array.from({ length: 20 }, (_, i) => ({ id: `p${i}`, categoria: 'historia', modo: 'escrita' as const, correcta: true, puntos: 3 }));
+    expect(rankingPuntaje([intento('ana', 60, { detalle }), intento('beto', 20)]).map((f) => f.login)).toEqual(['beto']);
+  });
   it('lista equipos sin duplicar mayusculas', () => {
     expect(equiposConocidos([intento('a', 1, { equipo: 'Zeta' }), intento('b', 1, { equipo: 'zeta' }), intento('c', 1, { equipo: 'Alfa' })])).toEqual(['Alfa', 'Zeta']);
   });

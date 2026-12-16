@@ -1,12 +1,10 @@
 import * as React from 'react';
-import type { ConfigEquipo } from '../../../domain/equipo';
 import type { EstadoPartida } from '../../../domain/partida';
 import { resumir } from '../../../domain/puntaje';
 import { equiposConocidos, rankingPuntaje, rankingSupervivencia } from '../../../domain/ranking';
 import type { Categoria, Intento, ModoJuego, Pregunta } from '../../../domain/types';
 import { agregarVistas, guardarEquipo, leerEquipo, leerVistas, reiniciarVistas } from '../../../infra/almacen-local';
 import type { IntentosRepositorio } from '../../../infra/intentos-repo';
-import { ArmarEquipo } from './ArmarEquipo';
 import { ElegirEquipo } from './ElegirEquipo';
 import { Inicio } from './Inicio';
 import { Juego } from './Juego';
@@ -18,20 +16,18 @@ export interface TriviaAppProps {
   usuario: { login: string; nombre: string };
   categorias: readonly Categoria[];
   preguntas: readonly Pregunta[];
-  config: ConfigEquipo;
   /** Mensaje si se esta usando almacenamiento en memoria (workbench local). */
   aviso?: string;
 }
 
 type Pantalla =
   | { tipo: 'inicio' }
-  | { tipo: 'equipo' }
   | { tipo: 'elegirEquipo' }
   | { tipo: 'juego'; modo: ModoJuego; clave: number }
   | { tipo: 'resultado'; intento: Intento };
 
 export default function TriviaApp(props: TriviaAppProps): JSX.Element {
-  const { repo, usuario, categorias, preguntas, config, aviso } = props;
+  const { repo, usuario, categorias, preguntas, aviso } = props;
   const [equipo, setEquipo] = React.useState(() => leerEquipo(usuario.login));
   const [pantalla, setPantalla] = React.useState<Pantalla>({ tipo: 'inicio' });
   const [intentos, setIntentos] = React.useState<Intento[]>([]);
@@ -128,10 +124,6 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
         alInicio={() => setPantalla({ tipo: 'inicio' })}
       />
     );
-  } else if (pantalla.tipo === 'equipo') {
-    contenido = (
-      <ArmarEquipo intentos={intentos} categorias={categorias} equipoInicial={equipo} config={config} alVolver={() => setPantalla({ tipo: 'inicio' })} />
-    );
   } else {
     contenido = (
       <Inicio
@@ -143,7 +135,6 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
         totalPreguntas={preguntas.length}
         alJugar={jugar}
         alCambiarEquipo={() => setPantalla({ tipo: 'elegirEquipo' })}
-        alVerEquipo={() => setPantalla({ tipo: 'equipo' })}
         alRecargar={() => {
           cargar().catch(() => undefined);
         }}

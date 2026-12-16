@@ -1,6 +1,6 @@
 # Trivia de Cultura General · CircoFest 2026
 
-Web part de SharePoint (SPFx 1.24, React 18, TypeScript) para **entrenar el concurso de preguntas y respuestas de la CircoFest 2026** (viernes 18/12, ~17 hs, modo supervivencia) y **armar la mejor formación de cada equipo**.
+Web part de SharePoint (SPFx 1.24, React 18, TypeScript) para **entrenar el concurso de preguntas y respuestas de la CircoFest 2026** (viernes 18/12, ~17 hs, modo supervivencia); el ranking muestra quiénes conviene que representen a cada equipo.
 
 Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
 
@@ -8,10 +8,13 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
 
 - **Ruleta de categorías**: cada pregunta empieza girando una ruleta que elige la categoría (misma mecánica que [ruleta-estudio](https://github.com/franvigna/ruleta-estudio)).
 - **Modo supervivencia**: como en la fiesta, una respuesta mal y *¡a la pileta!* El puntaje es la racha.
-- **Partida de 20**: 20 preguntas al azar. Respuesta **escrita** correcta = **3 pts**, con **opciones** = **1 pt**. Se elige antes de responder; si escribís y le errás, son 0 pts.
+- **Partida de 10**: 10 preguntas al azar. Respuesta **escrita** correcta = **3 pts**, con **opciones** = **1 pt**. Se elige antes de responder; si escribís y le errás, son 0 pts.
 - **Corrección automática tolerante**: no distingue tildes, mayúsculas ni artículos, acepta variantes ("Bolívar" / "Simón Bolívar") y errores de tipeo chicos. Los números tienen que ser exactos, y si lo escrito se parece más a una opción incorrecta, cuenta como error.
-- **Ranking compartido** en la home (top supervivencia y top partida de 20). Los intentos son ilimitados: sirve para practicar.
-- **Armar mi equipo**: para cada equipo/cliente recomienda los **3 representantes** y el **comodín** que maximizan la probabilidad de que alguno llegue al final. El comodín ideal es fuerte justo donde los representantes flojean.
+- **Dos rankings compartidos** en la home:
+  - **Top supervivencia**: la mayor cantidad de respuestas correctas seguidas.
+  - **Top 10 preguntas**: el mayor puntaje en una partida de 10 (máximo 30).
+
+  Los intentos son ilimitados: sirve para practicar. El ranking es informativo: cada equipo elige sus representantes mirando el top.
 - **480 preguntas** en 8 categorías: Historia, Geografía, Ciencia y Naturaleza, Arte y Literatura, Deportes, Entretenimiento, Argentina y Latam, Tecnología. Al practicar se priorizan las preguntas que todavía no viste.
 
 ## Reglas del concurso (referencia)
@@ -56,13 +59,10 @@ npm run build            # tests + bundle de producción + sharepoint/solution/p
 | Propiedad | Default | Para qué |
 |---|---|---|
 | Lista de SharePoint | `TriviaIntentos` | Dónde se guardan las partidas |
-| Valor de un acierto con opciones | 40 % | Cuánto pesa, en la recomendación de equipo, un acierto con opciones frente a uno escrito |
-| Rondas a superar | 10 | Cuántas rondas se asume que dura el concurso |
-| Preguntas mínimas | 15 | Cuánto tiene que haber jugado alguien para entrar en la recomendación |
 
 ## Lista `TriviaIntentos`
 
-Una fila por partida terminada: `Title` (nombre), `JugadorLogin`, `Equipo`, `Modo` (`Partida20`/`Supervivencia`), `Puntaje`, `Racha`, `AciertosEscritos`, `AciertosOpciones`, `Errores`, `DuracionSeg` y `Detalle`. `Detalle` es un JSON con cada respuesta (`id`, `categoria`, `modo`, `correcta`, `puntos`), del que salen las estadísticas por categoría.
+Una fila por partida terminada: `Title` (nombre), `JugadorLogin`, `Equipo`, `Modo` (`Partida20` = partida de 10, nombre histórico / `Supervivencia`), `Puntaje`, `Racha`, `AciertosEscritos`, `AciertosOpciones`, `Errores`, `DuracionSeg` y `Detalle`. `Detalle` es un JSON con cada respuesta (`id`, `categoria`, `modo`, `correcta`, `puntos`), del que salen las estadísticas por categoría.
 
 ## Agregar o corregir preguntas
 
@@ -81,7 +81,8 @@ Reglas del contenido: respuestas cortas (1 a 4 palabras), sin datos que cambien 
 ```
 content/                      banco de preguntas (fuente de verdad)
 scripts/                      content-check y content-build
-src/domain/                   lógica pura y testeada: corrección, partida, puntaje, ranking, equipo, ruleta
+src/core/ui/css/              limpieza de la página de SharePoint (solo en modo lectura)
+src/domain/                   lógica pura y testeada: corrección, partida, puntaje, ranking, ruleta
 src/infra/                    lista de SharePoint (PnPjs), memoria y localStorage
 src/content/banco.generado.ts generado desde content/
 src/webparts/triviaCulturaGeneral/  web part + componentes React
