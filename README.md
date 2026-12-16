@@ -40,7 +40,7 @@ npm start                # heft start: sirve en https://localhost:4321
 Con `npm start` abrí el workbench hospedado
 <https://circo.sharepoint.com/sites/CircoStudia/_layouts/15/workbench.aspx> y agregá el web part **Trivia Cultura General (CircoFest)**.
 
-En el workbench, si la lista `TriviaIntentos` no existe, el web part intenta crearla con sus columnas. Si no tenés permisos, se puede jugar igual, pero no se guarda nada.
+En el workbench, si la lista `TriviaRanking` no existe, el web part intenta crearla con sus columnas. Si no tenés permisos, se puede jugar igual, pero no se guarda nada.
 
 ## Build y deploy
 
