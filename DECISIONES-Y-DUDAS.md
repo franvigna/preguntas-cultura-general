@@ -34,7 +34,7 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 ## Decisiones técnicas
 
 - **SPFx 1.24.2** (la última), React 18, Heft, PnPjs v4.
-- **Lista `TriviaIntentos`** creada por el feature framework al instalar la app (`skipFeatureDeployment: false`, así que la app se instala sitio por sitio). Si la lista no existe, el web part intenta crearla por PnPjs. Si no puede, se juega sin guardar y lo avisa.
+- **Lista `TriviaIntentos`**: en la v1.0.0.0 la creaba el paquete al instalarse (feature framework), pero el web part no aparecía en el cuadro de herramientas. El registro del web part viaja en la misma feature que la lista, así que si falla la creación de la lista no se registra el web part. **Desde la v1.0.0.1** el paquete no trae la lista: la crea el propio web part (PnPjs) la primera vez que lo abre alguien con permiso para crear listas (el propietario del sitio). Además `skipFeatureDeployment: true`, para que se pueda poner a disposición de todos los sitios sin el paso "Agregar una aplicación".
 - El **detalle de cada partida** se guarda como JSON en una columna de texto multilínea (de ahí salen las estadísticas por categoría). Para cientos de partidas alcanza. Se leen las últimas 5000 en una sola consulta (el umbral de vista de SharePoint), que alcanza de sobra para el concurso.
 - **Banco de preguntas** en `content/*.json` (fuente de verdad). Un script lo valida y genera `src/content/banco.generado.ts`, que es lo que se empaqueta. El archivo generado se versiona para que el build no dependa del paso previo.
 - **Tests del dominio con vitest** en `tests/`, fuera del pipeline de heft/jest de SPFx, para no mezclar toolchains.
@@ -54,3 +54,12 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - Modo "fiesta": un presentador proyecta las preguntas y los jugadores responden en vivo.
 - Estadísticas personales (categorías flojas, evolución).
 - Lista fija de equipos con colores.
+
+## Verificación hecha
+
+- `npm run build` pasa: valida el contenido, corre los 29 tests (vitest), hace el build de producción con heft y genera `sharepoint/solution/preguntas-cultura-general.sppkg`.
+- Tests de la UI en jsdom: una partida completa de supervivencia y otra de 20 con opciones, guardado, ranking y armado de equipo.
+- Test del banco real: las 480 preguntas aceptan todas sus variantes y rechazan sus 3 distractores con el corrector.
+- **No probado todavía en SharePoint real** (no tengo acceso al tenant). Hay que verificar en el sitio: que se instale el paquete, que se cree la lista y que se lea y escriba en ella.
+- Desactivé la regla de lint `@rushstack/no-new-null` (estilo: el código usa `null` para "sin valor").
+- SPFx 1.24 ya no tiene workbench local: para probar en desarrollo se usa el hospedado del sitio.

@@ -45,10 +45,11 @@ En el workbench, si la lista `TriviaIntentos` no existe, el web part intenta cre
 npm run build            # tests + bundle de producción + sharepoint/solution/preguntas-cultura-general.sppkg
 ```
 
-1. Subí `sharepoint/solution/preguntas-cultura-general.sppkg` al App Catalog y aceptá el deploy.
-2. En el sitio **CircoStudia**: *Configuración → Agregar una aplicación →* **preguntas-cultura-general-client-side-solution**. Al instalarse se crea la lista **TriviaIntentos**.
-3. Creá o editá una página del sitio, agregá el web part **Trivia Cultura General (CircoFest)** y publicala. Para que se vea grande, conviene una sección de una columna o una página de ancho completo.
-4. Los miembros del sitio necesitan permiso de **Colaborar** (agregar elementos) en la lista.
+1. Subí `sharepoint/solution/preguntas-cultura-general.sppkg` al App Catalog del sitio (`/sites/CircoStudia/AppCatalog`). Si ya había una versión, reemplazala. En el diálogo de implementación tildá **"Poner esta solución a disposición de todos los sitios"** y tocá **Implementar**.
+2. Si no tildaste esa opción: en CircoStudia, *⚙ → Agregar una aplicación →* **preguntas-cultura-general-client-side-solution**.
+3. Editá una página del sitio, recargala (Ctrl+F5), tocá **+** y buscá **Trivia**. El web part **Trivia Cultura General (CircoFest)** está en el grupo *Avanzado*. Conviene ponerlo en una sección de una columna. Publicá la página.
+4. **Abrí la página vos primero** (como propietario del sitio): el web part crea solo la lista **TriviaIntentos** con sus columnas. Si la abre primero alguien sin permiso para crear listas, puede jugar, pero se le avisa que no se guarda nada.
+5. Los miembros del sitio necesitan permiso de **Colaborar** (agregar elementos) en la lista.
 
 ### Propiedades del web part
 
@@ -84,7 +85,6 @@ src/domain/                   lógica pura y testeada: corrección, partida, pun
 src/infra/                    lista de SharePoint (PnPjs), memoria y localStorage
 src/content/banco.generado.ts generado desde content/
 src/webparts/triviaCulturaGeneral/  web part + componentes React
-sharepoint/assets/            definición de la lista (feature framework)
 tests/                        tests del dominio (vitest)
 ```
 
