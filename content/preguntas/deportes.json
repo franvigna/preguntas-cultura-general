@@ -1,0 +1,988 @@
+[
+  {
+    "id": "dep-001",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección ganó el Mundial de fútbol de México 1986?",
+    "respuesta": "Argentina",
+    "aceptadas": [
+      "Argentina"
+    ],
+    "distractores": [
+      "Alemania",
+      "Brasil",
+      "Italia"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-002",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección ganó el primer Mundial de fútbol, disputado en 1930?",
+    "respuesta": "Uruguay",
+    "aceptadas": [
+      "Uruguay"
+    ],
+    "distractores": [
+      "Argentina",
+      "Brasil",
+      "Italia"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-003",
+    "categoria": "deportes",
+    "pregunta": "¿Contra qué selección jugó Argentina la final del Mundial de Qatar 2022?",
+    "respuesta": "Francia",
+    "aceptadas": [
+      "Francia"
+    ],
+    "distractores": [
+      "Croacia",
+      "Brasil",
+      "Alemania"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-004",
+    "categoria": "deportes",
+    "pregunta": "¿En qué país se disputó el Mundial de fútbol 2022?",
+    "respuesta": "Catar",
+    "aceptadas": [
+      "Catar",
+      "Qatar",
+      "Qátar"
+    ],
+    "distractores": [
+      "Emiratos Árabes Unidos",
+      "Arabia Saudita",
+      "Rusia"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-005",
+    "categoria": "deportes",
+    "pregunta": "¿A qué selección le hizo Maradona el famoso gol de \"la mano de Dios\" en 1986?",
+    "respuesta": "Inglaterra",
+    "aceptadas": [
+      "Inglaterra"
+    ],
+    "distractores": [
+      "Bélgica",
+      "Alemania",
+      "Italia"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-006",
+    "categoria": "deportes",
+    "pregunta": "¿Quién fue el director técnico de Argentina en el Mundial 2022?",
+    "respuesta": "Lionel Scaloni",
+    "aceptadas": [
+      "Lionel Scaloni",
+      "Scaloni"
+    ],
+    "distractores": [
+      "Jorge Sampaoli",
+      "Alejandro Sabella",
+      "Gerardo Martino"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-007",
+    "categoria": "deportes",
+    "pregunta": "¿Qué arquero argentino ganó el Guante de Oro al mejor arquero del Mundial 2022?",
+    "respuesta": "Emiliano Martínez",
+    "aceptadas": [
+      "Emiliano Martínez",
+      "Dibu Martínez",
+      "Dibu",
+      "Martínez"
+    ],
+    "distractores": [
+      "Franco Armani",
+      "Gerónimo Rulli",
+      "Sergio Romero"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-008",
+    "categoria": "deportes",
+    "pregunta": "¿Qué futbolista brasileño es conocido como \"O Rei\"?",
+    "respuesta": "Pelé",
+    "aceptadas": [
+      "Pelé",
+      "Edson Arantes do Nascimento"
+    ],
+    "distractores": [
+      "Ronaldo",
+      "Zico",
+      "Garrincha"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-009",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club argentino es apodado \"el Xeneize\"?",
+    "respuesta": "Boca Juniors",
+    "aceptadas": [
+      "Boca Juniors",
+      "Boca"
+    ],
+    "distractores": [
+      "River Plate",
+      "Racing Club",
+      "San Lorenzo"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-010",
+    "categoria": "deportes",
+    "pregunta": "¿En qué club español jugó Lionel Messi desde sus inicios como profesional hasta 2021?",
+    "respuesta": "Barcelona",
+    "aceptadas": [
+      "Barcelona",
+      "FC Barcelona",
+      "Barça",
+      "Barca"
+    ],
+    "distractores": [
+      "Real Madrid",
+      "Atlético de Madrid",
+      "Sevilla"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-011",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección le ganó a Argentina la final del Mundial de Brasil 2014?",
+    "respuesta": "Alemania",
+    "aceptadas": [
+      "Alemania"
+    ],
+    "distractores": [
+      "Brasil",
+      "Países Bajos",
+      "España"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-012",
+    "categoria": "deportes",
+    "pregunta": "¿Cómo se llama el principal torneo internacional de clubes de Sudamérica?",
+    "respuesta": "Copa Libertadores",
+    "aceptadas": [
+      "Copa Libertadores",
+      "Libertadores",
+      "Copa Libertadores de América"
+    ],
+    "distractores": [
+      "Copa Sudamericana",
+      "Copa América",
+      "Recopa Sudamericana"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-013",
+    "categoria": "deportes",
+    "pregunta": "¿Qué delantero argentino era apodado \"Batigol\"?",
+    "respuesta": "Gabriel Batistuta",
+    "aceptadas": [
+      "Gabriel Batistuta",
+      "Batistuta",
+      "Bati"
+    ],
+    "distractores": [
+      "Hernán Crespo",
+      "Claudio Caniggia",
+      "Gonzalo Higuaín"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-014",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista argentino ganó el US Open de 2009 venciendo a Roger Federer en la final?",
+    "respuesta": "Juan Martín del Potro",
+    "aceptadas": [
+      "Juan Martín del Potro",
+      "Del Potro",
+      "Delpo"
+    ],
+    "distractores": [
+      "David Nalbandian",
+      "Gastón Gaudio",
+      "Guillermo Coria"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-015",
+    "categoria": "deportes",
+    "pregunta": "¿Sobre qué superficie se juega el torneo de Roland Garros?",
+    "respuesta": "Polvo de ladrillo",
+    "aceptadas": [
+      "Polvo de ladrillo",
+      "Ladrillo",
+      "Arcilla",
+      "Tierra batida"
+    ],
+    "distractores": [
+      "Césped",
+      "Cemento",
+      "Carpeta"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-016",
+    "categoria": "deportes",
+    "pregunta": "¿Qué torneo de Grand Slam se juega sobre césped?",
+    "respuesta": "Wimbledon",
+    "aceptadas": [
+      "Wimbledon"
+    ],
+    "distractores": [
+      "Roland Garros",
+      "US Open",
+      "Abierto de Australia"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-017",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista suizo ganó ocho veces el torneo de Wimbledon?",
+    "respuesta": "Roger Federer",
+    "aceptadas": [
+      "Roger Federer",
+      "Federer"
+    ],
+    "distractores": [
+      "Rafael Nadal",
+      "Pete Sampras",
+      "Björn Borg"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-018",
+    "categoria": "deportes",
+    "pregunta": "¿Qué basquetbolista argentino ganó cuatro anillos de la NBA con los San Antonio Spurs?",
+    "respuesta": "Manu Ginóbili",
+    "aceptadas": [
+      "Manu Ginóbili",
+      "Ginóbili",
+      "Emanuel Ginóbili",
+      "Manu"
+    ],
+    "distractores": [
+      "Luis Scola",
+      "Andrés Nocioni",
+      "Fabricio Oberto"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-019",
+    "categoria": "deportes",
+    "pregunta": "¿Con qué equipo ganó Michael Jordan sus seis títulos de la NBA?",
+    "respuesta": "Chicago Bulls",
+    "aceptadas": [
+      "Chicago Bulls",
+      "Bulls",
+      "Chicago"
+    ],
+    "distractores": [
+      "Los Angeles Lakers",
+      "Boston Celtics",
+      "Detroit Pistons"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-020",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos campeonatos mundiales de Fórmula 1 ganó Juan Manuel Fangio?",
+    "respuesta": "5",
+    "aceptadas": [
+      "5",
+      "Cinco"
+    ],
+    "distractores": [
+      "4",
+      "6",
+      "7"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-021",
+    "categoria": "deportes",
+    "pregunta": "¿Qué piloto brasileño de Fórmula 1 murió en el Gran Premio de San Marino, en Imola, en 1994?",
+    "respuesta": "Ayrton Senna",
+    "aceptadas": [
+      "Ayrton Senna",
+      "Senna"
+    ],
+    "distractores": [
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Rubens Barrichello"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-022",
+    "categoria": "deportes",
+    "pregunta": "¿Qué velocista jamaiquino ganó los 100 metros llanos en los Juegos Olímpicos de 2008, 2012 y 2016?",
+    "respuesta": "Usain Bolt",
+    "aceptadas": [
+      "Usain Bolt",
+      "Bolt"
+    ],
+    "distractores": [
+      "Yohan Blake",
+      "Asafa Powell",
+      "Justin Gatlin"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-023",
+    "categoria": "deportes",
+    "pregunta": "¿Cómo se llama la selección argentina masculina de rugby?",
+    "respuesta": "Los Pumas",
+    "aceptadas": [
+      "Los Pumas",
+      "Pumas"
+    ],
+    "distractores": [
+      "Los Leones",
+      "Los Teros",
+      "Los Cóndores"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-024",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección de rugby es conocida como los \"All Blacks\"?",
+    "respuesta": "Nueva Zelanda",
+    "aceptadas": [
+      "Nueva Zelanda"
+    ],
+    "distractores": [
+      "Australia",
+      "Sudáfrica",
+      "Inglaterra"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "dep-025",
+    "categoria": "deportes",
+    "pregunta": "¿Contra qué selección jugó Argentina la final del Mundial 1978?",
+    "respuesta": "Países Bajos",
+    "aceptadas": [
+      "Países Bajos",
+      "Holanda"
+    ],
+    "distractores": [
+      "Alemania",
+      "Brasil",
+      "Italia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-026",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugador argentino fue el goleador del Mundial 1978?",
+    "respuesta": "Mario Kempes",
+    "aceptadas": [
+      "Mario Kempes",
+      "Kempes",
+      "Mario Alberto Kempes"
+    ],
+    "distractores": [
+      "Leopoldo Luque",
+      "Daniel Bertoni",
+      "Osvaldo Ardiles"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-027",
+    "categoria": "deportes",
+    "pregunta": "¿Quién fue el director técnico de Argentina campeona del Mundial 1978?",
+    "respuesta": "César Luis Menotti",
+    "aceptadas": [
+      "César Luis Menotti",
+      "César Menotti",
+      "Menotti"
+    ],
+    "distractores": [
+      "Carlos Bilardo",
+      "Alfio Basile",
+      "Juan Carlos Lorenzo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-028",
+    "categoria": "deportes",
+    "pregunta": "¿Quién fue el director técnico de Argentina campeona del Mundial 1986?",
+    "respuesta": "Carlos Bilardo",
+    "aceptadas": [
+      "Carlos Bilardo",
+      "Bilardo",
+      "Carlos Salvador Bilardo"
+    ],
+    "distractores": [
+      "César Luis Menotti",
+      "Alfio Basile",
+      "José Pekerman"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-029",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club de Avellaneda es apodado \"La Academia\"?",
+    "respuesta": "Racing Club",
+    "aceptadas": [
+      "Racing Club",
+      "Racing",
+      "Racing Club de Avellaneda"
+    ],
+    "distractores": [
+      "Independiente",
+      "Arsenal de Sarandí",
+      "Dock Sud"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-030",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club argentino, nacido en el barrio de Boedo, es apodado \"el Ciclón\"?",
+    "respuesta": "San Lorenzo",
+    "aceptadas": [
+      "San Lorenzo",
+      "San Lorenzo de Almagro"
+    ],
+    "distractores": [
+      "Huracán",
+      "Vélez Sarsfield",
+      "Ferro Carril Oeste"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-031",
+    "categoria": "deportes",
+    "pregunta": "¿Cuál es el clásico rival de Rosario Central?",
+    "respuesta": "Newell's Old Boys",
+    "aceptadas": [
+      "Newell's Old Boys",
+      "Newell's",
+      "Newells",
+      "Newells Old Boys"
+    ],
+    "distractores": [
+      "Colón",
+      "Unión",
+      "Talleres"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-032",
+    "categoria": "deportes",
+    "pregunta": "¿En qué club italiano jugó Maradona y ganó dos campeonatos de la Serie A?",
+    "respuesta": "Napoli",
+    "aceptadas": [
+      "Napoli",
+      "Nápoles",
+      "SSC Napoli"
+    ],
+    "distractores": [
+      "Juventus",
+      "Milan",
+      "Roma"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-033",
+    "categoria": "deportes",
+    "pregunta": "¿Qué futbolista argentino, apodado \"la Saeta Rubia\", fue figura del Real Madrid en los años 50?",
+    "respuesta": "Alfredo Di Stéfano",
+    "aceptadas": [
+      "Alfredo Di Stéfano",
+      "Di Stéfano",
+      "Di Stefano"
+    ],
+    "distractores": [
+      "Omar Sívori",
+      "Ángel Labruna",
+      "José Manuel Moreno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-034",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista argentino ganó Roland Garros en 2004?",
+    "respuesta": "Gastón Gaudio",
+    "aceptadas": [
+      "Gastón Gaudio",
+      "Gaudio"
+    ],
+    "distractores": [
+      "Guillermo Coria",
+      "David Nalbandian",
+      "Guillermo Vilas"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-035",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista argentino ganó Roland Garros y el US Open en 1977?",
+    "respuesta": "Guillermo Vilas",
+    "aceptadas": [
+      "Guillermo Vilas",
+      "Vilas"
+    ],
+    "distractores": [
+      "José Luis Clerc",
+      "Gastón Gaudio",
+      "Juan Martín del Potro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-036",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista argentina ganó el US Open de 1990?",
+    "respuesta": "Gabriela Sabatini",
+    "aceptadas": [
+      "Gabriela Sabatini",
+      "Sabatini",
+      "Gaby Sabatini"
+    ],
+    "distractores": [
+      "Paola Suárez",
+      "Gisela Dulko",
+      "Mercedes Paz"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-037",
+    "categoria": "deportes",
+    "pregunta": "¿En qué año ganó Argentina su primera Copa Davis de tenis?",
+    "respuesta": "2016",
+    "aceptadas": [
+      "2016"
+    ],
+    "distractores": [
+      "2008",
+      "1981",
+      "1990"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-038",
+    "categoria": "deportes",
+    "pregunta": "¿En qué ciudad ganó la selección argentina de básquet la medalla de oro olímpica?",
+    "respuesta": "Atenas",
+    "aceptadas": [
+      "Atenas",
+      "Atenas 2004"
+    ],
+    "distractores": [
+      "Pekín",
+      "Sídney",
+      "Londres"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-039",
+    "categoria": "deportes",
+    "pregunta": "¿Quién fue el capitán que levantó la Copa del Mundo para Argentina en 1978?",
+    "respuesta": "Daniel Passarella",
+    "aceptadas": [
+      "Daniel Passarella",
+      "Passarella"
+    ],
+    "distractores": [
+      "Mario Kempes",
+      "Ubaldo Fillol",
+      "Osvaldo Ardiles"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-040",
+    "categoria": "deportes",
+    "pregunta": "¿Qué piloto santafesino de Fórmula 1 era apodado \"Lole\"?",
+    "respuesta": "Carlos Reutemann",
+    "aceptadas": [
+      "Carlos Reutemann",
+      "Reutemann"
+    ],
+    "distractores": [
+      "José Froilán González",
+      "Oscar Gálvez",
+      "Onofre Marimón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-041",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista argentino, finalista de Roland Garros 2004, era apodado \"el Mago\"?",
+    "respuesta": "Guillermo Coria",
+    "aceptadas": [
+      "Guillermo Coria",
+      "Coria"
+    ],
+    "distractores": [
+      "David Nalbandian",
+      "Mariano Puerta",
+      "Agustín Calleri"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-042",
+    "categoria": "deportes",
+    "pregunta": "¿Qué boxeador santafesino fue campeón mundial de los pesos medianos entre 1970 y 1977?",
+    "respuesta": "Carlos Monzón",
+    "aceptadas": [
+      "Carlos Monzón",
+      "Monzón"
+    ],
+    "distractores": [
+      "Oscar Bonavena",
+      "Nicolino Locche",
+      "Víctor Galíndez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-043",
+    "categoria": "deportes",
+    "pregunta": "¿Qué golfista argentino ganó el US Open de golf en 2007?",
+    "respuesta": "Ángel Cabrera",
+    "aceptadas": [
+      "Ángel Cabrera",
+      "Cabrera",
+      "Pato Cabrera"
+    ],
+    "distractores": [
+      "Roberto De Vicenzo",
+      "Eduardo Romero",
+      "Andrés Romero"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-044",
+    "categoria": "deportes",
+    "pregunta": "¿Qué judoca argentina, apodada \"la Peque\", ganó la medalla de oro en Río 2016?",
+    "respuesta": "Paula Pareto",
+    "aceptadas": [
+      "Paula Pareto",
+      "Pareto",
+      "Peque Pareto"
+    ],
+    "distractores": [
+      "Cecilia Carranza",
+      "Luciana Aymar",
+      "Georgina Bardach"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-045",
+    "categoria": "deportes",
+    "pregunta": "¿Qué arquero argentino se hizo famoso atajando penales en el Mundial de Italia 1990?",
+    "respuesta": "Sergio Goycochea",
+    "aceptadas": [
+      "Sergio Goycochea",
+      "Goycochea",
+      "Goyco"
+    ],
+    "distractores": [
+      "Nery Pumpido",
+      "Luis Islas",
+      "Carlos Roa"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-046",
+    "categoria": "deportes",
+    "pregunta": "¿Quién marcó el gol de Argentina en la final de la Copa América 2021 ante Brasil?",
+    "respuesta": "Ángel Di María",
+    "aceptadas": [
+      "Ángel Di María",
+      "Di María",
+      "Di Maria",
+      "Fideo"
+    ],
+    "distractores": [
+      "Lautaro Martínez",
+      "Lionel Messi",
+      "Rodrigo De Paul"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-047",
+    "categoria": "deportes",
+    "pregunta": "¿Qué noble francés impulsó la creación de los Juegos Olímpicos modernos?",
+    "respuesta": "Pierre de Coubertin",
+    "aceptadas": [
+      "Pierre de Coubertin",
+      "Coubertin",
+      "Barón de Coubertin"
+    ],
+    "distractores": [
+      "Avery Brundage",
+      "Juan Antonio Samaranch",
+      "Jacques Rogge"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-048",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugadora de Las Leonas, apodada \"la Maga\", fue elegida ocho veces mejor jugadora de hockey del mundo?",
+    "respuesta": "Luciana Aymar",
+    "aceptadas": [
+      "Luciana Aymar",
+      "Aymar",
+      "Lucha Aymar"
+    ],
+    "distractores": [
+      "Carla Rebecchi",
+      "Delfina Merino",
+      "Soledad García"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-049",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos puntos vale un try en el rugby?",
+    "respuesta": "5",
+    "aceptadas": [
+      "5",
+      "Cinco"
+    ],
+    "distractores": [
+      "3",
+      "4",
+      "7"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-050",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos jugadores por equipo hay en cancha en el rugby tradicional (no seven)?",
+    "respuesta": "15",
+    "aceptadas": [
+      "15",
+      "Quince"
+    ],
+    "distractores": [
+      "11",
+      "13",
+      "12"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "dep-051",
+    "categoria": "deportes",
+    "pregunta": "¿Quién marcó el gol del triunfo argentino por 3 a 2 en la final del Mundial 1986?",
+    "respuesta": "Jorge Burruchaga",
+    "aceptadas": [
+      "Jorge Burruchaga",
+      "Burruchaga"
+    ],
+    "distractores": [
+      "Jorge Valdano",
+      "Diego Maradona",
+      "José Luis Brown"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-052",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club argentino le ganó la Copa Intercontinental de 1968 al Manchester United?",
+    "respuesta": "Estudiantes de La Plata",
+    "aceptadas": [
+      "Estudiantes de La Plata",
+      "Estudiantes"
+    ],
+    "distractores": [
+      "Racing Club",
+      "Independiente",
+      "Boca Juniors"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-053",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugador alemán marcó el único gol de la final del Mundial 2014?",
+    "respuesta": "Mario Götze",
+    "aceptadas": [
+      "Mario Götze",
+      "Götze",
+      "Gotze",
+      "Goetze"
+    ],
+    "distractores": [
+      "Thomas Müller",
+      "Miroslav Klose",
+      "Toni Kroos"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-054",
+    "categoria": "deportes",
+    "pregunta": "¿Qué profesor canadiense inventó el básquet en 1891?",
+    "respuesta": "James Naismith",
+    "aceptadas": [
+      "James Naismith",
+      "Naismith"
+    ],
+    "distractores": [
+      "William Morgan",
+      "Walter Camp",
+      "Abner Doubleday"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-055",
+    "categoria": "deportes",
+    "pregunta": "¿Qué boxeador fue el primer argentino campeón mundial profesional, en 1954?",
+    "respuesta": "Pascual Pérez",
+    "aceptadas": [
+      "Pascual Pérez",
+      "Pérez"
+    ],
+    "distractores": [
+      "Carlos Monzón",
+      "Nicolino Locche",
+      "Horacio Accavallo"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-056",
+    "categoria": "deportes",
+    "pregunta": "¿Qué golfista argentino ganó el Abierto Británico en 1967?",
+    "respuesta": "Roberto De Vicenzo",
+    "aceptadas": [
+      "Roberto De Vicenzo",
+      "De Vicenzo"
+    ],
+    "distractores": [
+      "Ángel Cabrera",
+      "Eduardo Romero",
+      "Vicente Fernández"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-057",
+    "categoria": "deportes",
+    "pregunta": "¿Quién fue el arquero titular de Argentina en el Mundial 1978?",
+    "respuesta": "Ubaldo Fillol",
+    "aceptadas": [
+      "Ubaldo Fillol",
+      "Fillol",
+      "Pato Fillol",
+      "Ubaldo Matildo Fillol"
+    ],
+    "distractores": [
+      "Nery Pumpido",
+      "Hugo Gatti",
+      "Sergio Goycochea"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-058",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club ganó la primera edición de la Copa Libertadores, en 1960?",
+    "respuesta": "Peñarol",
+    "aceptadas": [
+      "Peñarol",
+      "Penarol"
+    ],
+    "distractores": [
+      "Nacional",
+      "Independiente",
+      "Santos"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-059",
+    "categoria": "deportes",
+    "pregunta": "¿Qué piloto argentino le dio a Ferrari su primera victoria en el Mundial de Fórmula 1, en Silverstone 1951?",
+    "respuesta": "José Froilán González",
+    "aceptadas": [
+      "José Froilán González",
+      "Froilán González",
+      "Froilán",
+      "González"
+    ],
+    "distractores": [
+      "Juan Manuel Fangio",
+      "Onofre Marimón",
+      "Roberto Mieres"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "dep-060",
+    "categoria": "deportes",
+    "pregunta": "¿En qué año ganó Argentina su primer Campeonato Sudamericano de fútbol (actual Copa América)?",
+    "respuesta": "1921",
+    "aceptadas": [
+      "1921"
+    ],
+    "distractores": [
+      "1916",
+      "1937",
+      "1947"
+    ],
+    "dificultad": 3
+  }
+]

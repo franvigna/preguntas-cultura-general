@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ent-001",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién dirigió la película \"Titanic\" (1997)?",
+    "respuesta": "James Cameron",
+    "aceptadas": ["James Cameron", "Cameron"],
+    "distractores": ["Steven Spielberg", "Ridley Scott", "Robert Zemeckis"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-002",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el ratón más famoso de Walt Disney, novio de Minnie?",
+    "respuesta": "Mickey Mouse",
+    "aceptadas": ["Mickey Mouse", "Mickey", "Ratón Mickey"],
+    "distractores": ["Jerry", "Speedy González", "Stuart Little"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-003",
+    "categoria": "entretenimiento",
+    "pregunta": "¿De qué ciudad inglesa eran originarios los Beatles?",
+    "respuesta": "Liverpool",
+    "aceptadas": ["Liverpool"],
+    "distractores": ["Londres", "Manchester", "Birmingham"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-004",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda argentina formaron Gustavo Cerati, Zeta Bosio y Charly Alberti?",
+    "respuesta": "Soda Stereo",
+    "aceptadas": ["Soda Stereo", "Soda"],
+    "distractores": ["Los Fabulosos Cadillacs", "Enanitos Verdes", "Virus"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-005",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantante es conocido mundialmente como \"el Rey del Pop\"?",
+    "respuesta": "Michael Jackson",
+    "aceptadas": ["Michael Jackson", "Jackson"],
+    "distractores": ["Prince", "Elvis Presley", "Freddie Mercury"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-006",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el único hijo varón de Homero y Marge Simpson?",
+    "respuesta": "Bart",
+    "aceptadas": ["Bart", "Bart Simpson"],
+    "distractores": ["Milhouse", "Nelson", "Todd"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-007",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué película de Spielberg (1975) un enorme tiburón blanco aterroriza la isla de Amity?",
+    "respuesta": "Tiburón",
+    "aceptadas": ["Tiburón", "Jaws"],
+    "distractores": ["Orca", "Piraña", "Mar abierto"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-008",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó al capitán Jack Sparrow en \"Piratas del Caribe\"?",
+    "respuesta": "Johnny Depp",
+    "aceptadas": ["Johnny Depp", "Depp"],
+    "distractores": ["Orlando Bloom", "Brad Pitt", "Keanu Reeves"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-009",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué villano de \"Star Wars\" le revela a Luke Skywalker \"Yo soy tu padre\"?",
+    "respuesta": "Darth Vader",
+    "aceptadas": ["Darth Vader", "Vader", "Anakin Skywalker", "Anakin"],
+    "distractores": ["Darth Maul", "Emperador Palpatine", "Kylo Ren"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-010",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué historietista argentino creó a Mafalda?",
+    "respuesta": "Quino",
+    "aceptadas": ["Quino", "Joaquín Lavado", "Joaquín Salvador Lavado", "Lavado"],
+    "distractores": ["Roberto Fontanarrosa", "Caloi", "Liniers"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-011",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico fue el líder de Sui Generis y de Serú Girán?",
+    "respuesta": "Charly García",
+    "aceptadas": ["Charly García", "Charly", "Carlos García Moreno"],
+    "distractores": ["Luis Alberto Spinetta", "Fito Páez", "León Gieco"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-012",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el perro beagle de Charlie Brown?",
+    "respuesta": "Snoopy",
+    "aceptadas": ["Snoopy"],
+    "distractores": ["Pluto", "Odie", "Scooby-Doo"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-013",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué superhéroe es en realidad el millonario Bruce Wayne?",
+    "respuesta": "Batman",
+    "aceptadas": ["Batman"],
+    "distractores": ["Superman", "Iron Man", "Flecha Verde"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-014",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor protagonizó \"Forrest Gump\" (1994)?",
+    "respuesta": "Tom Hanks",
+    "aceptadas": ["Tom Hanks", "Hanks"],
+    "distractores": ["Kevin Costner", "Robin Williams", "Tom Cruise"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-015",
+    "categoria": "entretenimiento",
+    "pregunta": "¿De qué banda británica era cantante Freddie Mercury?",
+    "respuesta": "Queen",
+    "aceptadas": ["Queen"],
+    "distractores": ["The Rolling Stones", "Led Zeppelin", "The Who"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-016",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué serie un grupo de seis amigos se junta en el café Central Perk de Nueva York?",
+    "respuesta": "Friends",
+    "aceptadas": ["Friends"],
+    "distractores": ["Seinfeld", "How I Met Your Mother", "Will & Grace"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-017",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el ogro verde protagonista de la saga animada de DreamWorks que vive en un pantano?",
+    "respuesta": "Shrek",
+    "aceptadas": ["Shrek"],
+    "distractores": ["Gru", "Po", "Alex"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-018",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué serie el profesor de química Walter White se convierte en fabricante de metanfetamina?",
+    "respuesta": "Breaking Bad",
+    "aceptadas": ["Breaking Bad"],
+    "distractores": ["Ozark", "Narcos", "Los Soprano"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-019",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué personaje de Chespirito vive en un barril de la vecindad?",
+    "respuesta": "El Chavo",
+    "aceptadas": ["El Chavo", "Chavo", "El Chavo del Ocho", "El Chavo del 8"],
+    "distractores": ["Quico", "Don Ramón", "El Chapulín Colorado"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-020",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué película de Disney de 1994 cuenta la historia del cachorro de león Simba?",
+    "respuesta": "El Rey León",
+    "aceptadas": ["El Rey León", "Rey León", "The Lion King"],
+    "distractores": ["Tarzán", "El libro de la selva", "Bambi"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-021",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama la famosa muñeca de Mattel cuyo novio es Ken?",
+    "respuesta": "Barbie",
+    "aceptadas": ["Barbie"],
+    "distractores": ["Polly Pocket", "Bratz", "Sindy"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-022",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué saga el hobbit Frodo debe destruir un anillo en el Monte del Destino?",
+    "respuesta": "El Señor de los Anillos",
+    "aceptadas": ["El Señor de los Anillos", "Señor de los Anillos", "The Lord of the Rings"],
+    "distractores": ["Las Crónicas de Narnia", "Harry Potter", "Juego de Tronos"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-023",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantante es conocido como \"el Rey del Rock and Roll\"?",
+    "respuesta": "Elvis Presley",
+    "aceptadas": ["Elvis Presley", "Elvis", "Presley"],
+    "distractores": ["Chuck Berry", "Little Richard", "Jerry Lee Lewis"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-024",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué personaje de \"Toy Story\" dice \"¡Hasta el infinito y más allá!\"?",
+    "respuesta": "Buzz Lightyear",
+    "aceptadas": ["Buzz Lightyear", "Buzz"],
+    "distractores": ["Woody", "Rex", "Jessie"],
+    "dificultad": 1
+  },
+  {
+    "id": "ent-025",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué director estadounidense dirigió \"Pulp Fiction\" (1994)?",
+    "respuesta": "Quentin Tarantino",
+    "aceptadas": ["Quentin Tarantino", "Tarantino"],
+    "distractores": ["Martin Scorsese", "Guy Ritchie", "Robert Rodriguez"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-026",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué película de Juan José Campanella, protagonizada por Ricardo Darín, ganó el Oscar a mejor película extranjera?",
+    "respuesta": "El secreto de sus ojos",
+    "aceptadas": ["El secreto de sus ojos", "Secreto de sus ojos", "The Secret in Their Eyes"],
+    "distractores": ["Relatos salvajes", "Nueve reinas", "El hijo de la novia"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-027",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué película de Luis Puenzo, protagonizada por Norma Aleandro, le dio a la Argentina su primer Oscar en 1986?",
+    "respuesta": "La historia oficial",
+    "aceptadas": ["La historia oficial", "Historia oficial", "The Official Story"],
+    "distractores": ["Camila", "Esperando la carroza", "La Patagonia rebelde"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-028",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó al Guasón en el \"Batman\" de Tim Burton (1989)?",
+    "respuesta": "Jack Nicholson",
+    "aceptadas": ["Jack Nicholson", "Nicholson"],
+    "distractores": ["Heath Ledger", "Joaquin Phoenix", "Jared Leto"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-029",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda de rock argentino tuvo como cantante al Indio Solari y como guitarrista a Skay Beilinson?",
+    "respuesta": "Patricio Rey y sus Redonditos de Ricota",
+    "aceptadas": ["Patricio Rey y sus Redonditos de Ricota", "Los Redondos", "Redondos", "Los Redonditos de Ricota", "Redonditos de Ricota", "Patricio Rey"],
+    "distractores": ["Sumo", "Los Piojos", "La Renga"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-030",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda británica grabó el disco \"The Dark Side of the Moon\" (1973)?",
+    "respuesta": "Pink Floyd",
+    "aceptadas": ["Pink Floyd"],
+    "distractores": ["Led Zeppelin", "Genesis", "Deep Purple"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-031",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó a Don Vito Corleone en \"El Padrino\" (1972)?",
+    "respuesta": "Marlon Brando",
+    "aceptadas": ["Marlon Brando", "Brando"],
+    "distractores": ["Al Pacino", "Robert Duvall", "James Caan"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-032",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué director, apodado \"el maestro del suspenso\", filmó \"Psicosis\" (1960)?",
+    "respuesta": "Alfred Hitchcock",
+    "aceptadas": ["Alfred Hitchcock", "Hitchcock"],
+    "distractores": ["Orson Welles", "Stanley Kubrick", "Billy Wilder"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-033",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué serie de HBO las casas Stark y Lannister se disputan el Trono de Hierro?",
+    "respuesta": "Game of Thrones",
+    "aceptadas": ["Game of Thrones", "Juego de Tronos"],
+    "distractores": ["The Witcher", "Vikingos", "The Last Kingdom"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-034",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué ex Beatle lanzó la canción \"Imagine\" en 1971?",
+    "respuesta": "John Lennon",
+    "aceptadas": ["John Lennon", "Lennon"],
+    "distractores": ["Paul McCartney", "George Harrison", "Ringo Starr"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-035",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico rosarino editó en 1992 el disco \"El amor después del amor\"?",
+    "respuesta": "Fito Páez",
+    "aceptadas": ["Fito Páez", "Fito", "Páez", "Rodolfo Páez"],
+    "distractores": ["Andrés Calamaro", "Charly García", "Gustavo Cerati"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-036",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Por qué película ganó Leonardo DiCaprio su primer Oscar como mejor actor?",
+    "respuesta": "El renacido",
+    "aceptadas": ["El renacido", "Renacido", "The Revenant"],
+    "distractores": ["El lobo de Wall Street", "El aviador", "Django sin cadenas"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-037",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico de origen italiano fue el cantante y líder de la banda Sumo?",
+    "respuesta": "Luca Prodan",
+    "aceptadas": ["Luca Prodan", "Prodan", "Luca"],
+    "distractores": ["Pappo", "Miguel Abuelo", "Andrés Calamaro"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-038",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cuál fue el primer largometraje hecho íntegramente con animación por computadora, estrenado por Pixar en 1995?",
+    "respuesta": "Toy Story",
+    "aceptadas": ["Toy Story"],
+    "distractores": ["Bichos", "Shrek", "Buscando a Nemo"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-039",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda estadounidense grabó la canción \"Hotel California\"?",
+    "respuesta": "Eagles",
+    "aceptadas": ["Eagles", "The Eagles", "Los Eagles"],
+    "distractores": ["Fleetwood Mac", "The Doors", "Lynyrd Skynyrd"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-040",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actriz protagonizó \"Desayuno en Tiffany's\" (1961) como Holly Golightly?",
+    "respuesta": "Audrey Hepburn",
+    "aceptadas": ["Audrey Hepburn", "Hepburn"],
+    "distractores": ["Marilyn Monroe", "Grace Kelly", "Elizabeth Taylor"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-041",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantante tucumana de folklore era apodada \"La Negra\"?",
+    "respuesta": "Mercedes Sosa",
+    "aceptadas": ["Mercedes Sosa", "Sosa", "La Negra Sosa"],
+    "distractores": ["Soledad Pastorutti", "Tita Merello", "Violeta Parra"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-042",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué serie trabajan Michael Scott y Dwight Schrute en la papelera Dunder Mifflin?",
+    "respuesta": "The Office",
+    "aceptadas": ["The Office", "La Oficina", "Office"],
+    "distractores": ["Parks and Recreation", "Brooklyn Nine-Nine", "Community"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-043",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantante de tango es conocido como \"el Zorzal Criollo\"?",
+    "respuesta": "Carlos Gardel",
+    "aceptadas": ["Carlos Gardel", "Gardel"],
+    "distractores": ["Julio Sosa", "Roberto Goyeneche", "Edmundo Rivero"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-044",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué director filmó \"2001: Odisea del espacio\" (1968)?",
+    "respuesta": "Stanley Kubrick",
+    "aceptadas": ["Stanley Kubrick", "Kubrick"],
+    "distractores": ["Ridley Scott", "Andréi Tarkovski", "George Lucas"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-045",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico argentino formó las bandas Almendra, Pescado Rabioso e Invisible?",
+    "respuesta": "Luis Alberto Spinetta",
+    "aceptadas": ["Luis Alberto Spinetta", "Spinetta", "El Flaco Spinetta"],
+    "distractores": ["Charly García", "Pappo", "Litto Nebbia"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-046",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama la nave espacial de Han Solo en \"Star Wars\"?",
+    "respuesta": "Halcón Milenario",
+    "aceptadas": ["Halcón Milenario", "Millennium Falcon"],
+    "distractores": ["Ala-X", "Destructor Estelar", "Estrella de la Muerte"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-047",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué director japonés del Studio Ghibli dirigió \"El viaje de Chihiro\"?",
+    "respuesta": "Hayao Miyazaki",
+    "aceptadas": ["Hayao Miyazaki", "Miyazaki"],
+    "distractores": ["Akira Kurosawa", "Isao Takahata", "Makoto Shinkai"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-048",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cuál fue el primer largometraje animado de Walt Disney, estrenado en 1937?",
+    "respuesta": "Blancanieves y los siete enanos",
+    "aceptadas": ["Blancanieves y los siete enanos", "Blancanieves", "Blanca Nieves", "Snow White", "Snow White and the Seven Dwarfs"],
+    "distractores": ["Pinocho", "Fantasía", "Bambi"],
+    "dificultad": 2
+  },
+  {
+    "id": "ent-049",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién dirigió y protagonizó \"El ciudadano Kane\" (1941)?",
+    "respuesta": "Orson Welles",
+    "aceptadas": ["Orson Welles", "Welles"],
+    "distractores": ["John Ford", "Frank Capra", "Howard Hawks"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-050",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué director argentino filmó \"Nueve reinas\" (2000)?",
+    "respuesta": "Fabián Bielinsky",
+    "aceptadas": ["Fabián Bielinsky", "Bielinsky"],
+    "distractores": ["Pablo Trapero", "Adrián Caetano", "Marcelo Piñeyro"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-051",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cuál era el nombre real de Freddie Mercury?",
+    "respuesta": "Farrokh Bulsara",
+    "aceptadas": ["Farrokh Bulsara", "Bulsara", "Farrok Bulsara"],
+    "distractores": ["Gordon Sumner", "David Jones", "Paul Hewson"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-052",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién fue el cantante de la banda platense Virus, que hizo bailar a los 80 con \"Wadu Wadu\"?",
+    "respuesta": "Federico Moura",
+    "aceptadas": ["Federico Moura", "Moura"],
+    "distractores": ["Miguel Mateos", "Daniel Melero", "Pipo Cipolatti"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-053",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el personaje de Ricardo Darín en \"El secreto de sus ojos\"?",
+    "respuesta": "Benjamín Espósito",
+    "aceptadas": ["Benjamín Espósito", "Espósito", "Benjamín"],
+    "distractores": ["Pablo Sandoval", "Ricardo Morales", "Isidoro Gómez"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-054",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actriz interpretó a Scarlett O'Hara en \"Lo que el viento se llevó\" (1939)?",
+    "respuesta": "Vivien Leigh",
+    "aceptadas": ["Vivien Leigh", "Leigh"],
+    "distractores": ["Bette Davis", "Olivia de Havilland", "Katharine Hepburn"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-055",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantante británico se llama en realidad Reginald Dwight?",
+    "respuesta": "Elton John",
+    "aceptadas": ["Elton John"],
+    "distractores": ["Rod Stewart", "David Bowie", "Sting"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-056",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor creó la música de \"Star Wars\", \"Tiburón\" e \"Indiana Jones\"?",
+    "respuesta": "John Williams",
+    "aceptadas": ["John Williams", "Williams"],
+    "distractores": ["Hans Zimmer", "Ennio Morricone", "Jerry Goldsmith"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-057",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda grabó en 1967 \"La balsa\", considerada uno de los primeros éxitos del rock argentino?",
+    "respuesta": "Los Gatos",
+    "aceptadas": ["Los Gatos", "Gatos"],
+    "distractores": ["Almendra", "Manal", "Los Abuelos de la Nada"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-058",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué director argentino filmó \"Relatos salvajes\" (2014)?",
+    "respuesta": "Damián Szifron",
+    "aceptadas": ["Damián Szifron", "Szifron"],
+    "distractores": ["Juan José Campanella", "Pablo Trapero", "Lucrecia Martel"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-059",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué guitarrista tocó una versión distorsionada del himno de Estados Unidos en el festival de Woodstock de 1969?",
+    "respuesta": "Jimi Hendrix",
+    "aceptadas": ["Jimi Hendrix", "Hendrix"],
+    "distractores": ["Eric Clapton", "Carlos Santana", "Jimmy Page"],
+    "dificultad": 3
+  },
+  {
+    "id": "ent-060",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el personaje de Humphrey Bogart, dueño de un café, en \"Casablanca\" (1942)?",
+    "respuesta": "Rick Blaine",
+    "aceptadas": ["Rick Blaine", "Rick"],
+    "distractores": ["Victor Laszlo", "Louis Renault", "Sam"],
+    "dificultad": 3
+  }
+]

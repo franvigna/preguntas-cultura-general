@@ -1,0 +1,976 @@
+[
+  {
+    "id": "geo-001",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Japón?",
+    "respuesta": "Tokio",
+    "aceptadas": [
+      "Tokio",
+      "Tokyo"
+    ],
+    "distractores": [
+      "Kioto",
+      "Osaka",
+      "Seúl"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-002",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el océano más grande del mundo?",
+    "respuesta": "Pacífico",
+    "aceptadas": [
+      "Pacífico",
+      "Océano Pacífico"
+    ],
+    "distractores": [
+      "Atlántico",
+      "Índico",
+      "Ártico"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-003",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+    "respuesta": "Everest",
+    "aceptadas": [
+      "Everest",
+      "Monte Everest",
+      "Chomolungma",
+      "Sagarmatha"
+    ],
+    "distractores": [
+      "K2",
+      "Kanchenjunga",
+      "Aconcagua"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-004",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país más extenso del mundo?",
+    "respuesta": "Rusia",
+    "aceptadas": [
+      "Rusia",
+      "Federación Rusa"
+    ],
+    "distractores": [
+      "Canadá",
+      "China",
+      "Estados Unidos"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-005",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el desierto cálido más grande del mundo?",
+    "respuesta": "Sahara",
+    "aceptadas": [
+      "Sahara",
+      "Desierto del Sahara"
+    ],
+    "distractores": [
+      "Gobi",
+      "Kalahari",
+      "Atacama"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-006",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa la ciudad de El Cairo?",
+    "respuesta": "Nilo",
+    "aceptadas": [
+      "Nilo",
+      "Río Nilo"
+    ],
+    "distractores": [
+      "Tigris",
+      "Éufrates",
+      "Jordán"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-007",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país más poblado de Sudamérica?",
+    "respuesta": "Brasil",
+    "aceptadas": [
+      "Brasil",
+      "Brazil"
+    ],
+    "distractores": [
+      "Colombia",
+      "Argentina",
+      "Perú"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-008",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país europeo tiene forma de bota en el mapa?",
+    "respuesta": "Italia",
+    "aceptadas": [
+      "Italia",
+      "Italy"
+    ],
+    "distractores": [
+      "Grecia",
+      "Portugal",
+      "Croacia"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-009",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene una hoja de arce roja en su bandera?",
+    "respuesta": "Canadá",
+    "aceptadas": [
+      "Canadá"
+    ],
+    "distractores": [
+      "Austria",
+      "Perú",
+      "Dinamarca"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-010",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene una bandera blanca con un círculo rojo en el centro?",
+    "respuesta": "Japón",
+    "aceptadas": [
+      "Japón",
+      "Japan"
+    ],
+    "distractores": [
+      "China",
+      "Corea del Sur",
+      "Bangladés"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-011",
+    "categoria": "geografia",
+    "pregunta": "¿Qué canal une el océano Atlántico con el Pacífico atravesando Centroamérica?",
+    "respuesta": "Canal de Panamá",
+    "aceptadas": [
+      "Canal de Panamá",
+      "Panamá"
+    ],
+    "distractores": [
+      "Canal de Suez",
+      "Canal de Kiel",
+      "Canal de Corinto"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-012",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el río más caudaloso del mundo?",
+    "respuesta": "Amazonas",
+    "aceptadas": [
+      "Amazonas",
+      "Río Amazonas"
+    ],
+    "distractores": [
+      "Nilo",
+      "Congo",
+      "Misisipi"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-013",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país más pequeño del mundo?",
+    "respuesta": "Vaticano",
+    "aceptadas": [
+      "Vaticano",
+      "Ciudad del Vaticano",
+      "Santa Sede"
+    ],
+    "distractores": [
+      "Mónaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-014",
+    "categoria": "geografia",
+    "pregunta": "¿Qué estrecho separa España de Marruecos?",
+    "respuesta": "Gibraltar",
+    "aceptadas": [
+      "Gibraltar",
+      "Estrecho de Gibraltar"
+    ],
+    "distractores": [
+      "Bósforo",
+      "Dardanelos",
+      "Ormuz"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-015",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa Londres?",
+    "respuesta": "Támesis",
+    "aceptadas": [
+      "Támesis",
+      "Thames"
+    ],
+    "distractores": [
+      "Sena",
+      "Danubio",
+      "Avon"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-016",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la isla más grande del mundo, sin contar Australia?",
+    "respuesta": "Groenlandia",
+    "aceptadas": [
+      "Groenlandia",
+      "Greenland"
+    ],
+    "distractores": [
+      "Nueva Guinea",
+      "Borneo",
+      "Madagascar"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-017",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la montaña más alta de África?",
+    "respuesta": "Kilimanjaro",
+    "aceptadas": [
+      "Kilimanjaro",
+      "Monte Kilimanjaro",
+      "Kilimanyaro"
+    ],
+    "distractores": [
+      "Monte Kenia",
+      "Toubkal",
+      "Monte Stanley"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-018",
+    "categoria": "geografia",
+    "pregunta": "¿Qué cordillera recorre todo el oeste de América del Sur?",
+    "respuesta": "Andes",
+    "aceptadas": [
+      "Andes",
+      "Los Andes",
+      "Cordillera de los Andes"
+    ],
+    "distractores": [
+      "Rocosas",
+      "Alpes",
+      "Himalaya"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-019",
+    "categoria": "geografia",
+    "pregunta": "¿Cuántos estados tiene Estados Unidos?",
+    "respuesta": "50",
+    "aceptadas": [
+      "50",
+      "Cincuenta"
+    ],
+    "distractores": [
+      "48",
+      "45",
+      "13"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-020",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa la ciudad de París?",
+    "respuesta": "Sena",
+    "aceptadas": [
+      "Sena",
+      "Seine",
+      "Río Sena"
+    ],
+    "distractores": [
+      "Loira",
+      "Ródano",
+      "Rin"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-021",
+    "categoria": "geografia",
+    "pregunta": "¿Qué mar separa el sur de Europa del norte de África?",
+    "respuesta": "Mediterráneo",
+    "aceptadas": [
+      "Mediterráneo",
+      "Mar Mediterráneo"
+    ],
+    "distractores": [
+      "Mar Negro",
+      "Mar Rojo",
+      "Mar Caspio"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-022",
+    "categoria": "geografia",
+    "pregunta": "¿Qué línea imaginaria divide la Tierra en hemisferio norte y hemisferio sur?",
+    "respuesta": "Ecuador",
+    "aceptadas": [
+      "Ecuador",
+      "Línea del Ecuador",
+      "Línea ecuatorial"
+    ],
+    "distractores": [
+      "Trópico de Cáncer",
+      "Meridiano de Greenwich",
+      "Trópico de Capricornio"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-023",
+    "categoria": "geografia",
+    "pregunta": "¿Qué cordillera forma la frontera entre España y Francia?",
+    "respuesta": "Pirineos",
+    "aceptadas": [
+      "Pirineos",
+      "Los Pirineos",
+      "Pirineo"
+    ],
+    "distractores": [
+      "Alpes",
+      "Cárpatos",
+      "Vosgos"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-024",
+    "categoria": "geografia",
+    "pregunta": "¿Qué continente no tiene población permanente?",
+    "respuesta": "Antártida",
+    "aceptadas": [
+      "Antártida",
+      "Antártica",
+      "Antarctica"
+    ],
+    "distractores": [
+      "Oceanía",
+      "Groenlandia",
+      "Ártico"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "geo-025",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Canadá?",
+    "respuesta": "Ottawa",
+    "aceptadas": [
+      "Ottawa",
+      "Otawa"
+    ],
+    "distractores": [
+      "Toronto",
+      "Montreal",
+      "Vancouver"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-026",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Australia?",
+    "respuesta": "Canberra",
+    "aceptadas": [
+      "Canberra",
+      "Camberra"
+    ],
+    "distractores": [
+      "Sídney",
+      "Melbourne",
+      "Perth"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-027",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el río más largo de Europa?",
+    "respuesta": "Volga",
+    "aceptadas": [
+      "Volga",
+      "Río Volga"
+    ],
+    "distractores": [
+      "Danubio",
+      "Rin",
+      "Dniéper"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-028",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Turquía?",
+    "respuesta": "Ankara",
+    "aceptadas": [
+      "Ankara"
+    ],
+    "distractores": [
+      "Estambul",
+      "Esmirna",
+      "Antalya"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-029",
+    "categoria": "geografia",
+    "pregunta": "¿Qué cordillera rusa se considera tradicionalmente el límite entre Europa y Asia?",
+    "respuesta": "Urales",
+    "aceptadas": [
+      "Urales",
+      "Montes Urales",
+      "Ural"
+    ],
+    "distractores": [
+      "Alpes",
+      "Cárpatos",
+      "Altái"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-030",
+    "categoria": "geografia",
+    "pregunta": "¿Qué estrecho atraviesa la ciudad de Estambul y separa Europa de Asia?",
+    "respuesta": "Bósforo",
+    "aceptadas": [
+      "Bósforo",
+      "Estrecho del Bósforo"
+    ],
+    "distractores": [
+      "Gibraltar",
+      "Ormuz",
+      "Magallanes"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-031",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el lago más profundo del mundo?",
+    "respuesta": "Baikal",
+    "aceptadas": [
+      "Baikal",
+      "Lago Baikal"
+    ],
+    "distractores": [
+      "Tanganica",
+      "Titicaca",
+      "Superior"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-032",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Nueva Zelanda?",
+    "respuesta": "Wellington",
+    "aceptadas": [
+      "Wellington"
+    ],
+    "distractores": [
+      "Auckland",
+      "Christchurch",
+      "Sídney"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-033",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Marruecos?",
+    "respuesta": "Rabat",
+    "aceptadas": [
+      "Rabat"
+    ],
+    "distractores": [
+      "Casablanca",
+      "Marrakech",
+      "Fez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-034",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa la ciudad de Roma?",
+    "respuesta": "Tíber",
+    "aceptadas": [
+      "Tíber",
+      "Tevere"
+    ],
+    "distractores": [
+      "Po",
+      "Arno",
+      "Sena"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-035",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río pasa por Viena, Budapest y Belgrado?",
+    "respuesta": "Danubio",
+    "aceptadas": [
+      "Danubio",
+      "Danube",
+      "Donau"
+    ],
+    "distractores": [
+      "Rin",
+      "Elba",
+      "Vístula"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-036",
+    "categoria": "geografia",
+    "pregunta": "¿A orillas de qué mar está el punto más bajo de tierra firme del planeta, a más de 400 metros bajo el nivel del mar?",
+    "respuesta": "Mar Muerto",
+    "aceptadas": [
+      "Mar Muerto",
+      "Muerto"
+    ],
+    "distractores": [
+      "Mar Caspio",
+      "Mar de Galilea",
+      "Mar de Aral"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-037",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Islandia?",
+    "respuesta": "Reikiavik",
+    "aceptadas": [
+      "Reikiavik",
+      "Reykjavik"
+    ],
+    "distractores": [
+      "Oslo",
+      "Helsinki",
+      "Nuuk"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-038",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la India?",
+    "respuesta": "Nueva Delhi",
+    "aceptadas": [
+      "Nueva Delhi",
+      "Delhi",
+      "Nueva Deli",
+      "New Delhi"
+    ],
+    "distractores": [
+      "Bombay",
+      "Calcuta",
+      "Bangalore"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-039",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la montaña más alta de los Alpes?",
+    "respuesta": "Mont Blanc",
+    "aceptadas": [
+      "Mont Blanc",
+      "Montblanc",
+      "Monte Blanco"
+    ],
+    "distractores": [
+      "Cervino",
+      "Monte Rosa",
+      "Eiger"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-040",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el estado más extenso de Estados Unidos?",
+    "respuesta": "Alaska",
+    "aceptadas": [
+      "Alaska"
+    ],
+    "distractores": [
+      "Texas",
+      "California",
+      "Montana"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-041",
+    "categoria": "geografia",
+    "pregunta": "¿En qué país se encuentra la antigua ciudad de Petra, tallada en roca?",
+    "respuesta": "Jordania",
+    "aceptadas": [
+      "Jordania",
+      "Jordan"
+    ],
+    "distractores": [
+      "Egipto",
+      "Israel",
+      "Siria"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-042",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el océano más pequeño del mundo?",
+    "respuesta": "Ártico",
+    "aceptadas": [
+      "Ártico",
+      "Océano Ártico",
+      "Glacial Ártico"
+    ],
+    "distractores": [
+      "Índico",
+      "Austral",
+      "Atlántico"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-043",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el río más largo de Asia?",
+    "respuesta": "Yangtsé",
+    "aceptadas": [
+      "Yangtsé",
+      "Yangtze",
+      "Río Azul",
+      "Chang Jiang"
+    ],
+    "distractores": [
+      "Río Amarillo",
+      "Mekong",
+      "Ganges"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-044",
+    "categoria": "geografia",
+    "pregunta": "¿Qué cataratas se encuentran en la frontera entre Zambia y Zimbabue?",
+    "respuesta": "Cataratas Victoria",
+    "aceptadas": [
+      "Cataratas Victoria",
+      "Victoria"
+    ],
+    "distractores": [
+      "Niágara",
+      "Iguazú",
+      "Salto Ángel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-045",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene un cedro verde en el centro de su bandera?",
+    "respuesta": "Líbano",
+    "aceptadas": [
+      "Líbano",
+      "Lebanon"
+    ],
+    "distractores": [
+      "Chipre",
+      "Israel",
+      "Siria"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-046",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene la única bandera nacional que no es rectangular ni cuadrada?",
+    "respuesta": "Nepal",
+    "aceptadas": [
+      "Nepal"
+    ],
+    "distractores": [
+      "Bután",
+      "Suiza",
+      "Sri Lanka"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-047",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país más extenso de África?",
+    "respuesta": "Argelia",
+    "aceptadas": [
+      "Argelia",
+      "Algeria"
+    ],
+    "distractores": [
+      "Sudán",
+      "República Democrática del Congo",
+      "Libia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-048",
+    "categoria": "geografia",
+    "pregunta": "¿Qué mar separa la península arábiga del noreste de África?",
+    "respuesta": "Mar Rojo",
+    "aceptadas": [
+      "Mar Rojo",
+      "Rojo"
+    ],
+    "distractores": [
+      "Mar Muerto",
+      "Mar Mediterráneo",
+      "Golfo Pérsico"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "geo-049",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Pakistán?",
+    "respuesta": "Islamabad",
+    "aceptadas": [
+      "Islamabad"
+    ],
+    "distractores": [
+      "Karachi",
+      "Lahore",
+      "Kabul"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-050",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Mongolia?",
+    "respuesta": "Ulán Bator",
+    "aceptadas": [
+      "Ulán Bator",
+      "Ulaanbaatar",
+      "Ulan Bataar"
+    ],
+    "distractores": [
+      "Biskek",
+      "Taskent",
+      "Almaty"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-051",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Etiopía?",
+    "respuesta": "Adís Abeba",
+    "aceptadas": [
+      "Adís Abeba",
+      "Addis Abeba",
+      "Addis Ababa"
+    ],
+    "distractores": [
+      "Asmara",
+      "Nairobi",
+      "Jartum"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-052",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Nigeria?",
+    "respuesta": "Abuja",
+    "aceptadas": [
+      "Abuja"
+    ],
+    "distractores": [
+      "Lagos",
+      "Kano",
+      "Accra"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-053",
+    "categoria": "geografia",
+    "pregunta": "¿En qué país se encuentra el templo de Angkor Wat?",
+    "respuesta": "Camboya",
+    "aceptadas": [
+      "Camboya",
+      "Cambodia",
+      "Kampuchea"
+    ],
+    "distractores": [
+      "Tailandia",
+      "Vietnam",
+      "Laos"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-054",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país está completamente rodeado por Sudáfrica?",
+    "respuesta": "Lesoto",
+    "aceptadas": [
+      "Lesoto",
+      "Lesotho"
+    ],
+    "distractores": [
+      "Esuatini",
+      "Botsuana",
+      "Namibia"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-055",
+    "categoria": "geografia",
+    "pregunta": "Además del Vaticano, ¿qué país está completamente rodeado por territorio italiano?",
+    "respuesta": "San Marino",
+    "aceptadas": [
+      "San Marino"
+    ],
+    "distractores": [
+      "Mónaco",
+      "Andorra",
+      "Liechtenstein"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-056",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene un fusil AK-47 dibujado en su bandera?",
+    "respuesta": "Mozambique",
+    "aceptadas": [
+      "Mozambique",
+      "Moçambique"
+    ],
+    "distractores": [
+      "Angola",
+      "Zimbabue",
+      "Kenia"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-057",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río marca la frontera entre Texas y México?",
+    "respuesta": "Río Bravo",
+    "aceptadas": [
+      "Río Bravo",
+      "Bravo",
+      "Río Grande"
+    ],
+    "distractores": [
+      "Colorado",
+      "Misisipi",
+      "Pecos"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-058",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa la ciudad de Bagdad?",
+    "respuesta": "Tigris",
+    "aceptadas": [
+      "Tigris",
+      "Río Tigris"
+    ],
+    "distractores": [
+      "Éufrates",
+      "Jordán",
+      "Nilo"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-059",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país sin salida al mar más extenso del mundo?",
+    "respuesta": "Kazajistán",
+    "aceptadas": [
+      "Kazajistán",
+      "Kazajstán",
+      "Kazakhstan",
+      "Kazakistán"
+    ],
+    "distractores": [
+      "Mongolia",
+      "Chad",
+      "Bolivia"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "geo-060",
+    "categoria": "geografia",
+    "pregunta": "¿De qué país es capital la ciudad de Doha?",
+    "respuesta": "Catar",
+    "aceptadas": [
+      "Catar",
+      "Qatar"
+    ],
+    "distractores": [
+      "Baréin",
+      "Kuwait",
+      "Omán"
+    ],
+    "dificultad": 3
+  }
+]

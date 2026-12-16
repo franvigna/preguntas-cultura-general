@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "his-001",
+    "categoria": "historia",
+    "pregunta": "¿En qué año llegó Cristóbal Colón por primera vez a América?",
+    "respuesta": "1492",
+    "aceptadas": [
+      "1492"
+    ],
+    "distractores": [
+      "1488",
+      "1506",
+      "1521"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-002",
+    "categoria": "historia",
+    "pregunta": "¿Qué emperador francés fue derrotado definitivamente en la batalla de Waterloo, en 1815?",
+    "respuesta": "Napoleón",
+    "aceptadas": [
+      "Napoleón",
+      "Napoleón Bonaparte",
+      "Bonaparte",
+      "Napoleón I"
+    ],
+    "distractores": [
+      "Carlomagno",
+      "Luis XVIII",
+      "Carlos X"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-003",
+    "categoria": "historia",
+    "pregunta": "¿En qué año cayó el Muro de Berlín?",
+    "respuesta": "1989",
+    "aceptadas": [
+      "1989"
+    ],
+    "distractores": [
+      "1991",
+      "1975",
+      "1961"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-004",
+    "categoria": "historia",
+    "pregunta": "¿En qué año comenzó la Revolución Francesa?",
+    "respuesta": "1789",
+    "aceptadas": [
+      "1789"
+    ],
+    "distractores": [
+      "1776",
+      "1815",
+      "1804"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-005",
+    "categoria": "historia",
+    "pregunta": "¿Qué civilización construyó las pirámides de Giza?",
+    "respuesta": "Egipcios",
+    "aceptadas": [
+      "Egipcios",
+      "Los egipcios",
+      "Egipcia",
+      "Antiguo Egipto",
+      "Egipto"
+    ],
+    "distractores": [
+      "Mayas",
+      "Persas",
+      "Romanos"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-006",
+    "categoria": "historia",
+    "pregunta": "¿Cómo se llamaba el transatlántico que se hundió en 1912 tras chocar con un iceberg en su viaje inaugural?",
+    "respuesta": "Titanic",
+    "aceptadas": [
+      "Titanic",
+      "RMS Titanic"
+    ],
+    "distractores": [
+      "Lusitania",
+      "Britannic",
+      "Queen Mary"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-007",
+    "categoria": "historia",
+    "pregunta": "¿En qué año terminó la Segunda Guerra Mundial?",
+    "respuesta": "1945",
+    "aceptadas": [
+      "1945"
+    ],
+    "distractores": [
+      "1939",
+      "1950",
+      "1918"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-008",
+    "categoria": "historia",
+    "pregunta": "¿En qué año comenzó la Primera Guerra Mundial?",
+    "respuesta": "1914",
+    "aceptadas": [
+      "1914"
+    ],
+    "distractores": [
+      "1905",
+      "1939",
+      "1898"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-009",
+    "categoria": "historia",
+    "pregunta": "¿De qué faraón es la tumba que Howard Carter descubrió casi intacta en 1922?",
+    "respuesta": "Tutankamón",
+    "aceptadas": [
+      "Tutankamón",
+      "Tutankamon",
+      "Tutankhamon",
+      "Tutankamen"
+    ],
+    "distractores": [
+      "Ramsés II",
+      "Keops",
+      "Akenatón"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-010",
+    "categoria": "historia",
+    "pregunta": "¿Qué dictador gobernó la Alemania nazi entre 1933 y 1945?",
+    "respuesta": "Adolf Hitler",
+    "aceptadas": [
+      "Adolf Hitler",
+      "Hitler",
+      "Adolfo Hitler"
+    ],
+    "distractores": [
+      "Otto von Bismarck",
+      "Paul von Hindenburg",
+      "Benito Mussolini"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-011",
+    "categoria": "historia",
+    "pregunta": "¿Sobre qué ciudad japonesa se lanzó la primera bomba atómica usada en una guerra, en agosto de 1945?",
+    "respuesta": "Hiroshima",
+    "aceptadas": [
+      "Hiroshima"
+    ],
+    "distractores": [
+      "Nagasaki",
+      "Tokio",
+      "Osaka"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-012",
+    "categoria": "historia",
+    "pregunta": "¿Qué reina del antiguo Egipto fue amante de Julio César y luego de Marco Antonio?",
+    "respuesta": "Cleopatra",
+    "aceptadas": [
+      "Cleopatra",
+      "Cleopatra VII"
+    ],
+    "distractores": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Nefertari"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-013",
+    "categoria": "historia",
+    "pregunta": "¿En qué año declararon su independencia las trece colonias que formaron los Estados Unidos?",
+    "respuesta": "1776",
+    "aceptadas": [
+      "1776"
+    ],
+    "distractores": [
+      "1789",
+      "1810",
+      "1750"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-014",
+    "categoria": "historia",
+    "pregunta": "¿Quién gobernó la Unión Soviética durante toda la Segunda Guerra Mundial?",
+    "respuesta": "Stalin",
+    "aceptadas": [
+      "Stalin",
+      "Iósif Stalin",
+      "Josef Stalin",
+      "Joseph Stalin"
+    ],
+    "distractores": [
+      "Lenin",
+      "Nikita Jruschov",
+      "Leonid Brézhnev"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-015",
+    "categoria": "historia",
+    "pregunta": "¿Qué primer ministro británico lideró al Reino Unido durante la mayor parte de la Segunda Guerra Mundial?",
+    "respuesta": "Winston Churchill",
+    "aceptadas": [
+      "Winston Churchill",
+      "Churchill"
+    ],
+    "distractores": [
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Margaret Thatcher"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-016",
+    "categoria": "historia",
+    "pregunta": "¿En qué año ocurrieron los atentados contra las Torres Gemelas de Nueva York?",
+    "respuesta": "2001",
+    "aceptadas": [
+      "2001"
+    ],
+    "distractores": [
+      "1999",
+      "2010",
+      "1993"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-017",
+    "categoria": "historia",
+    "pregunta": "¿Qué líder sudafricano fue liberado en 1990 tras pasar 27 años en prisión y luego fue presidente de su país?",
+    "respuesta": "Nelson Mandela",
+    "aceptadas": [
+      "Nelson Mandela",
+      "Mandela",
+      "Madiba"
+    ],
+    "distractores": [
+      "Desmond Tutu",
+      "Frederik de Klerk",
+      "Steve Biko"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-018",
+    "categoria": "historia",
+    "pregunta": "¿Qué líder indio encabezó la resistencia no violenta contra el dominio británico?",
+    "respuesta": "Gandhi",
+    "aceptadas": [
+      "Gandhi",
+      "Mahatma Gandhi",
+      "Mohandas Gandhi",
+      "Ghandi"
+    ],
+    "distractores": [
+      "Jawaharlal Nehru",
+      "Muhammad Ali Jinnah",
+      "Subhas Chandra Bose"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-019",
+    "categoria": "historia",
+    "pregunta": "¿Quién fue el primer presidente de los Estados Unidos?",
+    "respuesta": "George Washington",
+    "aceptadas": [
+      "George Washington",
+      "Washington"
+    ],
+    "distractores": [
+      "Thomas Jefferson",
+      "John Adams",
+      "Benjamin Franklin"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-020",
+    "categoria": "historia",
+    "pregunta": "¿Cómo se llama el movimiento cultural nacido en Italia en los siglos XIV y XV que revalorizó la Antigüedad clásica?",
+    "respuesta": "Renacimiento",
+    "aceptadas": [
+      "Renacimiento",
+      "El Renacimiento",
+      "Renacentismo"
+    ],
+    "distractores": [
+      "Barroco",
+      "Ilustración",
+      "Romanticismo"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-021",
+    "categoria": "historia",
+    "pregunta": "¿Qué base naval estadounidense en Hawái atacó Japón por sorpresa el 7 de diciembre de 1941?",
+    "respuesta": "Pearl Harbor",
+    "aceptadas": [
+      "Pearl Harbor",
+      "Pearl Harbour"
+    ],
+    "distractores": [
+      "Iwo Jima",
+      "Okinawa",
+      "Guadalcanal"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-022",
+    "categoria": "historia",
+    "pregunta": "¿Qué líder proclamó la República Popular China en 1949?",
+    "respuesta": "Mao Zedong",
+    "aceptadas": [
+      "Mao Zedong",
+      "Mao",
+      "Mao Tse-tung",
+      "Mao Tse Tung"
+    ],
+    "distractores": [
+      "Chiang Kai-shek",
+      "Deng Xiaoping",
+      "Sun Yat-sen"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-023",
+    "categoria": "historia",
+    "pregunta": "¿Qué político romano fue asesinado en los idus de marzo del año 44 a.C.?",
+    "respuesta": "Julio César",
+    "aceptadas": [
+      "Julio César",
+      "César",
+      "Cayo Julio César",
+      "Julius Caesar"
+    ],
+    "distractores": [
+      "Marco Antonio",
+      "Pompeyo",
+      "Cicerón"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-024",
+    "categoria": "historia",
+    "pregunta": "¿Qué joven campesina francesa lideró tropas durante la Guerra de los Cien Años y murió en la hoguera en 1431?",
+    "respuesta": "Juana de Arco",
+    "aceptadas": [
+      "Juana de Arco",
+      "Jeanne d'Arc",
+      "Joan of Arc",
+      "Doncella de Orleans"
+    ],
+    "distractores": [
+      "Catalina de Médici",
+      "Leonor de Aquitania",
+      "María Antonieta"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-025",
+    "categoria": "historia",
+    "pregunta": "¿Qué inventor alemán desarrolló la imprenta de tipos móviles hacia 1450?",
+    "respuesta": "Gutenberg",
+    "aceptadas": [
+      "Gutenberg",
+      "Johannes Gutenberg",
+      "Juan Gutenberg"
+    ],
+    "distractores": [
+      "Johannes Kepler",
+      "Alberto Durero",
+      "Nicolás Copérnico"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "his-026",
+    "categoria": "historia",
+    "pregunta": "¿Quién fue el primer emperador de Roma?",
+    "respuesta": "Augusto",
+    "aceptadas": [
+      "Augusto",
+      "César Augusto",
+      "Octavio",
+      "Octavio Augusto",
+      "Octaviano"
+    ],
+    "distractores": [
+      "Julio César",
+      "Nerón",
+      "Calígula"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-027",
+    "categoria": "historia",
+    "pregunta": "¿Qué científico fue juzgado por la Inquisición en 1633 por defender que la Tierra gira alrededor del Sol?",
+    "respuesta": "Galileo Galilei",
+    "aceptadas": [
+      "Galileo Galilei",
+      "Galileo",
+      "Galilei"
+    ],
+    "distractores": [
+      "Nicolás Copérnico",
+      "Johannes Kepler",
+      "Tycho Brahe"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-028",
+    "categoria": "historia",
+    "pregunta": "¿Cómo se conoce a la epidemia que devastó Europa a mediados del siglo XIV?",
+    "respuesta": "Peste negra",
+    "aceptadas": [
+      "Peste negra",
+      "Muerte negra",
+      "Peste bubónica",
+      "Gran Peste"
+    ],
+    "distractores": [
+      "Gripe española",
+      "Viruela",
+      "Cólera"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-029",
+    "categoria": "historia",
+    "pregunta": "¿Qué filósofo griego fue condenado a muerte en Atenas y obligado a beber cicuta?",
+    "respuesta": "Sócrates",
+    "aceptadas": [
+      "Sócrates"
+    ],
+    "distractores": [
+      "Platón",
+      "Aristóteles",
+      "Diógenes"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-030",
+    "categoria": "historia",
+    "pregunta": "¿Qué filósofo griego fue el maestro de Alejandro Magno?",
+    "respuesta": "Aristóteles",
+    "aceptadas": [
+      "Aristóteles"
+    ],
+    "distractores": [
+      "Platón",
+      "Sócrates",
+      "Pitágoras"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-031",
+    "categoria": "historia",
+    "pregunta": "¿En qué año cayó Constantinopla en manos de los turcos otomanos?",
+    "respuesta": "1453",
+    "aceptadas": [
+      "1453"
+    ],
+    "distractores": [
+      "1492",
+      "1517",
+      "1389"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-032",
+    "categoria": "historia",
+    "pregunta": "¿Qué navegante portugués llegó por primera vez a la India por mar, bordeando África, en 1498?",
+    "respuesta": "Vasco da Gama",
+    "aceptadas": [
+      "Vasco da Gama",
+      "Vasco de Gama",
+      "Da Gama"
+    ],
+    "distractores": [
+      "Fernando de Magallanes",
+      "Bartolomeu Dias",
+      "Pedro Álvares Cabral"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-033",
+    "categoria": "historia",
+    "pregunta": "¿Qué monje alemán publicó sus 95 tesis en 1517, dando inicio a la Reforma protestante?",
+    "respuesta": "Martín Lutero",
+    "aceptadas": [
+      "Martín Lutero",
+      "Lutero",
+      "Martin Luther",
+      "Luther"
+    ],
+    "distractores": [
+      "Juan Calvino",
+      "Erasmo de Róterdam",
+      "Ulrico Zuinglio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-034",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey inglés rompió con la Iglesia católica para poder anular su matrimonio con Catalina de Aragón?",
+    "respuesta": "Enrique VIII",
+    "aceptadas": [
+      "Enrique VIII",
+      "Enrique 8",
+      "Henry VIII",
+      "Enrique Octavo"
+    ],
+    "distractores": [
+      "Ricardo III",
+      "Eduardo VI",
+      "Jacobo I"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-035",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey de Francia fue guillotinado en enero de 1793?",
+    "respuesta": "Luis XVI",
+    "aceptadas": [
+      "Luis XVI",
+      "Luis 16",
+      "Louis XVI"
+    ],
+    "distractores": [
+      "Carlos X",
+      "Enrique IV",
+      "Luis Felipe I"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-036",
+    "categoria": "historia",
+    "pregunta": "¿Qué documento firmó el rey Juan sin Tierra de Inglaterra en 1215, limitando el poder real?",
+    "respuesta": "Carta Magna",
+    "aceptadas": [
+      "Carta Magna",
+      "Magna Carta",
+      "Magna Charta"
+    ],
+    "distractores": [
+      "Bill of Rights",
+      "Edicto de Nantes",
+      "Bula de Oro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-037",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey de los francos fue coronado emperador por el papa en la Navidad del año 800?",
+    "respuesta": "Carlomagno",
+    "aceptadas": [
+      "Carlomagno",
+      "Carlos el Grande",
+      "Charlemagne",
+      "Carlos I el Grande"
+    ],
+    "distractores": [
+      "Clodoveo",
+      "Pipino el Breve",
+      "Carlos Martel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-038",
+    "categoria": "historia",
+    "pregunta": "¿En qué año se considera que cayó el Imperio romano de Occidente?",
+    "respuesta": "476",
+    "aceptadas": [
+      "476",
+      "476 d.C.",
+      "Año 476"
+    ],
+    "distractores": [
+      "410",
+      "395",
+      "527"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-039",
+    "categoria": "historia",
+    "pregunta": "¿Qué general cartaginés cruzó los Alpes con elefantes para atacar Roma?",
+    "respuesta": "Aníbal",
+    "aceptadas": [
+      "Aníbal",
+      "Aníbal Barca",
+      "Hannibal"
+    ],
+    "distractores": [
+      "Asdrúbal",
+      "Amílcar",
+      "Escipión"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-040",
+    "categoria": "historia",
+    "pregunta": "¿Con qué tratado, firmado en 1919, se impusieron las condiciones de paz a Alemania tras la Primera Guerra Mundial?",
+    "respuesta": "Tratado de Versalles",
+    "aceptadas": [
+      "Tratado de Versalles",
+      "Versalles",
+      "Versailles"
+    ],
+    "distractores": [
+      "Tratado de Tordesillas",
+      "Paz de Westfalia",
+      "Tratado de Utrecht"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-041",
+    "categoria": "historia",
+    "pregunta": "¿Qué archiduque austríaco fue asesinado en Sarajevo en 1914?",
+    "respuesta": "Francisco Fernando",
+    "aceptadas": [
+      "Francisco Fernando",
+      "Franz Ferdinand",
+      "Francisco Fernando de Austria"
+    ],
+    "distractores": [
+      "Francisco José",
+      "Rodolfo de Habsburgo",
+      "Maximiliano de Habsburgo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-042",
+    "categoria": "historia",
+    "pregunta": "¿Quién lideró a los bolcheviques en la Revolución de Octubre de 1917?",
+    "respuesta": "Lenin",
+    "aceptadas": [
+      "Lenin",
+      "Vladímir Lenin",
+      "Vladimir Ilich Lenin",
+      "Uliánov"
+    ],
+    "distractores": [
+      "Stalin",
+      "Kérenski",
+      "Plejánov"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-043",
+    "categoria": "historia",
+    "pregunta": "¿En qué desfiladero resistieron 300 espartanos al ejército persa en el año 480 a.C.?",
+    "respuesta": "Termópilas",
+    "aceptadas": [
+      "Termópilas",
+      "Las Termópilas",
+      "Thermopylae"
+    ],
+    "distractores": [
+      "Maratón",
+      "Salamina",
+      "Platea"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-044",
+    "categoria": "historia",
+    "pregunta": "¿En qué isla del Atlántico Sur murió Napoleón durante su exilio final?",
+    "respuesta": "Santa Elena",
+    "aceptadas": [
+      "Santa Elena",
+      "Isla Santa Elena",
+      "Saint Helena"
+    ],
+    "distractores": [
+      "Elba",
+      "Córcega",
+      "Cerdeña"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-045",
+    "categoria": "historia",
+    "pregunta": "¿En qué ciudad soviética se rindió el 6.º Ejército alemán en febrero de 1943?",
+    "respuesta": "Stalingrado",
+    "aceptadas": [
+      "Stalingrado",
+      "Stalingrad"
+    ],
+    "distractores": [
+      "Leningrado",
+      "Kursk",
+      "Moscú"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-046",
+    "categoria": "historia",
+    "pregunta": "¿Quién fue el primer canciller del Imperio alemán, unificado en 1871?",
+    "respuesta": "Otto von Bismarck",
+    "aceptadas": [
+      "Otto von Bismarck",
+      "Bismarck",
+      "Bismark"
+    ],
+    "distractores": [
+      "Guillermo I",
+      "Klemens von Metternich",
+      "Federico el Grande"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-047",
+    "categoria": "historia",
+    "pregunta": "¿Qué pueblo de la antigua Mesopotamia desarrolló la escritura cuneiforme?",
+    "respuesta": "Sumerios",
+    "aceptadas": [
+      "Sumerios",
+      "Los sumerios",
+      "Sumeria",
+      "Sumer"
+    ],
+    "distractores": [
+      "Egipcios",
+      "Fenicios",
+      "Hititas"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-048",
+    "categoria": "historia",
+    "pregunta": "¿Qué explorador noruego fue el primero en llegar al Polo Sur, en 1911?",
+    "respuesta": "Roald Amundsen",
+    "aceptadas": [
+      "Roald Amundsen",
+      "Amundsen"
+    ],
+    "distractores": [
+      "Robert Scott",
+      "Ernest Shackleton",
+      "Robert Peary"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "his-049",
+    "categoria": "historia",
+    "pregunta": "¿Bajo qué dinastía china se construyó la Ciudad Prohibida de Pekín?",
+    "respuesta": "Ming",
+    "aceptadas": [
+      "Ming",
+      "Dinastía Ming"
+    ],
+    "distractores": [
+      "Han",
+      "Tang",
+      "Song"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-050",
+    "categoria": "historia",
+    "pregunta": "¿En qué año aprobó la ONU la Declaración Universal de los Derechos Humanos?",
+    "respuesta": "1948",
+    "aceptadas": [
+      "1948"
+    ],
+    "distractores": [
+      "1950",
+      "1966",
+      "1919"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-051",
+    "categoria": "historia",
+    "pregunta": "¿Qué erudito francés logró descifrar los jeroglíficos egipcios en 1822 gracias a la piedra de Rosetta?",
+    "respuesta": "Champollion",
+    "aceptadas": [
+      "Champollion",
+      "Jean-François Champollion",
+      "Jean François Champollion"
+    ],
+    "distractores": [
+      "Howard Carter",
+      "Auguste Mariette",
+      "Flinders Petrie"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-052",
+    "categoria": "historia",
+    "pregunta": "¿Qué arqueólogo alemán excavó en el siglo XIX las ruinas que identificó como la antigua Troya?",
+    "respuesta": "Heinrich Schliemann",
+    "aceptadas": [
+      "Heinrich Schliemann",
+      "Schliemann",
+      "Schliemman"
+    ],
+    "distractores": [
+      "Howard Carter",
+      "Arthur Evans",
+      "Flinders Petrie"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-053",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey de Babilonia conquistó Jerusalén y deportó a gran parte de los judíos a Babilonia en el siglo VI a.C.?",
+    "respuesta": "Nabucodonosor",
+    "aceptadas": [
+      "Nabucodonosor",
+      "Nabucodonosor II",
+      "Nebuchadnezzar"
+    ],
+    "distractores": [
+      "Ciro el Grande",
+      "Senaquerib",
+      "Darío I"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-054",
+    "categoria": "historia",
+    "pregunta": "¿Qué emperador romano promulgó junto a Licinio el Edicto de Milán del año 313, que dio libertad de culto a los cristianos?",
+    "respuesta": "Constantino",
+    "aceptadas": [
+      "Constantino",
+      "Constantino I",
+      "Constantino el Grande",
+      "Constantine"
+    ],
+    "distractores": [
+      "Teodosio",
+      "Diocleciano",
+      "Justiniano"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-055",
+    "categoria": "historia",
+    "pregunta": "¿Qué emperador bizantino del siglo VI ordenó la gran recopilación del derecho romano conocida como Corpus Iuris Civilis?",
+    "respuesta": "Justiniano",
+    "aceptadas": [
+      "Justiniano",
+      "Justiniano I",
+      "Justinian"
+    ],
+    "distractores": [
+      "Teodosio",
+      "Heraclio",
+      "Basilio II"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-056",
+    "categoria": "historia",
+    "pregunta": "¿Qué imperio de África occidental gobernó Mansa Musa, famoso por su riqueza en oro?",
+    "respuesta": "Mali",
+    "aceptadas": [
+      "Mali",
+      "Imperio de Mali"
+    ],
+    "distractores": [
+      "Songhai",
+      "Ghana",
+      "Axum"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-057",
+    "categoria": "historia",
+    "pregunta": "¿En qué año se firmó la Paz de Westfalia, que puso fin a la Guerra de los Treinta Años?",
+    "respuesta": "1648",
+    "aceptadas": [
+      "1648"
+    ],
+    "distractores": [
+      "1598",
+      "1713",
+      "1555"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-058",
+    "categoria": "historia",
+    "pregunta": "¿Qué capital europea fue destruida por un terremoto y un tsunami en 1755?",
+    "respuesta": "Lisboa",
+    "aceptadas": [
+      "Lisboa",
+      "Lisbon"
+    ],
+    "distractores": [
+      "Nápoles",
+      "Sevilla",
+      "Oporto"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-059",
+    "categoria": "historia",
+    "pregunta": "¿Qué pueblo de la Antigüedad creó el alfabeto del que derivan el griego y el latino?",
+    "respuesta": "Fenicios",
+    "aceptadas": [
+      "Fenicios",
+      "Los fenicios",
+      "Fenicia"
+    ],
+    "distractores": [
+      "Sumerios",
+      "Hebreos",
+      "Etruscos"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "his-060",
+    "categoria": "historia",
+    "pregunta": "¿En qué batalla naval de 1571 la Liga Santa derrotó a la flota otomana?",
+    "respuesta": "Lepanto",
+    "aceptadas": [
+      "Lepanto",
+      "Batalla de Lepanto"
+    ],
+    "distractores": [
+      "Trafalgar",
+      "Salamina",
+      "Accio"
+    ],
+    "dificultad": 3
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "preguntas-cultura-general",
+    "environment": "spo",
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "TriviaCulturaGeneral",
+    "componentDescription": "Trivia de cultura general con ruleta, ranking y armado de equipo",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "preguntas-cultura-general",
+    "libraryId": "55efa0ad-d3de-425d-8ed1-9198681f2fc4",
+    "packageManager": "npm",
+    "solutionShortDescription": "preguntas-cultura-general description",
+    "skipFeatureDeployment": true
+  }
+}

@@ -1,0 +1,127 @@
+import * as React from 'react';
+import { rankingPuntaje, rankingSupervivencia, type FilaRanking } from '../../../domain/ranking';
+import { PUNTAJE_MAXIMO } from '../../../domain/puntaje';
+import type { Intento, ModoJuego } from '../../../domain/types';
+import styles from './Trivia.module.scss';
+
+export interface InicioProps {
+  usuario: { login: string; nombre: string };
+  equipo: string;
+  intentos: readonly Intento[];
+  cargando: boolean;
+  error: string | null;
+  totalPreguntas: number;
+  alJugar(modo: ModoJuego): void;
+  alCambiarEquipo(): void;
+  alVerEquipo(): void;
+  alRecargar(): void;
+}
+
+type Pestania = 'puntaje' | 'supervivencia';
+
+const TOP = 10;
+
+function TablaRanking(props: { filas: FilaRanking[]; login: string; unidad: string; maximo?: number }): JSX.Element {
+  const { filas, login, unidad, maximo } = props;
+  if (filas.length === 0) return <p className={styles.vacio}>Todavía nadie jugó este modo. ¡Estrenalo!</p>;
+  const propia = filas.findIndex((f) => f.login.toLowerCase() === login.toLowerCase());
+  const visibles = filas.slice(0, TOP);
+  const medalla = (i: number): string => (i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : `${i + 1}`);
+  const fila = (f: FilaRanking, i: number): JSX.Element => (
+    <tr key={f.login} className={i === propia ? styles.filaPropia : undefined}>
+      <td className={styles.posicion}>{medalla(i)}</td>
+      <td>
+        <span className={styles.nombre}>{f.nombre}</span>
+        {f.equipo ? <span className={styles.equipoChico}>{f.equipo}</span> : null}
+      </td>
+      <td className={styles.num}>
+        <b>{f.mejor}</b>
+        {maximo ? <small>/{maximo}</small> : <small> {unidad}</small>}
+      </td>
+      <td className={styles.num}>{f.intentos}</td>
+      <td className={styles.num}>{f.promedio}</td>
+    </tr>
+  );
+  return (
+    <table className={styles.tabla}>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Jugador</th>
+          <th className={styles.num}>Mejor</th>
+          <th className={styles.num}>Intentos</th>
+          <th className={styles.num}>Prom.</th>
+        </tr>
+      </thead>
+      <tbody>
+        {visibles.map(fila)}
+        {propia >= TOP ? fila(filas[propia], propia) : null}
+      </tbody>
+    </table>
+  );
+}
+
+export function Inicio(props: InicioProps): JSX.Element {
+  const { usuario, equipo, intentos, cargando, error, totalPreguntas, alJugar, alCambiarEquipo, alVerEquipo, alRecargar } = props;
+  const [pestania, setPestania] = React.useState<Pestania>('supervivencia');
+  const filasPuntaje = React.useMemo(() => rankingPuntaje(intentos), [intentos]);
+  const filasSup = React.useMemo(() => rankingSupervivencia(intentos), [intentos]);
+
+  return (
+    <div className={styles.inicio}>
+      <header className={styles.hero}>
+        <p className={styles.sobretitulo}>CircoFest 2026 · Entrenamiento</p>
+        <h1 className={styles.titulo}>
+          Preguntas y Respuestas <span>Cultura general</span>
+        </h1>
+        <p className={styles.bajada}>
+          Hola <b>{usuario.nombre}</b> · Equipo <b>{equipo}</b>{' '}
+          <button type="button" className={styles.botonLink} onClick={alCambiarEquipo}>
+            cambiar
+          </button>
+        </p>
+      </header>
+
+      <div className={styles.modos}>
+        <button type="button" className={styles.modoSupervivencia} onClick={() => alJugar('Supervivencia')}>
+          <span className={styles.modoIcono}>🏊</span>
+          <span className={styles.modoNombre}>Modo supervivencia</span>
+          <span className={styles.modoDesc}>Como en la fiesta: una respuesta mal y a la pileta. ¿Cuánto aguantás?</span>
+        </button>
+        <button type="button" className={styles.modoPartida} onClick={() => alJugar('Partida20')}>
+          <span className={styles.modoIcono}>🎯</span>
+          <span className={styles.modoNombre}>Partida de 20</span>
+          <span className={styles.modoDesc}>20 preguntas. Escrita = 3 pts, con opciones = 1 pt. Máximo {PUNTAJE_MAXIMO}.</span>
+        </button>
+        <button type="button" className={styles.modoEquipo} onClick={alVerEquipo}>
+          <span className={styles.modoIcono}>🧠</span>
+          <span className={styles.modoNombre}>Armar mi equipo</span>
+          <span className={styles.modoDesc}>Quiénes conviene que jueguen y quién es el mejor comodín.</span>
+        </button>
+      </div>
+
+      <section className={styles.panel}>
+        <div className={styles.panelCabecera}>
+          <div className={styles.pestanias} role="tablist">
+            <button type="button" role="tab" aria-selected={pestania === 'supervivencia'} className={pestania === 'supervivencia' ? styles.pestaniaActiva : styles.pestania} onClick={() => setPestania('supervivencia')}>
+              🏊 Top supervivencia
+            </button>
+            <button type="button" role="tab" aria-selected={pestania === 'puntaje'} className={pestania === 'puntaje' ? styles.pestaniaActiva : styles.pestania} onClick={() => setPestania('puntaje')}>
+              🎯 Top partida de 20
+            </button>
+          </div>
+          <button type="button" className={styles.botonLink} onClick={alRecargar} disabled={cargando}>
+            {cargando ? 'Cargando…' : '↻ Actualizar'}
+          </button>
+        </div>
+        {error ? <p className={styles.error}>{error}</p> : null}
+        {pestania === 'supervivencia' ? (
+          <TablaRanking filas={filasSup} login={usuario.login} unidad="seguidas" />
+        ) : (
+          <TablaRanking filas={filasPuntaje} login={usuario.login} unidad="pts" maximo={PUNTAJE_MAXIMO} />
+        )}
+      </section>
+      <p className={styles.pie}>{totalPreguntas} preguntas en el banco · Podés jugar todas las veces que quieras.</p>
+    </div>
+  );
+}

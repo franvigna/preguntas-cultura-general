@@ -1,0 +1,982 @@
+[
+  {
+    "id": "tec-001",
+    "categoria": "tecnologia",
+    "pregunta": "¿A quién se le otorgó en 1876, en Estados Unidos, la patente del teléfono?",
+    "respuesta": "Alexander Graham Bell",
+    "aceptadas": [
+      "Alexander Graham Bell",
+      "Graham Bell",
+      "Bell"
+    ],
+    "distractores": [
+      "Thomas Edison",
+      "Samuel Morse",
+      "Nikola Tesla"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-002",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué inventor estadounidense era conocido como \"el mago de Menlo Park\"?",
+    "respuesta": "Thomas Edison",
+    "aceptadas": [
+      "Thomas Edison",
+      "Edison",
+      "Thomas Alva Edison"
+    ],
+    "distractores": [
+      "Nikola Tesla",
+      "Henry Ford",
+      "George Westinghouse"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-003",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué orfebre alemán desarrolló la imprenta de tipos móviles en Europa hacia 1440?",
+    "respuesta": "Johannes Gutenberg",
+    "aceptadas": [
+      "Johannes Gutenberg",
+      "Gutenberg",
+      "Juan Gutenberg"
+    ],
+    "distractores": [
+      "William Caxton",
+      "Aldo Manuzio",
+      "Leonardo da Vinci"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-004",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué científico británico creó la World Wide Web mientras trabajaba en el CERN?",
+    "respuesta": "Tim Berners-Lee",
+    "aceptadas": [
+      "Tim Berners-Lee",
+      "Berners-Lee",
+      "Tim Berners Lee",
+      "Berners Lee"
+    ],
+    "distractores": [
+      "Vint Cerf",
+      "Bill Gates",
+      "Linus Torvalds"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-005",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla USB?",
+    "respuesta": "Universal Serial Bus",
+    "aceptadas": [
+      "Universal Serial Bus",
+      "Bus serie universal",
+      "Bus serial universal"
+    ],
+    "distractores": [
+      "Unified System Bus",
+      "Universal System Board",
+      "Ultra Speed Bus"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-006",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla HTML?",
+    "respuesta": "HyperText Markup Language",
+    "aceptadas": [
+      "HyperText Markup Language",
+      "Hyper Text Markup Language",
+      "Lenguaje de marcado de hipertexto"
+    ],
+    "distractores": [
+      "Home Tool Markup Language",
+      "High Transfer Markup Language",
+      "HyperTool Multi Language"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-007",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla CPU?",
+    "respuesta": "Central Processing Unit",
+    "aceptadas": [
+      "Central Processing Unit",
+      "Unidad central de procesamiento",
+      "Unidad central de proceso"
+    ],
+    "distractores": [
+      "Computer Power Unit",
+      "Central Program Utility",
+      "Core Performance Unit"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-008",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla RAM, referida a la memoria de una computadora?",
+    "respuesta": "Random Access Memory",
+    "aceptadas": [
+      "Random Access Memory",
+      "Memoria de acceso aleatorio"
+    ],
+    "distractores": [
+      "Rapid Action Memory",
+      "Remote Access Module",
+      "Real Allocation Memory"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-009",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla GPS?",
+    "respuesta": "Global Positioning System",
+    "aceptadas": [
+      "Global Positioning System",
+      "Sistema de posicionamiento global"
+    ],
+    "distractores": [
+      "General Position Satellite",
+      "Global Path Signal",
+      "Geographic Positioning Service"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-010",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla PDF?",
+    "respuesta": "Portable Document Format",
+    "aceptadas": [
+      "Portable Document Format",
+      "Formato de documento portátil"
+    ],
+    "distractores": [
+      "Printable Document File",
+      "Public Data Format",
+      "Personal Document Folder"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-011",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla IA, tan mencionada en tecnología?",
+    "respuesta": "Inteligencia artificial",
+    "aceptadas": [
+      "Inteligencia artificial",
+      "Artificial Intelligence"
+    ],
+    "distractores": [
+      "Interfaz automática",
+      "Información avanzada",
+      "Integración algorítmica"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-012",
+    "categoria": "tecnologia",
+    "pregunta": "¿Quién fundó Microsoft junto a Paul Allen en 1975?",
+    "respuesta": "Bill Gates",
+    "aceptadas": [
+      "Bill Gates",
+      "Gates",
+      "William Gates"
+    ],
+    "distractores": [
+      "Steve Jobs",
+      "Steve Wozniak",
+      "Larry Ellison"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-013",
+    "categoria": "tecnologia",
+    "pregunta": "¿Quién fundó Apple en 1976 junto a Steve Wozniak y Ronald Wayne?",
+    "respuesta": "Steve Jobs",
+    "aceptadas": [
+      "Steve Jobs",
+      "Jobs",
+      "Steven Jobs"
+    ],
+    "distractores": [
+      "Bill Gates",
+      "Paul Allen",
+      "Tim Cook"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-014",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué estudiante de Harvard lanzó Facebook en 2004 junto a algunos compañeros?",
+    "respuesta": "Mark Zuckerberg",
+    "aceptadas": [
+      "Mark Zuckerberg",
+      "Zuckerberg"
+    ],
+    "distractores": [
+      "Jack Dorsey",
+      "Larry Page",
+      "Kevin Systrom"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-015",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llamaba originalmente el proyecto de buscador de Larry Page y Sergey Brin que luego se convirtió en Google?",
+    "respuesta": "BackRub",
+    "aceptadas": [
+      "BackRub",
+      "Back Rub"
+    ],
+    "distractores": [
+      "PageRank",
+      "Googol",
+      "AltaVista"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-016",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa desarrolla el sistema operativo Windows?",
+    "respuesta": "Microsoft",
+    "aceptadas": [
+      "Microsoft"
+    ],
+    "distractores": [
+      "Apple",
+      "IBM",
+      "Intel"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-017",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa fundaron Larry Page y Sergey Brin en 1998?",
+    "respuesta": "Google",
+    "aceptadas": [
+      "Google"
+    ],
+    "distractores": [
+      "Yahoo",
+      "Amazon",
+      "Netscape"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-018",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué programador finlandés creó el núcleo del sistema operativo Linux?",
+    "respuesta": "Linus Torvalds",
+    "aceptadas": [
+      "Linus Torvalds",
+      "Torvalds"
+    ],
+    "distractores": [
+      "Richard Stallman",
+      "Dennis Ritchie",
+      "Ken Thompson"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-019",
+    "categoria": "tecnologia",
+    "pregunta": "¿En qué año presentó Apple el primer iPhone?",
+    "respuesta": "2007",
+    "aceptadas": [
+      "2007"
+    ],
+    "distractores": [
+      "2010",
+      "2012",
+      "2015"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-020",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llamaba la computadora electrónica de propósito general presentada en 1946 en la Universidad de Pensilvania?",
+    "respuesta": "ENIAC",
+    "aceptadas": [
+      "ENIAC"
+    ],
+    "distractores": [
+      "Z3",
+      "Colossus",
+      "Mark I"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-021",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué matemático británico, clave para descifrar la máquina Enigma, es considerado padre de la informática teórica?",
+    "respuesta": "Alan Turing",
+    "aceptadas": [
+      "Alan Turing",
+      "Turing"
+    ],
+    "distractores": [
+      "John von Neumann",
+      "Charles Babbage",
+      "Claude Shannon"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-022",
+    "categoria": "tecnologia",
+    "pregunta": "¿Quién es considerada la primera programadora de la historia por sus notas sobre la máquina analítica?",
+    "respuesta": "Ada Lovelace",
+    "aceptadas": [
+      "Ada Lovelace",
+      "Lovelace",
+      "Ada Byron",
+      "Augusta Ada King"
+    ],
+    "distractores": [
+      "Grace Hopper",
+      "Hedy Lamarr",
+      "Marie Curie"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-023",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué matemático inglés diseñó en el siglo XIX la \"máquina analítica\", precursora de la computadora?",
+    "respuesta": "Charles Babbage",
+    "aceptadas": [
+      "Charles Babbage",
+      "Babbage"
+    ],
+    "distractores": [
+      "Alan Turing",
+      "Blaise Pascal",
+      "Gottfried Leibniz"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-024",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué actriz de Hollywood patentó en 1942, junto a George Antheil, un sistema de salto de frecuencia, precursor de tecnologías inalámbricas?",
+    "respuesta": "Hedy Lamarr",
+    "aceptadas": [
+      "Hedy Lamarr",
+      "Lamarr"
+    ],
+    "distractores": [
+      "Marilyn Monroe",
+      "Grace Kelly",
+      "Audrey Hepburn"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-025",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué pionera de la informática y oficial de la Marina de EE.UU. creó uno de los primeros compiladores e impulsó el lenguaje COBOL?",
+    "respuesta": "Grace Hopper",
+    "aceptadas": [
+      "Grace Hopper",
+      "Hopper"
+    ],
+    "distractores": [
+      "Ada Lovelace",
+      "Hedy Lamarr",
+      "Margaret Hamilton"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-026",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llama el plomero bigotudo que es la mascota de Nintendo?",
+    "respuesta": "Mario",
+    "aceptadas": [
+      "Mario",
+      "Super Mario",
+      "Mario Bros"
+    ],
+    "distractores": [
+      "Luigi",
+      "Sonic",
+      "Link"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-027",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llama el erizo azul que es la mascota de Sega?",
+    "respuesta": "Sonic",
+    "aceptadas": [
+      "Sonic"
+    ],
+    "distractores": [
+      "Knuckles",
+      "Tails",
+      "Crash"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-028",
+    "categoria": "tecnologia",
+    "pregunta": "¿En qué videojuego de 1980 un personaje amarillo come puntos en un laberinto mientras huye de fantasmas?",
+    "respuesta": "Pac-Man",
+    "aceptadas": [
+      "Pac-Man",
+      "Pacman",
+      "Pac Man"
+    ],
+    "distractores": [
+      "Galaga",
+      "Space Invaders",
+      "Donkey Kong"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-029",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué videojuego soviético de 1984 consiste en encajar piezas geométricas que caen?",
+    "respuesta": "Tetris",
+    "aceptadas": [
+      "Tetris"
+    ],
+    "distractores": [
+      "Columns",
+      "Arkanoid",
+      "Dr. Mario"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-030",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa japonesa creó la consola PlayStation?",
+    "respuesta": "Sony",
+    "aceptadas": [
+      "Sony"
+    ],
+    "distractores": [
+      "Nintendo",
+      "Sega",
+      "Panasonic"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-031",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llama el héroe de la saga de videojuegos \"The Legend of Zelda\"?",
+    "respuesta": "Link",
+    "aceptadas": [
+      "Link"
+    ],
+    "distractores": [
+      "Zelda",
+      "Ganon",
+      "Navi"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-032",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué gorila era el villano del videojuego de arcade de 1981 donde debutó Mario?",
+    "respuesta": "Donkey Kong",
+    "aceptadas": [
+      "Donkey Kong"
+    ],
+    "distractores": [
+      "King Kong",
+      "Bowser",
+      "Diddy Kong"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-033",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llamaba la consola portátil que Nintendo lanzó en 1989?",
+    "respuesta": "Game Boy",
+    "aceptadas": [
+      "Game Boy",
+      "Gameboy"
+    ],
+    "distractores": [
+      "Game Gear",
+      "Nintendo DS",
+      "PSP"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-034",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa lanzó en 1972 el videojuego de arcade Pong?",
+    "respuesta": "Atari",
+    "aceptadas": [
+      "Atari"
+    ],
+    "distractores": [
+      "Nintendo",
+      "Sega",
+      "Activision"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-035",
+    "categoria": "tecnologia",
+    "pregunta": "¿En qué año se fundó Google?",
+    "respuesta": "1998",
+    "aceptadas": [
+      "1998"
+    ],
+    "distractores": [
+      "2001",
+      "2004",
+      "1985"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-036",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué ley predice que la cantidad de transistores en un chip se duplica aproximadamente cada dos años?",
+    "respuesta": "Ley de Moore",
+    "aceptadas": [
+      "Ley de Moore",
+      "Moore"
+    ],
+    "distractores": [
+      "Ley de Murphy",
+      "Ley de Ohm",
+      "Ley de Metcalfe"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-037",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué inventor italiano, pionero de la radio, compartió el Premio Nobel de Física en 1909?",
+    "respuesta": "Guglielmo Marconi",
+    "aceptadas": [
+      "Guglielmo Marconi",
+      "Marconi"
+    ],
+    "distractores": [
+      "Nikola Tesla",
+      "Alessandro Volta",
+      "Heinrich Hertz"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-038",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué físico italiano inventó la pila eléctrica en 1800?",
+    "respuesta": "Alessandro Volta",
+    "aceptadas": [
+      "Alessandro Volta",
+      "Volta"
+    ],
+    "distractores": [
+      "Luigi Galvani",
+      "André-Marie Ampère",
+      "Michael Faraday"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-039",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué inventor estadounidense desarrolló el telégrafo eléctrico y un famoso código de puntos y rayas?",
+    "respuesta": "Samuel Morse",
+    "aceptadas": [
+      "Samuel Morse",
+      "Morse"
+    ],
+    "distractores": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Benjamin Franklin"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-040",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué componente electrónico, inventado en los Laboratorios Bell en 1947, reemplazó a las válvulas de vacío?",
+    "respuesta": "Transistor",
+    "aceptadas": [
+      "Transistor",
+      "Transistores"
+    ],
+    "distractores": [
+      "Diodo",
+      "Condensador",
+      "Relé"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-041",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué hermanos estadounidenses realizaron en 1903, en Kitty Hawk, el primer vuelo controlado de un avión a motor?",
+    "respuesta": "Hermanos Wright",
+    "aceptadas": [
+      "Hermanos Wright",
+      "Wright",
+      "Los hermanos Wright",
+      "Wilbur y Orville Wright",
+      "Orville y Wilbur Wright"
+    ],
+    "distractores": [
+      "Hermanos Lumière",
+      "Hermanos Montgolfier",
+      "Hermanos Dodge"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-042",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué hermanos franceses inventaron el cinematógrafo en 1895?",
+    "respuesta": "Hermanos Lumière",
+    "aceptadas": [
+      "Hermanos Lumière",
+      "Hermanos Lumiere",
+      "Lumière",
+      "Lumiere",
+      "Los hermanos Lumière"
+    ],
+    "distractores": [
+      "Hermanos Wright",
+      "Hermanos Pathé",
+      "Hermanos Montgolfier"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-043",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué inventor húngaro-argentino creó el bolígrafo conocido como \"birome\"?",
+    "respuesta": "Ladislao Biro",
+    "aceptadas": [
+      "Ladislao Biro",
+      "Biro",
+      "Bíró",
+      "László Bíró",
+      "Laszlo Biro",
+      "Ladislao José Biro"
+    ],
+    "distractores": [
+      "Quirino Cristiani",
+      "Juan Vucetich",
+      "Raúl Pateras Pescara"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-044",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué policía argentino creó en 1891 un sistema de identificación por huellas dactilares?",
+    "respuesta": "Juan Vucetich",
+    "aceptadas": [
+      "Juan Vucetich",
+      "Vucetich"
+    ],
+    "distractores": [
+      "Ladislao Biro",
+      "Luis Agote",
+      "Bernardo Houssay"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-045",
+    "categoria": "tecnologia",
+    "pregunta": "¿Quién dirigió en Argentina \"El Apóstol\" (1917), considerado el primer largometraje de animación de la historia?",
+    "respuesta": "Quirino Cristiani",
+    "aceptadas": [
+      "Quirino Cristiani",
+      "Cristiani"
+    ],
+    "distractores": [
+      "Walt Disney",
+      "Dante Quinterno",
+      "Ladislao Biro"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-046",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué inventor nacido en el actual territorio de Croacia impulsó la corriente alterna y da nombre a una unidad de campo magnético?",
+    "respuesta": "Nikola Tesla",
+    "aceptadas": [
+      "Nikola Tesla",
+      "Tesla"
+    ],
+    "distractores": [
+      "Thomas Edison",
+      "George Westinghouse",
+      "James Watt"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-047",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué ingeniero escocés perfeccionó la máquina de vapor y le da nombre a la unidad de potencia?",
+    "respuesta": "James Watt",
+    "aceptadas": [
+      "James Watt",
+      "Watt"
+    ],
+    "distractores": [
+      "Thomas Newcomen",
+      "George Stephenson",
+      "Michael Faraday"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-048",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué navegador web compitió con Internet Explorer en la primera \"guerra de los navegadores\", en los años 90?",
+    "respuesta": "Netscape Navigator",
+    "aceptadas": [
+      "Netscape Navigator",
+      "Netscape",
+      "Navigator"
+    ],
+    "distractores": [
+      "Mosaic",
+      "Opera",
+      "Firefox"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-049",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla URL, usada para las direcciones web?",
+    "respuesta": "Uniform Resource Locator",
+    "aceptadas": [
+      "Uniform Resource Locator",
+      "Localizador uniforme de recursos",
+      "Localizador de recursos uniforme"
+    ],
+    "distractores": [
+      "Universal Resource Link",
+      "Unified Remote Location",
+      "User Reference Locator"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-050",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla LED?",
+    "respuesta": "Light Emitting Diode",
+    "aceptadas": [
+      "Light Emitting Diode",
+      "Light-Emitting Diode",
+      "Diodo emisor de luz"
+    ],
+    "distractores": [
+      "Low Energy Display",
+      "Light Energy Device",
+      "Laser Emission Diode"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-051",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla DVD?",
+    "respuesta": "Digital Versatile Disc",
+    "aceptadas": [
+      "Digital Versatile Disc",
+      "Digital Versatile Disk",
+      "Digital Video Disc",
+      "Digital Video Disk",
+      "Disco versátil digital"
+    ],
+    "distractores": [
+      "Digital Visual Device",
+      "Data Volume Drive",
+      "Dual Vision Display"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-052",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cuántos bits tiene un byte?",
+    "respuesta": "8",
+    "aceptadas": [
+      "8",
+      "Ocho"
+    ],
+    "distractores": [
+      "4",
+      "10",
+      "16"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-053",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué sistema de numeración, base de la informática, usa solo ceros y unos?",
+    "respuesta": "Binario",
+    "aceptadas": [
+      "Binario",
+      "Sistema binario",
+      "Binary"
+    ],
+    "distractores": [
+      "Decimal",
+      "Hexadecimal",
+      "Octal"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-054",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa creó el lenguaje de programación Java a mediados de los años 90?",
+    "respuesta": "Sun Microsystems",
+    "aceptadas": [
+      "Sun Microsystems",
+      "Sun"
+    ],
+    "distractores": [
+      "Microsoft",
+      "IBM",
+      "Apple"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-055",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa finlandesa dominó el mercado mundial de celulares a fines de los 90 y principios de los 2000?",
+    "respuesta": "Nokia",
+    "aceptadas": [
+      "Nokia"
+    ],
+    "distractores": [
+      "Motorola",
+      "Ericsson",
+      "Siemens"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-056",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa fundó Jeff Bezos en 1994, que empezó vendiendo libros por internet?",
+    "respuesta": "Amazon",
+    "aceptadas": [
+      "Amazon",
+      "Amazon.com"
+    ],
+    "distractores": [
+      "eBay",
+      "Alibaba",
+      "Barnes & Noble"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-057",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué empresa de comercio electrónico fundó Marcos Galperin en Argentina en 1999?",
+    "respuesta": "Mercado Libre",
+    "aceptadas": [
+      "Mercado Libre",
+      "MercadoLibre"
+    ],
+    "distractores": [
+      "OLX",
+      "Despegar",
+      "Globant"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "tec-058",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llamaba la red precursora de Internet impulsada por el Departamento de Defensa de EE.UU. a fines de los 60?",
+    "respuesta": "ARPANET",
+    "aceptadas": [
+      "ARPANET",
+      "Arpa Net",
+      "Arpanet"
+    ],
+    "distractores": [
+      "Ethernet",
+      "Usenet",
+      "Intranet"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-059",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué ingeniero estadounidense envió en 1971 el primer correo electrónico entre computadoras en red y eligió la arroba para las direcciones?",
+    "respuesta": "Ray Tomlinson",
+    "aceptadas": [
+      "Ray Tomlinson",
+      "Tomlinson"
+    ],
+    "distractores": [
+      "Vint Cerf",
+      "Tim Berners-Lee",
+      "Steve Wozniak"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "tec-060",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla SMS, usada para los mensajes de texto del celular?",
+    "respuesta": "Short Message Service",
+    "aceptadas": [
+      "Short Message Service",
+      "Servicio de mensajes cortos"
+    ],
+    "distractores": [
+      "Simple Mail System",
+      "Standard Mobile Signal",
+      "Secure Messaging Server"
+    ],
+    "dificultad": 3
+  }
+]

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <Field ID="{a8bad74d-1b4c-457f-8291-691339c0397f}" Name="JugadorLogin" StaticName="JugadorLogin" DisplayName="Login del jugador" Group="Trivia Cultura General" Required="FALSE" Type="Text" MaxLength="255" />
+  <Field ID="{5c554efb-3ef6-4f1e-8084-3f2a539d051d}" Name="Equipo" StaticName="Equipo" DisplayName="Equipo / cliente" Group="Trivia Cultura General" Required="FALSE" Type="Text" MaxLength="255" />
+  <Field ID="{6c01f531-dbcf-4d7f-b96c-22241ffb3ad3}" Name="Modo" StaticName="Modo" DisplayName="Modo de juego" Group="Trivia Cultura General" Required="FALSE" Type="Choice" Format="Dropdown">
+    <CHOICES>
+      <CHOICE>Partida20</CHOICE>
+      <CHOICE>Supervivencia</CHOICE>
+    </CHOICES>
+  </Field>
+  <Field ID="{65ede59f-0834-4d3d-b8ff-fda829b68649}" Name="Puntaje" StaticName="Puntaje" DisplayName="Puntaje" Group="Trivia Cultura General" Required="FALSE" Type="Number" Decimals="0" />
+  <Field ID="{f91a9792-6af1-4ebf-a9a2-57645699c981}" Name="Racha" StaticName="Racha" DisplayName="Racha" Group="Trivia Cultura General" Required="FALSE" Type="Number" Decimals="0" />
+  <Field ID="{579ee4a1-bcbf-488b-b372-0ac45f6602ba}" Name="AciertosEscritos" StaticName="AciertosEscritos" DisplayName="Aciertos escritos" Group="Trivia Cultura General" Required="FALSE" Type="Number" Decimals="0" />
+  <Field ID="{0ca054ec-70c9-496d-be0e-460dbb34fce7}" Name="AciertosOpciones" StaticName="AciertosOpciones" DisplayName="Aciertos con opciones" Group="Trivia Cultura General" Required="FALSE" Type="Number" Decimals="0" />
+  <Field ID="{660b5533-be24-4269-88fc-0faba91c4b0e}" Name="Errores" StaticName="Errores" DisplayName="Errores" Group="Trivia Cultura General" Required="FALSE" Type="Number" Decimals="0" />
+  <Field ID="{19e6b144-e74a-4c2f-91c1-13ce06dfaba0}" Name="DuracionSeg" StaticName="DuracionSeg" DisplayName="Duración (seg)" Group="Trivia Cultura General" Required="FALSE" Type="Number" Decimals="0" />
+  <Field ID="{be8dccec-b61e-4bfd-8b65-7c759f3fcfe1}" Name="Detalle" StaticName="Detalle" DisplayName="Detalle (JSON)" Group="Trivia Cultura General" Required="FALSE" Type="Note" NumLines="6" RichText="FALSE" UnlimitedLengthInDocumentLibrary="TRUE" />
+
+  <ListInstance
+    CustomSchema="schema.xml"
+    FeatureId="00bfea71-de22-43b2-a848-c05709900100"
+    Title="TriviaIntentos"
+    Description="Partidas de la Trivia de Cultura General (CircoFest 2026)"
+    TemplateType="100"
+    Url="Lists/TriviaIntentos">
+  </ListInstance>
+</Elements>

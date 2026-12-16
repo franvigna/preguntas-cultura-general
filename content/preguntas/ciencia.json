@@ -1,0 +1,995 @@
+[
+  {
+    "id": "cie-001",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el planeta más grande del sistema solar?",
+    "respuesta": "Júpiter",
+    "aceptadas": [
+      "Júpiter",
+      "Jupiter"
+    ],
+    "distractores": [
+      "Saturno",
+      "Neptuno",
+      "Urano"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-002",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué gas toman las plantas del aire para realizar la fotosíntesis?",
+    "respuesta": "Dióxido de carbono",
+    "aceptadas": [
+      "Dióxido de carbono",
+      "Dioxido de carbono",
+      "CO2",
+      "Anhídrido carbónico",
+      "Gas carbónico"
+    ],
+    "distractores": [
+      "Oxígeno",
+      "Nitrógeno",
+      "Metano"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-003",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuántos huesos tiene el esqueleto de una persona adulta?",
+    "respuesta": "206",
+    "aceptadas": [
+      "206",
+      "Doscientos seis"
+    ],
+    "distractores": [
+      "186",
+      "212",
+      "250"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-004",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo Fe?",
+    "respuesta": "Hierro",
+    "aceptadas": [
+      "Hierro"
+    ],
+    "distractores": [
+      "Flúor",
+      "Fósforo",
+      "Francio"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-005",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo Au?",
+    "respuesta": "Oro",
+    "aceptadas": [
+      "Oro"
+    ],
+    "distractores": [
+      "Plata",
+      "Aluminio",
+      "Argón"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-006",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo Ag?",
+    "respuesta": "Plata",
+    "aceptadas": [
+      "Plata"
+    ],
+    "distractores": [
+      "Oro",
+      "Argón",
+      "Mercurio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-007",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo Na?",
+    "respuesta": "Sodio",
+    "aceptadas": [
+      "Sodio"
+    ],
+    "distractores": [
+      "Nitrógeno",
+      "Neón",
+      "Níquel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-008",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo K?",
+    "respuesta": "Potasio",
+    "aceptadas": [
+      "Potasio"
+    ],
+    "distractores": [
+      "Kriptón",
+      "Calcio",
+      "Fósforo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-009",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo Pb?",
+    "respuesta": "Plomo",
+    "aceptadas": [
+      "Plomo"
+    ],
+    "distractores": [
+      "Platino",
+      "Plutonio",
+      "Fósforo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-010",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "respuesta": "Piel",
+    "aceptadas": [
+      "Piel",
+      "La piel"
+    ],
+    "distractores": [
+      "Hígado",
+      "Intestino delgado",
+      "Pulmón"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-011",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el planeta más cercano al Sol?",
+    "respuesta": "Mercurio",
+    "aceptadas": [
+      "Mercurio",
+      "Mercury"
+    ],
+    "distractores": [
+      "Venus",
+      "Marte",
+      "Tierra"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-012",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué planeta es conocido como \"el planeta rojo\"?",
+    "respuesta": "Marte",
+    "aceptadas": [
+      "Marte",
+      "Mars"
+    ],
+    "distractores": [
+      "Júpiter",
+      "Venus",
+      "Mercurio"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-013",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué científico formuló la teoría de la relatividad?",
+    "respuesta": "Albert Einstein",
+    "aceptadas": [
+      "Albert Einstein",
+      "Einstein"
+    ],
+    "distractores": [
+      "Isaac Newton",
+      "Niels Bohr",
+      "Max Planck"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-014",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué científico inglés formuló la ley de la gravitación universal en el siglo XVII?",
+    "respuesta": "Isaac Newton",
+    "aceptadas": [
+      "Isaac Newton",
+      "Newton"
+    ],
+    "distractores": [
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Robert Hooke"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-015",
+    "categoria": "ciencia",
+    "pregunta": "¿Quién escribió \"El origen de las especies\", donde expuso la evolución por selección natural?",
+    "respuesta": "Charles Darwin",
+    "aceptadas": [
+      "Charles Darwin",
+      "Darwin"
+    ],
+    "distractores": [
+      "Gregor Mendel",
+      "Jean-Baptiste Lamarck",
+      "Alfred Wegener"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-016",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el animal terrestre más rápido del mundo?",
+    "respuesta": "Guepardo",
+    "aceptadas": [
+      "Guepardo",
+      "Chita",
+      "Cheetah"
+    ],
+    "distractores": [
+      "León",
+      "Antílope",
+      "Galgo"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-017",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el animal más grande que existe en la Tierra?",
+    "respuesta": "Ballena azul",
+    "aceptadas": [
+      "Ballena azul"
+    ],
+    "distractores": [
+      "Elefante africano",
+      "Cachalote",
+      "Tiburón ballena"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-018",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
+    "respuesta": "Nitrógeno",
+    "aceptadas": [
+      "Nitrógeno",
+      "Nitrogeno",
+      "N2"
+    ],
+    "distractores": [
+      "Oxígeno",
+      "Dióxido de carbono",
+      "Argón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-019",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuántos cromosomas tiene normalmente una célula humana que no es sexual?",
+    "respuesta": "46",
+    "aceptadas": [
+      "46",
+      "Cuarenta y seis",
+      "23 pares"
+    ],
+    "distractores": [
+      "23",
+      "64",
+      "92"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-020",
+    "categoria": "ciencia",
+    "pregunta": "¿Quién fue la primera persona en ganar dos premios Nobel?",
+    "respuesta": "Marie Curie",
+    "aceptadas": [
+      "Marie Curie",
+      "María Curie",
+      "Curie",
+      "Madame Curie",
+      "Marie Sklodowska",
+      "Marie Skłodowska-Curie"
+    ],
+    "distractores": [
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Ada Lovelace"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-021",
+    "categoria": "ciencia",
+    "pregunta": "¿Cómo se llama la estrella más cercana al Sol?",
+    "respuesta": "Próxima Centauri",
+    "aceptadas": [
+      "Próxima Centauri",
+      "Proxima Centauri",
+      "Próxima",
+      "Alfa Centauri C"
+    ],
+    "distractores": [
+      "Sirio",
+      "Vega",
+      "Betelgeuse"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-022",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué planeta es famoso por sus grandes y brillantes anillos, visibles con un telescopio pequeño?",
+    "respuesta": "Saturno",
+    "aceptadas": [
+      "Saturno",
+      "Saturn"
+    ],
+    "distractores": [
+      "Júpiter",
+      "Urano",
+      "Neptuno"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-023",
+    "categoria": "ciencia",
+    "pregunta": "¿Cómo se llama la galaxia en la que se encuentra el sistema solar?",
+    "respuesta": "Vía Láctea",
+    "aceptadas": [
+      "Vía Láctea",
+      "Via Lactea",
+      "Milky Way"
+    ],
+    "distractores": [
+      "Andrómeda",
+      "Galaxia del Triángulo",
+      "Nube de Magallanes"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-024",
+    "categoria": "ciencia",
+    "pregunta": "¿En qué estructura de la célula eucariota se guarda la mayor parte del ADN?",
+    "respuesta": "Núcleo",
+    "aceptadas": [
+      "Núcleo",
+      "Nucleo",
+      "Núcleo celular"
+    ],
+    "distractores": [
+      "Mitocondria",
+      "Ribosoma",
+      "Citoplasma"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-025",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué orgánulo es conocido como \"la central energética\" de la célula?",
+    "respuesta": "Mitocondria",
+    "aceptadas": [
+      "Mitocondria",
+      "Mitocondrias"
+    ],
+    "distractores": [
+      "Ribosoma",
+      "Lisosoma",
+      "Aparato de Golgi"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-026",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué grupo sanguíneo se considera \"donante universal\" de glóbulos rojos?",
+    "respuesta": "0 negativo",
+    "aceptadas": [
+      "0 negativo",
+      "O negativo",
+      "0-",
+      "O-",
+      "0 Rh negativo",
+      "Cero negativo"
+    ],
+    "distractores": [
+      "AB positivo",
+      "A positivo",
+      "B positivo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-027",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué órgano produce la insulina?",
+    "respuesta": "Páncreas",
+    "aceptadas": [
+      "Páncreas",
+      "Pancreas"
+    ],
+    "distractores": [
+      "Hígado",
+      "Riñón",
+      "Bazo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-028",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el hueso más largo del cuerpo humano?",
+    "respuesta": "Fémur",
+    "aceptadas": [
+      "Fémur",
+      "Femur"
+    ],
+    "distractores": [
+      "Tibia",
+      "Húmero",
+      "Peroné"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-029",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué científico escocés descubrió la penicilina en 1928?",
+    "respuesta": "Alexander Fleming",
+    "aceptadas": [
+      "Alexander Fleming",
+      "Fleming"
+    ],
+    "distractores": [
+      "Louis Pasteur",
+      "Robert Koch",
+      "Edward Jenner"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-030",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué médico inglés desarrolló a fines del siglo XVIII la vacuna contra la viruela?",
+    "respuesta": "Edward Jenner",
+    "aceptadas": [
+      "Edward Jenner",
+      "Jenner"
+    ],
+    "distractores": [
+      "Louis Pasteur",
+      "Robert Koch",
+      "Joseph Lister"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-031",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué monje descubrió las leyes de la herencia experimentando con plantas de arvejas?",
+    "respuesta": "Gregor Mendel",
+    "aceptadas": [
+      "Gregor Mendel",
+      "Mendel"
+    ],
+    "distractores": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Carlos Linneo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-032",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es la unidad de resistencia eléctrica en el Sistema Internacional?",
+    "respuesta": "Ohm",
+    "aceptadas": [
+      "Ohm",
+      "Ohmio",
+      "Ohmios",
+      "Ohms",
+      "Ω"
+    ],
+    "distractores": [
+      "Voltio",
+      "Amperio",
+      "Faradio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-033",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es la unidad de potencia en el Sistema Internacional?",
+    "respuesta": "Vatio",
+    "aceptadas": [
+      "Vatio",
+      "Vatios",
+      "Watt",
+      "Watts",
+      "W"
+    ],
+    "distractores": [
+      "Joule",
+      "Newton",
+      "Pascal"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-034",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué metal es líquido a temperatura ambiente y se usaba en los termómetros clásicos?",
+    "respuesta": "Mercurio",
+    "aceptadas": [
+      "Mercurio",
+      "Hg"
+    ],
+    "distractores": [
+      "Plomo",
+      "Estaño",
+      "Níquel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-035",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico tiene el número atómico 1?",
+    "respuesta": "Hidrógeno",
+    "aceptadas": [
+      "Hidrógeno",
+      "Hidrogeno"
+    ],
+    "distractores": [
+      "Helio",
+      "Oxígeno",
+      "Carbono"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-036",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué gas noble se usa para inflar globos que flotan en el aire?",
+    "respuesta": "Helio",
+    "aceptadas": [
+      "Helio",
+      "Helium"
+    ],
+    "distractores": [
+      "Neón",
+      "Argón",
+      "Kriptón"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-037",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el pH del agua pura a 25 °C?",
+    "respuesta": "7",
+    "aceptadas": [
+      "7",
+      "Siete"
+    ],
+    "distractores": [
+      "5",
+      "10",
+      "14"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-038",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el único mamífero capaz de volar activamente batiendo sus alas?",
+    "respuesta": "Murciélago",
+    "aceptadas": [
+      "Murciélago",
+      "Murcielago",
+      "Murciélagos"
+    ],
+    "distractores": [
+      "Ardilla voladora",
+      "Colugo",
+      "Petauro del azúcar"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-039",
+    "categoria": "ciencia",
+    "pregunta": "¿Cómo se llama el proceso por el cual una oruga se transforma en mariposa?",
+    "respuesta": "Metamorfosis",
+    "aceptadas": [
+      "Metamorfosis"
+    ],
+    "distractores": [
+      "Mitosis",
+      "Fotosíntesis",
+      "Muda"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-040",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué pigmento les da el color verde a las plantas?",
+    "respuesta": "Clorofila",
+    "aceptadas": [
+      "Clorofila"
+    ],
+    "distractores": [
+      "Caroteno",
+      "Melanina",
+      "Hemoglobina"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-041",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el planeta más caliente del sistema solar?",
+    "respuesta": "Venus",
+    "aceptadas": [
+      "Venus"
+    ],
+    "distractores": [
+      "Mercurio",
+      "Marte",
+      "Júpiter"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-042",
+    "categoria": "ciencia",
+    "pregunta": "¿Quién fue el primer ser humano en pisar la Luna?",
+    "respuesta": "Neil Armstrong",
+    "aceptadas": [
+      "Neil Armstrong",
+      "Armstrong"
+    ],
+    "distractores": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Michael Collins"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-043",
+    "categoria": "ciencia",
+    "pregunta": "¿Quién fue el primer ser humano en viajar al espacio, en 1961?",
+    "respuesta": "Yuri Gagarin",
+    "aceptadas": [
+      "Yuri Gagarin",
+      "Gagarin",
+      "Yuri Gagarín",
+      "Iuri Gagarin",
+      "Yuri Gagarine"
+    ],
+    "distractores": [
+      "Neil Armstrong",
+      "Alan Shepard",
+      "Valentina Tereshkova"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-044",
+    "categoria": "ciencia",
+    "pregunta": "¿En qué año llegó el ser humano por primera vez a la Luna?",
+    "respuesta": "1969",
+    "aceptadas": [
+      "1969"
+    ],
+    "distractores": [
+      "1957",
+      "1972",
+      "1981"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-045",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué científico italiano descubrió en 1610 las cuatro lunas más grandes de Júpiter con su telescopio?",
+    "respuesta": "Galileo Galilei",
+    "aceptadas": [
+      "Galileo Galilei",
+      "Galileo",
+      "Galilei"
+    ],
+    "distractores": [
+      "Nicolás Copérnico",
+      "Johannes Kepler",
+      "Giordano Bruno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-046",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué astrónomo polaco propuso en el siglo XVI que la Tierra gira alrededor del Sol?",
+    "respuesta": "Nicolás Copérnico",
+    "aceptadas": [
+      "Nicolás Copérnico",
+      "Nicolas Copernico",
+      "Copérnico",
+      "Copernico",
+      "Nicolaus Copernicus",
+      "Copernicus"
+    ],
+    "distractores": [
+      "Claudio Ptolomeo",
+      "Galileo Galilei",
+      "Tycho Brahe"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-047",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el ave más grande del mundo?",
+    "respuesta": "Avestruz",
+    "aceptadas": [
+      "Avestruz",
+      "Avestruces"
+    ],
+    "distractores": [
+      "Emú",
+      "Cóndor andino",
+      "Casuario"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "cie-048",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuántos corazones tiene un pulpo?",
+    "respuesta": "3",
+    "aceptadas": [
+      "3",
+      "Tres"
+    ],
+    "distractores": [
+      "1",
+      "2",
+      "8"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-049",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué científico argentino ganó el Premio Nobel de Medicina en 1947?",
+    "respuesta": "Bernardo Houssay",
+    "aceptadas": [
+      "Bernardo Houssay",
+      "Houssay",
+      "Bernardo Alberto Houssay"
+    ],
+    "distractores": [
+      "Luis Federico Leloir",
+      "César Milstein",
+      "René Favaloro"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-050",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué científico argentino ganó el Premio Nobel de Química en 1970?",
+    "respuesta": "Luis Federico Leloir",
+    "aceptadas": [
+      "Luis Federico Leloir",
+      "Leloir",
+      "Luis Leloir"
+    ],
+    "distractores": [
+      "Bernardo Houssay",
+      "César Milstein",
+      "René Favaloro"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-051",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué cirujano argentino fue pionero del bypass coronario con vena safena en la Cleveland Clinic?",
+    "respuesta": "René Favaloro",
+    "aceptadas": [
+      "René Favaloro",
+      "Rene Favaloro",
+      "Favaloro"
+    ],
+    "distractores": [
+      "Bernardo Houssay",
+      "Luis Agote",
+      "Salvador Mazza"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-052",
+    "categoria": "ciencia",
+    "pregunta": "¿Cuál es el hueso más pequeño del cuerpo humano, ubicado en el oído?",
+    "respuesta": "Estribo",
+    "aceptadas": [
+      "Estribo"
+    ],
+    "distractores": [
+      "Yunque",
+      "Martillo",
+      "Hioides"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-053",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué químico ruso publicó en 1869 la tabla periódica de los elementos?",
+    "respuesta": "Dmitri Mendeléiev",
+    "aceptadas": [
+      "Dmitri Mendeléiev",
+      "Mendeléiev",
+      "Mendeleiev",
+      "Mendeleev",
+      "Mendeleyev",
+      "Mendeléyev",
+      "Dmitri Mendeleev"
+    ],
+    "distractores": [
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Ernest Rutherford"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "cie-054",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué planeta gira prácticamente \"acostado\", con su eje inclinado unos 98 grados?",
+    "respuesta": "Urano",
+    "aceptadas": [
+      "Urano",
+      "Uranus"
+    ],
+    "distractores": [
+      "Neptuno",
+      "Saturno",
+      "Venus"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-055",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué astrónomo alemán formuló las tres leyes del movimiento de los planetas en órbitas elípticas?",
+    "respuesta": "Johannes Kepler",
+    "aceptadas": [
+      "Johannes Kepler",
+      "Kepler",
+      "Juan Kepler"
+    ],
+    "distractores": [
+      "Galileo Galilei",
+      "Tycho Brahe",
+      "Nicolás Copérnico"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-056",
+    "categoria": "ciencia",
+    "pregunta": "¿Cómo se llama el grupo de mamíferos que ponen huevos, como el ornitorrinco?",
+    "respuesta": "Monotremas",
+    "aceptadas": [
+      "Monotremas",
+      "Monotrema",
+      "Monotremata"
+    ],
+    "distractores": [
+      "Marsupiales",
+      "Placentarios",
+      "Cetáceos"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-057",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo Sn?",
+    "respuesta": "Estaño",
+    "aceptadas": [
+      "Estaño",
+      "Estano"
+    ],
+    "distractores": [
+      "Azufre",
+      "Estroncio",
+      "Silicio"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-058",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo W?",
+    "respuesta": "Tungsteno",
+    "aceptadas": [
+      "Tungsteno",
+      "Wolframio",
+      "Wolfram"
+    ],
+    "distractores": [
+      "Vanadio",
+      "Titanio",
+      "Xenón"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-059",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué escala, que va del 1 al 10, mide la dureza de los minerales?",
+    "respuesta": "Mohs",
+    "aceptadas": [
+      "Mohs",
+      "Escala de Mohs"
+    ],
+    "distractores": [
+      "Richter",
+      "Beaufort",
+      "Kelvin"
+    ],
+    "dificultad": 3
+  },
+  {
+    "id": "cie-060",
+    "categoria": "ciencia",
+    "pregunta": "¿Qué químico francés, considerado padre de la química moderna, enunció la ley de conservación de la masa?",
+    "respuesta": "Antoine Lavoisier",
+    "aceptadas": [
+      "Antoine Lavoisier",
+      "Lavoisier",
+      "Antoine-Laurent Lavoisier"
+    ],
+    "distractores": [
+      "Robert Boyle",
+      "John Dalton",
+      "Louis Pasteur"
+    ],
+    "dificultad": 3
+  }
+]

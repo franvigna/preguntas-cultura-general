@@ -1,0 +1,91 @@
+# Trivia de Cultura General · CircoFest 2026
+
+Web part de SharePoint (SPFx 1.24, React 18, TypeScript) para **entrenar el concurso de preguntas y respuestas de la CircoFest 2026** (viernes 18/12, ~17 hs, modo supervivencia) y **armar la mejor formación de cada equipo**.
+
+Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
+
+## Qué hace
+
+- **Ruleta de categorías**: cada pregunta empieza girando una ruleta que elige la categoría (misma mecánica que [ruleta-estudio](https://github.com/franvigna/ruleta-estudio)).
+- **Modo supervivencia**: como en la fiesta, una respuesta mal y *¡a la pileta!* El puntaje es la racha.
+- **Partida de 20**: 20 preguntas al azar. Respuesta **escrita** correcta = **3 pts**, con **opciones** = **1 pt**. Se elige antes de responder; si escribís y le errás, son 0 pts.
+- **Corrección automática tolerante**: no distingue tildes, mayúsculas ni artículos, acepta variantes ("Bolívar" / "Simón Bolívar") y errores de tipeo chicos. Los números tienen que ser exactos, y si lo escrito se parece más a una opción incorrecta, cuenta como error.
+- **Ranking compartido** en la home (top supervivencia y top partida de 20). Los intentos son ilimitados: sirve para practicar.
+- **Armar mi equipo**: para cada equipo/cliente recomienda los **3 representantes** y el **comodín** que maximizan la probabilidad de que alguno llegue al final. El comodín ideal es fuerte justo donde los representantes flojean.
+- **480 preguntas** en 8 categorías: Historia, Geografía, Ciencia y Naturaleza, Arte y Literatura, Deportes, Entretenimiento, Argentina y Latam, Tecnología. Al practicar se priorizan las preguntas que todavía no viste.
+
+## Reglas del concurso (referencia)
+
+- Cada equipo de trabajo (por cliente) presenta hasta 3 representantes. Juegan de forma individual: son 3 chances para el team.
+- Respuesta incorrecta = eliminado.
+- Un único comodín por equipo: consultar una vez a un integrante del team que no esté jugando.
+
+## Requisitos
+
+- Node 22 (`>=22.14 <23`), npm.
+- Permisos para subir apps al **App Catalog** (de tenant o de sitio) de `circo.sharepoint.com`.
+
+## Desarrollo
+
+```bash
+npm install
+npm test                 # tests del dominio (vitest)
+npm run content:check    # valida el banco de preguntas
+npm start                # heft start: sirve en https://localhost:4321
+```
+
+Con `npm start` abrí el workbench hospedado
+<https://circo.sharepoint.com/sites/CircoStudia/_layouts/15/workbench.aspx> y agregá el web part **Trivia Cultura General (CircoFest)**.
+
+En el workbench, si la lista `TriviaIntentos` no existe, el web part intenta crearla con sus columnas. Si no tenés permisos, se puede jugar igual, pero no se guarda nada.
+
+## Build y deploy
+
+```bash
+npm run build            # tests + bundle de producción + sharepoint/solution/preguntas-cultura-general.sppkg
+```
+
+1. Subí `sharepoint/solution/preguntas-cultura-general.sppkg` al App Catalog y aceptá el deploy.
+2. En el sitio **CircoStudia**: *Configuración → Agregar una aplicación →* **preguntas-cultura-general-client-side-solution**. Al instalarse se crea la lista **TriviaIntentos**.
+3. Creá o editá una página del sitio, agregá el web part **Trivia Cultura General (CircoFest)** y publicala. Para que se vea grande, conviene una sección de una columna o una página de ancho completo.
+4. Los miembros del sitio necesitan permiso de **Colaborar** (agregar elementos) en la lista.
+
+### Propiedades del web part
+
+| Propiedad | Default | Para qué |
+|---|---|---|
+| Lista de SharePoint | `TriviaIntentos` | Dónde se guardan las partidas |
+| Valor de un acierto con opciones | 40 % | Cuánto pesa, en la recomendación de equipo, un acierto con opciones frente a uno escrito |
+| Rondas a superar | 10 | Cuántas rondas se asume que dura el concurso |
+| Preguntas mínimas | 15 | Cuánto tiene que haber jugado alguien para entrar en la recomendación |
+
+## Lista `TriviaIntentos`
+
+Una fila por partida terminada: `Title` (nombre), `JugadorLogin`, `Equipo`, `Modo` (`Partida20`/`Supervivencia`), `Puntaje`, `Racha`, `AciertosEscritos`, `AciertosOpciones`, `Errores`, `DuracionSeg` y `Detalle`. `Detalle` es un JSON con cada respuesta (`id`, `categoria`, `modo`, `correcta`, `puntos`), del que salen las estadísticas por categoría.
+
+## Agregar o corregir preguntas
+
+1. Editá `content/preguntas/<categoria>.json`. Formato:
+   ```json
+   { "id": "his-061", "categoria": "historia", "pregunta": "¿...?", "respuesta": "Respuesta",
+     "aceptadas": ["Respuesta", "variante"], "distractores": ["mal 1", "mal 2", "mal 3"], "dificultad": 2 }
+   ```
+2. `npm run content:check`: valida ids únicos, 3 distractores distintos, que no haya duplicados, etc.
+3. `npm run content:build`: regenera `src/content/banco.generado.ts`, que es lo que se empaqueta. `npm start` y `npm run build` lo corren solos.
+
+Reglas del contenido: respuestas cortas (1 a 4 palabras), sin datos que cambien con el tiempo, y en `aceptadas` todas las variantes válidas. Los años no pueden tener un distractor a un dígito de distancia.
+
+## Estructura
+
+```
+content/                      banco de preguntas (fuente de verdad)
+scripts/                      content-check y content-build
+src/domain/                   lógica pura y testeada: corrección, partida, puntaje, ranking, equipo, ruleta
+src/infra/                    lista de SharePoint (PnPjs), memoria y localStorage
+src/content/banco.generado.ts generado desde content/
+src/webparts/triviaCulturaGeneral/  web part + componentes React
+sharepoint/assets/            definición de la lista (feature framework)
+tests/                        tests del dominio (vitest)
+```
+
+Autor: Fran Vigna

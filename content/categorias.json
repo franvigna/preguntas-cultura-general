@@ -1,0 +1,10 @@
+[
+  { "id": "historia", "nombre": "Historia", "corto": "Historia", "color": "#F28C28", "icono": "🏛️" },
+  { "id": "geografia", "nombre": "Geografía", "corto": "Geografía", "color": "#2BB3C0", "icono": "🌎" },
+  { "id": "ciencia", "nombre": "Ciencia y Naturaleza", "corto": "Ciencia", "color": "#7AC943", "icono": "🔬" },
+  { "id": "arte-literatura", "nombre": "Arte y Literatura", "corto": "Arte y Letras", "color": "#B565D9", "icono": "🎨" },
+  { "id": "deportes", "nombre": "Deportes", "corto": "Deportes", "color": "#E84855", "icono": "⚽" },
+  { "id": "entretenimiento", "nombre": "Entretenimiento", "corto": "Entretenimiento", "color": "#F9C80E", "icono": "🎬" },
+  { "id": "argentina-latam", "nombre": "Argentina y Latam", "corto": "Argentina", "color": "#4A90E2", "icono": "🧉" },
+  { "id": "tecnologia", "nombre": "Tecnología", "corto": "Tecnología", "color": "#3DDC97", "icono": "💻" }
+]

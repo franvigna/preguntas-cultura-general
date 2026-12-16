@@ -1,0 +1,22 @@
+import { describe, expect, it } from 'vitest';
+import { CATEGORIAS, PREGUNTAS } from '../src/content/banco.generado';
+import { esCorrecta } from '../src/domain/corregir';
+
+describe('banco de preguntas vs. corrector', () => {
+  it('cada categoria del banco existe en la ruleta', () => {
+    const ids = new Set(CATEGORIAS.map((c) => c.id));
+    expect(PREGUNTAS.every((p) => ids.has(p.categoria))).toBe(true);
+  });
+
+  it('toda respuesta aceptada se corrige como correcta', () => {
+    const fallan = PREGUNTAS.flatMap((p) =>
+      [p.respuesta, ...p.aceptadas].filter((a) => !esCorrecta(a, p)).map((a) => `${p.id}: "${a}"`),
+    );
+    expect(fallan).toEqual([]);
+  });
+
+  it('ningun distractor se corrige como correcto', () => {
+    const pasan = PREGUNTAS.flatMap((p) => p.distractores.filter((d) => esCorrecta(d, p)).map((d) => `${p.id}: "${d}"`));
+    expect(pasan).toEqual([]);
+  });
+});
