@@ -17,7 +17,7 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
   Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo.
 - **Detalle por categoría**: al tocar un nombre del top se abre un popup con el porcentaje de aciertos de esa persona en cada categoría, en barras. Suma todas sus partidas del modo de ese top.
 - **Reiniciar ranking**: solo para los administradores configurados en el panel del web part (campo *Administradores del ranking*).
-- **255 preguntas de dificultad media** en 6 categorías: Deportes, Entretenimiento, Historia, Geografía, Ciencia y tecnología, Actualidad. Salen de `data/banco_cultura_general_opciones.json` (las de dificultad intermedia, sin repetidas) y de `data/preguntas_adicionales.json`. Al practicar se priorizan las preguntas que todavía no viste.
+- **596 preguntas de dificultad media** en 6 categorías: Deportes, Entretenimiento, Historia, Geografía, Ciencia y tecnología, Actualidad. Salen de `data/banco_cultura_general_opciones.json` (las de dificultad intermedia, sin repetidas) y de `data/preguntas_adicionales.json`. Al practicar se priorizan las preguntas que todavía no viste.
 
 ## Reglas del concurso (referencia)
 

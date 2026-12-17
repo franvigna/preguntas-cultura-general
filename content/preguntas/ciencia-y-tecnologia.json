@@ -667,5 +667,913 @@
       "2023"
     ],
     "dificultad": 2
+  },
+  {
+    "id": "CGX-211",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el símbolo químico del sodio?",
+    "respuesta": "Na",
+    "aceptadas": [
+      "Na"
+    ],
+    "distractores": [
+      "S",
+      "Sn",
+      "Sr"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-212",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué elemento químico tiene el símbolo W?",
+    "respuesta": "Wolframio",
+    "aceptadas": [
+      "Wolframio",
+      "Tungsteno",
+      "Wolfram",
+      "Tungsten"
+    ],
+    "distractores": [
+      "Vanadio",
+      "Osmio",
+      "Itrio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-213",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el símbolo químico de la plata?",
+    "respuesta": "Ag",
+    "aceptadas": [
+      "Ag"
+    ],
+    "distractores": [
+      "Au",
+      "Pt",
+      "Pb"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-214",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué gas noble produce la luz rojo anaranjada de los carteles luminosos clásicos?",
+    "respuesta": "Neón",
+    "aceptadas": [
+      "Neón"
+    ],
+    "distractores": [
+      "Argón",
+      "Kriptón",
+      "Helio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-215",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué gas es responsable del olor a huevo podrido?",
+    "respuesta": "Sulfuro de hidrógeno",
+    "aceptadas": [
+      "Sulfuro de hidrógeno",
+      "Ácido sulfhídrico",
+      "H2S"
+    ],
+    "distractores": [
+      "Dióxido de azufre",
+      "Monóxido de carbono",
+      "Cloruro de hidrógeno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-216",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué químico francés del siglo XVIII enunció la ley de conservación de la masa?",
+    "respuesta": "Antoine Lavoisier",
+    "aceptadas": [
+      "Antoine Lavoisier",
+      "Lavoisier"
+    ],
+    "distractores": [
+      "Louis Pasteur",
+      "Joseph Proust",
+      "Joseph Gay-Lussac"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-217",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llama el paso directo del estado sólido al gaseoso, sin pasar por el líquido?",
+    "respuesta": "Sublimación",
+    "aceptadas": [
+      "Sublimación"
+    ],
+    "distractores": [
+      "Evaporación",
+      "Condensación",
+      "Solidificación"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-218",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué físico británico descubrió el electrón en 1897?",
+    "respuesta": "J. J. Thomson",
+    "aceptadas": [
+      "J. J. Thomson",
+      "Thomson",
+      "Joseph John Thomson"
+    ],
+    "distractores": [
+      "Ernest Rutherford",
+      "James Chadwick",
+      "Niels Bohr"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-219",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué físico alemán descubrió los rayos X en 1895?",
+    "respuesta": "Wilhelm Röntgen",
+    "aceptadas": [
+      "Wilhelm Röntgen",
+      "Röntgen",
+      "Roentgen",
+      "Wilhelm Roentgen"
+    ],
+    "distractores": [
+      "Max Planck",
+      "Heinrich Hertz",
+      "Hans Geiger"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-220",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué físico alemán formuló en 1927 el principio de incertidumbre?",
+    "respuesta": "Werner Heisenberg",
+    "aceptadas": [
+      "Werner Heisenberg",
+      "Heisenberg"
+    ],
+    "distractores": [
+      "Erwin Schrödinger",
+      "Niels Bohr",
+      "Max Born"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-221",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿A cuántos grados Fahrenheit hierve el agua a nivel del mar?",
+    "respuesta": "212 °F",
+    "aceptadas": [
+      "212 °F",
+      "212"
+    ],
+    "distractores": [
+      "100 °F",
+      "180 °F",
+      "320 °F"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-222",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿A cuántos grados Celsius equivale, aproximadamente, el cero absoluto?",
+    "respuesta": "-273 °C",
+    "aceptadas": [
+      "-273 °C",
+      "-273",
+      "-273,15",
+      "-273,15 °C"
+    ],
+    "distractores": [
+      "-196 °C",
+      "-100 °C",
+      "-459 °C"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-223",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico inglés descubrió la inducción electromagnética en 1831?",
+    "respuesta": "Michael Faraday",
+    "aceptadas": [
+      "Michael Faraday",
+      "Faraday"
+    ],
+    "distractores": [
+      "James Clerk Maxwell",
+      "Humphry Davy",
+      "James Joule"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-224",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el hueso más pequeño del cuerpo humano?",
+    "respuesta": "El estribo",
+    "aceptadas": [
+      "El estribo"
+    ],
+    "distractores": [
+      "El yunque",
+      "El martillo",
+      "El hioides"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-225",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿En qué órgano se almacena la bilis?",
+    "respuesta": "La vesícula biliar",
+    "aceptadas": [
+      "La vesícula biliar",
+      "Vesícula"
+    ],
+    "distractores": [
+      "El páncreas",
+      "El bazo",
+      "El duodeno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-226",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué enfermedad provoca la falta prolongada de vitamina C?",
+    "respuesta": "Escorbuto",
+    "aceptadas": [
+      "Escorbuto"
+    ],
+    "distractores": [
+      "Raquitismo",
+      "Beriberi",
+      "Pelagra"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-227",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico es considerado el padre de la genética por sus experimentos con plantas de arvejas?",
+    "respuesta": "Gregor Mendel",
+    "aceptadas": [
+      "Gregor Mendel",
+      "Mendel"
+    ],
+    "distractores": [
+      "Charles Darwin",
+      "Jean-Baptiste Lamarck",
+      "Louis Pasteur"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-228",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llamaba la oveja clonada en Escocia en 1996, primer mamífero clonado a partir de una célula adulta?",
+    "respuesta": "Dolly",
+    "aceptadas": [
+      "Dolly"
+    ],
+    "distractores": [
+      "Bella",
+      "Nina",
+      "Lola"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-229",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué hormona regula el ciclo de sueño y vigilia?",
+    "respuesta": "Melatonina",
+    "aceptadas": [
+      "Melatonina"
+    ],
+    "distractores": [
+      "Adrenalina",
+      "Oxitocina",
+      "Insulina"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-230",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué parte del encéfalo coordina el equilibrio y la precisión de los movimientos?",
+    "respuesta": "El cerebelo",
+    "aceptadas": [
+      "El cerebelo"
+    ],
+    "distractores": [
+      "El hipotálamo",
+      "El bulbo raquídeo",
+      "El hipocampo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-231",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué enfermedad causa el bacilo que descubrió Robert Koch en 1882?",
+    "respuesta": "La tuberculosis",
+    "aceptadas": [
+      "La tuberculosis"
+    ],
+    "distractores": [
+      "La lepra",
+      "La difteria",
+      "El tétanos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-232",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico estadounidense desarrolló la vacuna inyectable contra la poliomielitis presentada en 1955?",
+    "respuesta": "Jonas Salk",
+    "aceptadas": [
+      "Jonas Salk",
+      "Salk"
+    ],
+    "distractores": [
+      "Albert Sabin",
+      "Alexander Fleming",
+      "Robert Koch"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-233",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué médico austríaco descubrió en 1901 los grupos sanguíneos del sistema ABO?",
+    "respuesta": "Karl Landsteiner",
+    "aceptadas": [
+      "Karl Landsteiner",
+      "Landsteiner"
+    ],
+    "distractores": [
+      "Paul Ehrlich",
+      "Rudolf Virchow",
+      "Emil von Behring"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-234",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científica británica obtuvo en 1952 la \"Fotografía 51\", clave para descubrir la estructura del ADN?",
+    "respuesta": "Rosalind Franklin",
+    "aceptadas": [
+      "Rosalind Franklin",
+      "Franklin"
+    ],
+    "distractores": [
+      "Dorothy Hodgkin",
+      "Barbara McClintock",
+      "Lise Meitner"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-235",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué cirujano argentino desarrolló en 1967, en la Cleveland Clinic, la cirugía de bypass coronario?",
+    "respuesta": "René Favaloro",
+    "aceptadas": [
+      "René Favaloro",
+      "Favaloro"
+    ],
+    "distractores": [
+      "Domingo Liotta",
+      "Enrique Finochietto",
+      "Luis Agote"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-236",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué médico argentino desarrolló en 1914 un método de transfusión que usaba citrato de sodio para que la sangre no se coagulara?",
+    "respuesta": "Luis Agote",
+    "aceptadas": [
+      "Luis Agote",
+      "Agote"
+    ],
+    "distractores": [
+      "Salvador Mazza",
+      "Ricardo Gutiérrez",
+      "Cecilia Grierson"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-237",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué enfermedad estudió durante décadas el médico argentino Salvador Mazza en el norte del país?",
+    "respuesta": "Mal de Chagas",
+    "aceptadas": [
+      "Mal de Chagas",
+      "Chagas",
+      "Enfermedad de Chagas",
+      "Chagas-Mazza"
+    ],
+    "distractores": [
+      "Fiebre amarilla",
+      "Dengue",
+      "Hantavirus"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-238",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué invento se asocia con Ladislao Biro, periodista húngaro radicado en la Argentina?",
+    "respuesta": "El bolígrafo",
+    "aceptadas": [
+      "El bolígrafo",
+      "Birome"
+    ],
+    "distractores": [
+      "La pluma fuente",
+      "El sacapuntas",
+      "La máquina de escribir"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-239",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué gran dinosaurio carnívoro fue hallado en 1993 cerca de Villa El Chocón, en Neuquén?",
+    "respuesta": "Giganotosaurus",
+    "aceptadas": [
+      "Giganotosaurus",
+      "Giganotosaurio"
+    ],
+    "distractores": [
+      "Carnotaurus",
+      "Argentinosaurus",
+      "Spinosaurus"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-240",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué químico mexicano ganó el Nobel de Química en 1995 por sus estudios sobre la destrucción de la capa de ozono?",
+    "respuesta": "Mario Molina",
+    "aceptadas": [
+      "Mario Molina",
+      "Molina"
+    ],
+    "distractores": [
+      "Baruj Benacerraf",
+      "César Milstein",
+      "Luis Federico Leloir"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-241",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué planeta del sistema solar gira prácticamente \"acostado\", con su eje inclinado unos 98 grados?",
+    "respuesta": "Urano",
+    "aceptadas": [
+      "Urano"
+    ],
+    "distractores": [
+      "Neptuno",
+      "Saturno",
+      "Mercurio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-242",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es la estrella más brillante del cielo nocturno?",
+    "respuesta": "Sirio",
+    "aceptadas": [
+      "Sirio",
+      "Sirius"
+    ],
+    "distractores": [
+      "Canopus",
+      "Vega",
+      "Betelgeuse"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-243",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Quién fue la primera mujer en viajar al espacio, en 1963?",
+    "respuesta": "Valentina Tereshkova",
+    "aceptadas": [
+      "Valentina Tereshkova",
+      "Tereshkova"
+    ],
+    "distractores": [
+      "Sally Ride",
+      "Svetlana Savítskaya",
+      "Mae Jemison"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-244",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿En qué año se lanzó al espacio el telescopio Hubble?",
+    "respuesta": "1990",
+    "aceptadas": [
+      "1990"
+    ],
+    "distractores": [
+      "1983",
+      "2002",
+      "1977"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-245",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué sonda de la NASA, lanzada en 1977, fue el primer objeto fabricado por el ser humano en llegar al espacio interestelar?",
+    "respuesta": "Voyager 1",
+    "aceptadas": [
+      "Voyager 1",
+      "Voyager"
+    ],
+    "distractores": [
+      "Pioneer 10",
+      "New Horizons",
+      "Cassini"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-246",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué astrónomo alemán formuló a comienzos del siglo XVII las leyes de las órbitas elípticas de los planetas?",
+    "respuesta": "Johannes Kepler",
+    "aceptadas": [
+      "Johannes Kepler",
+      "Kepler"
+    ],
+    "distractores": [
+      "Tycho Brahe",
+      "Edmund Halley",
+      "Christiaan Huygens"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-247",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cada cuántos años, aproximadamente, vuelve a verse el cometa Halley?",
+    "respuesta": "76 años",
+    "aceptadas": [
+      "76 años",
+      "76",
+      "75",
+      "75 años"
+    ],
+    "distractores": [
+      "50 años",
+      "120 años",
+      "30 años"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-248",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el mineral más blando de la escala de Mohs?",
+    "respuesta": "El talco",
+    "aceptadas": [
+      "El talco"
+    ],
+    "distractores": [
+      "El yeso",
+      "La calcita",
+      "La fluorita"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-249",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llama el supercontinente que reunía casi toda la tierra firme hace unos 300 millones de años?",
+    "respuesta": "Pangea",
+    "aceptadas": [
+      "Pangea",
+      "Pangaea"
+    ],
+    "distractores": [
+      "Gondwana",
+      "Laurasia",
+      "Rodinia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-250",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llama el punto de la superficie terrestre ubicado justo encima del foco de un sismo?",
+    "respuesta": "Epicentro",
+    "aceptadas": [
+      "Epicentro"
+    ],
+    "distractores": [
+      "Hipocentro",
+      "Antípoda",
+      "Cenit"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-251",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué matemático da nombre a la sucesión 1, 1, 2, 3, 5, 8, 13...?",
+    "respuesta": "Fibonacci",
+    "aceptadas": [
+      "Fibonacci",
+      "Leonardo de Pisa"
+    ],
+    "distractores": [
+      "Pascal",
+      "Euler",
+      "Fermat"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-252",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué matemático alemán, según una famosa anécdota, sumó de niño en segundos los números del 1 al 100?",
+    "respuesta": "Carl Friedrich Gauss",
+    "aceptadas": [
+      "Carl Friedrich Gauss",
+      "Gauss"
+    ],
+    "distractores": [
+      "Leonhard Euler",
+      "Gottfried Leibniz",
+      "Bernhard Riemann"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-253",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué unidad del Sistema Internacional se usa para medir la fuerza?",
+    "respuesta": "El newton",
+    "aceptadas": [
+      "El newton"
+    ],
+    "distractores": [
+      "El julio",
+      "El pascal",
+      "El culombio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-254",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuántos centímetros mide una pulgada?",
+    "respuesta": "2,54 cm",
+    "aceptadas": [
+      "2,54 cm",
+      "2,54",
+      "2.54"
+    ],
+    "distractores": [
+      "1,27 cm",
+      "3,81 cm",
+      "4,16 cm"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-255",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué magnitud mide el año luz?",
+    "respuesta": "Distancia",
+    "aceptadas": [
+      "Distancia",
+      "Una distancia",
+      "Longitud"
+    ],
+    "distractores": [
+      "Tiempo",
+      "Velocidad",
+      "Brillo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-256",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué inventor estadounidense creó el fonógrafo en 1877?",
+    "respuesta": "Thomas Edison",
+    "aceptadas": [
+      "Thomas Edison",
+      "Edison",
+      "Thomas Alva Edison"
+    ],
+    "distractores": [
+      "Emile Berliner",
+      "Alexander Graham Bell",
+      "Nikola Tesla"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-257",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué inventor italiano realizó a fines del siglo XIX las primeras transmisiones de radio a larga distancia?",
+    "respuesta": "Guglielmo Marconi",
+    "aceptadas": [
+      "Guglielmo Marconi",
+      "Marconi"
+    ],
+    "distractores": [
+      "Enrico Fermi",
+      "Alessandro Volta",
+      "Galileo Ferraris"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-258",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico italiano inventó la pila eléctrica en 1800?",
+    "respuesta": "Alessandro Volta",
+    "aceptadas": [
+      "Alessandro Volta",
+      "Volta"
+    ],
+    "distractores": [
+      "Luigi Galvani",
+      "André-Marie Ampère",
+      "Georg Ohm"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-259",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué químico sueco inventó la dinamita en 1867?",
+    "respuesta": "Alfred Nobel",
+    "aceptadas": [
+      "Alfred Nobel",
+      "Nobel"
+    ],
+    "distractores": [
+      "Fritz Haber",
+      "Ernest Solvay",
+      "Werner von Siemens"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-260",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué componente electrónico, inventado en los Laboratorios Bell en 1947, reemplazó a las válvulas de vacío?",
+    "respuesta": "El transistor",
+    "aceptadas": [
+      "El transistor"
+    ],
+    "distractores": [
+      "El microchip",
+      "El diodo",
+      "El capacitor"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-261",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué matemático británico, pionero de la computación, ayudó a descifrar los mensajes de la máquina Enigma?",
+    "respuesta": "Alan Turing",
+    "aceptadas": [
+      "Alan Turing",
+      "Turing"
+    ],
+    "distractores": [
+      "John von Neumann",
+      "Charles Babbage",
+      "Claude Shannon"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-262",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué matemática británica es considerada la primera programadora, por su trabajo sobre la máquina analítica de Babbage?",
+    "respuesta": "Ada Lovelace",
+    "aceptadas": [
+      "Ada Lovelace",
+      "Lovelace",
+      "Ada Byron"
+    ],
+    "distractores": [
+      "Grace Hopper",
+      "Hedy Lamarr",
+      "Margaret Hamilton"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-263",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llamaba la red creada en 1969 en Estados Unidos que se considera la antecesora de internet?",
+    "respuesta": "ARPANET",
+    "aceptadas": [
+      "ARPANET"
+    ],
+    "distractores": [
+      "Ethernet",
+      "Usenet",
+      "Minitel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-264",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué programador finlandés creó en 1991 el núcleo del sistema operativo Linux?",
+    "respuesta": "Linus Torvalds",
+    "aceptadas": [
+      "Linus Torvalds",
+      "Torvalds"
+    ],
+    "distractores": [
+      "Richard Stallman",
+      "Dennis Ritchie",
+      "Ken Thompson"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-265",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llamaba la computadora de IBM que venció al campeón mundial de ajedrez Garry Kasparov en 1997?",
+    "respuesta": "Deep Blue",
+    "aceptadas": [
+      "Deep Blue"
+    ],
+    "distractores": [
+      "Watson",
+      "AlphaGo",
+      "Deep Thought"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-266",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llamaba la computadora electrónica de propósito general presentada en 1946 en la Universidad de Pensilvania?",
+    "respuesta": "ENIAC",
+    "aceptadas": [
+      "ENIAC"
+    ],
+    "distractores": [
+      "Colossus",
+      "Harvard Mark I",
+      "Z3"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-267",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué lenguaje de programación creó el holandés Guido van Rossum, publicado por primera vez en 1991?",
+    "respuesta": "Python",
+    "aceptadas": [
+      "Python"
+    ],
+    "distractores": [
+      "Java",
+      "Ruby",
+      "Perl"
+    ],
+    "dificultad": 2
   }
 ]

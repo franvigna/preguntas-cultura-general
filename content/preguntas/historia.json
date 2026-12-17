@@ -674,5 +674,966 @@
       "Los olmecas"
     ],
     "dificultad": 2
+  },
+  {
+    "id": "CGX-442",
+    "categoria": "historia",
+    "pregunta": "¿Quién presidía el Congreso de Tucumán el 9 de julio de 1816, cuando se declaró la independencia?",
+    "respuesta": "Francisco Narciso de Laprida",
+    "aceptadas": [
+      "Francisco Narciso de Laprida",
+      "Laprida",
+      "Narciso Laprida",
+      "Francisco N. Laprida"
+    ],
+    "distractores": [
+      "Juan Martín de Pueyrredón",
+      "Juan José Paso",
+      "Cornelio Saavedra"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-443",
+    "categoria": "historia",
+    "pregunta": "¿En qué combate de 1813, a orillas del Paraná, tuvo su bautismo de fuego el Regimiento de Granaderos a Caballo?",
+    "respuesta": "San Lorenzo",
+    "aceptadas": [
+      "San Lorenzo",
+      "Combate de San Lorenzo",
+      "Batalla de San Lorenzo"
+    ],
+    "distractores": [
+      "Chacabuco",
+      "Maipú",
+      "Suipacha"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-444",
+    "categoria": "historia",
+    "pregunta": "¿Qué batalla de 1812 ganó Manuel Belgrano tras desobedecer la orden de retirarse hacia Córdoba?",
+    "respuesta": "Tucumán",
+    "aceptadas": [
+      "Tucumán",
+      "Batalla de Tucumán"
+    ],
+    "distractores": [
+      "Salta",
+      "Vilcapugio",
+      "Ayohuma"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-445",
+    "categoria": "historia",
+    "pregunta": "¿Qué militar encabezó la Reconquista de Buenos Aires durante la primera invasión inglesa, en 1806?",
+    "respuesta": "Santiago de Liniers",
+    "aceptadas": [
+      "Santiago de Liniers",
+      "Liniers"
+    ],
+    "distractores": [
+      "Martín de Álzaga",
+      "Rafael de Sobremonte",
+      "Francisco Javier de Elío"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-446",
+    "categoria": "historia",
+    "pregunta": "¿Qué secretario de la Primera Junta fundó la Gazeta de Buenos Ayres en 1810?",
+    "respuesta": "Mariano Moreno",
+    "aceptadas": [
+      "Mariano Moreno",
+      "Moreno"
+    ],
+    "distractores": [
+      "Juan José Castelli",
+      "Manuel Belgrano",
+      "Bernardino Rivadavia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-447",
+    "categoria": "historia",
+    "pregunta": "¿En qué batalla de 1852 fue derrotado Juan Manuel de Rosas?",
+    "respuesta": "Caseros",
+    "aceptadas": [
+      "Caseros",
+      "Batalla de Caseros"
+    ],
+    "distractores": [
+      "Pavón",
+      "Cepeda",
+      "Ituzaingó"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-448",
+    "categoria": "historia",
+    "pregunta": "¿Cómo se llama el combate de 1845 en el río Paraná entre la Confederación Argentina y la flota anglo-francesa, recordado cada 20 de noviembre?",
+    "respuesta": "Vuelta de Obligado",
+    "aceptadas": [
+      "Vuelta de Obligado",
+      "Combate de la Vuelta de Obligado",
+      "Obligado"
+    ],
+    "distractores": [
+      "Arroyo Grande",
+      "Martín García",
+      "Paso de Patria"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-449",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente argentino promulgó en 1884 la Ley 1420 de educación común, gratuita y obligatoria?",
+    "respuesta": "Julio Argentino Roca",
+    "aceptadas": [
+      "Julio Argentino Roca",
+      "Roca",
+      "Julio A. Roca"
+    ],
+    "distractores": [
+      "Domingo F. Sarmiento",
+      "Nicolás Avellaneda",
+      "Carlos Pellegrini"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-450",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente argentino renunció en 1890, tras la Revolución del Parque?",
+    "respuesta": "Miguel Juárez Celman",
+    "aceptadas": [
+      "Miguel Juárez Celman",
+      "Juárez Celman"
+    ],
+    "distractores": [
+      "Carlos Pellegrini",
+      "Luis Sáenz Peña",
+      "Nicolás Avellaneda"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-451",
+    "categoria": "historia",
+    "pregunta": "¿Qué dirigente fundó la Unión Cívica Radical en 1891?",
+    "respuesta": "Leandro N. Alem",
+    "aceptadas": [
+      "Leandro N. Alem",
+      "Alem",
+      "Leandro Alem",
+      "Leandro Nicéforo Alem"
+    ],
+    "distractores": [
+      "Juan B. Justo",
+      "Joaquín V. González",
+      "Estanislao Zeballos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-452",
+    "categoria": "historia",
+    "pregunta": "¿Qué crucero argentino fue hundido por un submarino británico durante la guerra de Malvinas?",
+    "respuesta": "ARA General Belgrano",
+    "aceptadas": [
+      "ARA General Belgrano",
+      "General Belgrano",
+      "Belgrano",
+      "Crucero General Belgrano"
+    ],
+    "distractores": [
+      "ARA Santísima Trinidad",
+      "ARA Veinticinco de Mayo",
+      "ARA Almirante Brown"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-453",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente de facto ordenó en 1982 el desembarco argentino en las islas Malvinas?",
+    "respuesta": "Leopoldo Galtieri",
+    "aceptadas": [
+      "Leopoldo Galtieri",
+      "Galtieri",
+      "Leopoldo Fortunato Galtieri"
+    ],
+    "distractores": [
+      "Jorge Rafael Videla",
+      "Roberto Viola",
+      "Reynaldo Bignone"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-454",
+    "categoria": "historia",
+    "pregunta": "¿Con qué título se publicó en 1984 el informe de la CONADEP sobre los desaparecidos de la última dictadura?",
+    "respuesta": "Nunca más",
+    "aceptadas": [
+      "Nunca más"
+    ],
+    "distractores": [
+      "Ni olvido ni perdón",
+      "Memoria y justicia",
+      "Verdad y memoria"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-455",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente argentino fue derrocado por el golpe de Estado de 1966, autodenominado \"Revolución Argentina\"?",
+    "respuesta": "Arturo Illia",
+    "aceptadas": [
+      "Arturo Illia",
+      "Illia",
+      "Arturo Umberto Illia"
+    ],
+    "distractores": [
+      "Arturo Frondizi",
+      "José María Guido",
+      "Isabel Perón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-456",
+    "categoria": "historia",
+    "pregunta": "¿Qué policía argentino, nacido en Croacia, desarrolló a fines del siglo XIX un sistema de identificación por huellas digitales?",
+    "respuesta": "Juan Vucetich",
+    "aceptadas": [
+      "Juan Vucetich",
+      "Vucetich"
+    ],
+    "distractores": [
+      "Ramón L. Falcón",
+      "Florentino Ameghino",
+      "Francisco P. Moreno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-457",
+    "categoria": "historia",
+    "pregunta": "¿Cuál es la ciudad más antigua de la Argentina entre las que siguen existiendo, fundada en 1553?",
+    "respuesta": "Santiago del Estero",
+    "aceptadas": [
+      "Santiago del Estero"
+    ],
+    "distractores": [
+      "Córdoba",
+      "San Miguel de Tucumán",
+      "Mendoza"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-458",
+    "categoria": "historia",
+    "pregunta": "¿Qué general venezolano comandó a los patriotas en la batalla de Ayacucho, en 1824?",
+    "respuesta": "Antonio José de Sucre",
+    "aceptadas": [
+      "Antonio José de Sucre",
+      "Sucre"
+    ],
+    "distractores": [
+      "Simón Bolívar",
+      "Francisco de Miranda",
+      "José Antonio Páez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-459",
+    "categoria": "historia",
+    "pregunta": "¿En qué ciudad se reunieron José de San Martín y Simón Bolívar en julio de 1822?",
+    "respuesta": "Guayaquil",
+    "aceptadas": [
+      "Guayaquil"
+    ],
+    "distractores": [
+      "Quito",
+      "Lima",
+      "Cuenca"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-460",
+    "categoria": "historia",
+    "pregunta": "¿Qué sacerdote lanzó en 1810 el Grito de Dolores, que inició la lucha por la independencia de México?",
+    "respuesta": "Miguel Hidalgo",
+    "aceptadas": [
+      "Miguel Hidalgo",
+      "Hidalgo",
+      "Miguel Hidalgo y Costilla"
+    ],
+    "distractores": [
+      "José María Morelos",
+      "Agustín de Iturbide",
+      "Vicente Guerrero"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-461",
+    "categoria": "historia",
+    "pregunta": "¿Qué país fue el primero de América Latina y el Caribe en declarar su independencia, en 1804?",
+    "respuesta": "Haití",
+    "aceptadas": [
+      "Haití"
+    ],
+    "distractores": [
+      "México",
+      "Paraguay",
+      "Venezuela"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-462",
+    "categoria": "historia",
+    "pregunta": "¿Qué dictador cubano huyó de la isla el 1 de enero de 1959, ante el avance de los revolucionarios?",
+    "respuesta": "Fulgencio Batista",
+    "aceptadas": [
+      "Fulgencio Batista",
+      "Batista"
+    ],
+    "distractores": [
+      "Gerardo Machado",
+      "Anastasio Somoza",
+      "Rafael Trujillo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-463",
+    "categoria": "historia",
+    "pregunta": "¿Qué guerra enfrentó a Bolivia y Paraguay entre 1932 y 1935?",
+    "respuesta": "Guerra del Chaco",
+    "aceptadas": [
+      "Guerra del Chaco",
+      "Chaco"
+    ],
+    "distractores": [
+      "Guerra del Pacífico",
+      "Guerra del Acre",
+      "Guerra de la Triple Alianza"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-464",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey de Babilonia es famoso por un código de leyes grabado en una estela de piedra, hacia el 1750 a. C.?",
+    "respuesta": "Hammurabi",
+    "aceptadas": [
+      "Hammurabi",
+      "Hamurabi"
+    ],
+    "distractores": [
+      "Nabucodonosor",
+      "Sargón",
+      "Asurbanipal"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-465",
+    "categoria": "historia",
+    "pregunta": "¿En qué batalla de 480 a. C. el rey espartano Leónidas resistió con sus 300 hombres el avance persa?",
+    "respuesta": "Termópilas",
+    "aceptadas": [
+      "Termópilas",
+      "Batalla de las Termópilas"
+    ],
+    "distractores": [
+      "Maratón",
+      "Salamina",
+      "Platea"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-466",
+    "categoria": "historia",
+    "pregunta": "¿Qué general cartaginés cruzó los Alpes con elefantes para invadir Italia en el 218 a. C.?",
+    "respuesta": "Aníbal",
+    "aceptadas": [
+      "Aníbal",
+      "Aníbal Barca"
+    ],
+    "distractores": [
+      "Amílcar",
+      "Escipión",
+      "Masinisa"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-467",
+    "categoria": "historia",
+    "pregunta": "¿Qué río cruzó Julio César con sus tropas en el 49 a. C., desatando la guerra civil contra Pompeyo?",
+    "respuesta": "Rubicón",
+    "aceptadas": [
+      "Rubicón"
+    ],
+    "distractores": [
+      "Tíber",
+      "Arno",
+      "Adigio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-468",
+    "categoria": "historia",
+    "pregunta": "¿Qué emperador romano legalizó el culto cristiano con el Edicto de Milán, en el año 313?",
+    "respuesta": "Constantino",
+    "aceptadas": [
+      "Constantino",
+      "Constantino I",
+      "Constantino el Grande"
+    ],
+    "distractores": [
+      "Teodosio",
+      "Diocleciano",
+      "Nerón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-469",
+    "categoria": "historia",
+    "pregunta": "¿En qué año cayó el Imperio romano de Occidente, con la deposición de Rómulo Augústulo?",
+    "respuesta": "476",
+    "aceptadas": [
+      "476"
+    ],
+    "distractores": [
+      "410",
+      "395",
+      "532"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-470",
+    "categoria": "historia",
+    "pregunta": "¿Qué filósofo griego fue el maestro de Alejandro Magno?",
+    "respuesta": "Aristóteles",
+    "aceptadas": [
+      "Aristóteles"
+    ],
+    "distractores": [
+      "Platón",
+      "Sócrates",
+      "Diógenes"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-471",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey de los francos fue coronado emperador por el papa en la Navidad del año 800?",
+    "respuesta": "Carlomagno",
+    "aceptadas": [
+      "Carlomagno"
+    ],
+    "distractores": [
+      "Clodoveo",
+      "Pipino el Breve",
+      "Carlos Martel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-472",
+    "categoria": "historia",
+    "pregunta": "¿Qué guerra enfrentó a Inglaterra y Francia entre 1337 y 1453?",
+    "respuesta": "Guerra de los Cien Años",
+    "aceptadas": [
+      "Guerra de los Cien Años",
+      "Cien Años"
+    ],
+    "distractores": [
+      "Guerra de los Treinta Años",
+      "Guerra de las Dos Rosas",
+      "Guerra de los Siete Años"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-473",
+    "categoria": "historia",
+    "pregunta": "¿En qué batalla de 1066 Guillermo el Conquistador derrotó al rey Haroldo y se quedó con el trono de Inglaterra?",
+    "respuesta": "Hastings",
+    "aceptadas": [
+      "Hastings",
+      "Batalla de Hastings"
+    ],
+    "distractores": [
+      "Azincourt",
+      "Crécy",
+      "Bannockburn"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-474",
+    "categoria": "historia",
+    "pregunta": "¿Qué ciudad, capital del último reino musulmán de la península ibérica, conquistaron los Reyes Católicos en 1492?",
+    "respuesta": "Granada",
+    "aceptadas": [
+      "Granada"
+    ],
+    "distractores": [
+      "Córdoba",
+      "Sevilla",
+      "Toledo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-475",
+    "categoria": "historia",
+    "pregunta": "¿Qué monje alemán difundió en 1517 sus 95 tesis, punto de partida de la Reforma protestante?",
+    "respuesta": "Martín Lutero",
+    "aceptadas": [
+      "Martín Lutero",
+      "Lutero"
+    ],
+    "distractores": [
+      "Juan Calvino",
+      "Erasmo de Róterdam",
+      "Ulrico Zuinglio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-476",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey inglés rompió con la Iglesia de Roma en el siglo XVI para anular su matrimonio con Catalina de Aragón?",
+    "respuesta": "Enrique VIII",
+    "aceptadas": [
+      "Enrique VIII"
+    ],
+    "distractores": [
+      "Eduardo VI",
+      "Ricardo III",
+      "Jacobo I"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-477",
+    "categoria": "historia",
+    "pregunta": "¿Qué tratado de 1494 repartió entre España y Portugal las tierras descubiertas y por descubrir?",
+    "respuesta": "Tratado de Tordesillas",
+    "aceptadas": [
+      "Tratado de Tordesillas",
+      "Tordesillas"
+    ],
+    "distractores": [
+      "Tratado de Madrid",
+      "Tratado de Lisboa",
+      "Tratado de París"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-478",
+    "categoria": "historia",
+    "pregunta": "¿Qué conjunto de tratados de 1648 puso fin a la Guerra de los Treinta Años?",
+    "respuesta": "Paz de Westfalia",
+    "aceptadas": [
+      "Paz de Westfalia",
+      "Westfalia",
+      "Tratado de Westfalia"
+    ],
+    "distractores": [
+      "Paz de Augsburgo",
+      "Tratado de Utrecht",
+      "Congreso de Viena"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-479",
+    "categoria": "historia",
+    "pregunta": "¿Qué líder jacobino dominó el Comité de Salvación Pública durante el Terror y fue guillotinado en 1794?",
+    "respuesta": "Maximilien Robespierre",
+    "aceptadas": [
+      "Maximilien Robespierre",
+      "Robespierre"
+    ],
+    "distractores": [
+      "Jean-Paul Marat",
+      "Honoré de Mirabeau",
+      "Joseph Fouché"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-480",
+    "categoria": "historia",
+    "pregunta": "¿En qué isla del Atlántico Sur murió Napoleón en 1821, durante su segundo exilio?",
+    "respuesta": "Santa Elena",
+    "aceptadas": [
+      "Santa Elena"
+    ],
+    "distractores": [
+      "Elba",
+      "Córcega",
+      "Cerdeña"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-481",
+    "categoria": "historia",
+    "pregunta": "¿Qué ingeniero escocés perfeccionó la máquina de vapor en el siglo XVIII, un paso clave de la Revolución Industrial?",
+    "respuesta": "James Watt",
+    "aceptadas": [
+      "James Watt",
+      "Watt"
+    ],
+    "distractores": [
+      "George Stephenson",
+      "Richard Arkwright",
+      "Robert Fulton"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-482",
+    "categoria": "historia",
+    "pregunta": "¿Qué canciller prusiano condujo la unificación de Alemania, concretada en 1871?",
+    "respuesta": "Otto von Bismarck",
+    "aceptadas": [
+      "Otto von Bismarck",
+      "Bismarck"
+    ],
+    "distractores": [
+      "Klemens von Metternich",
+      "Helmuth von Moltke",
+      "Guillermo I"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-483",
+    "categoria": "historia",
+    "pregunta": "¿Qué líder italiano encabezó en 1860 la Expedición de los Mil, que conquistó el Reino de las Dos Sicilias?",
+    "respuesta": "Giuseppe Garibaldi",
+    "aceptadas": [
+      "Giuseppe Garibaldi",
+      "Garibaldi"
+    ],
+    "distractores": [
+      "Camillo Cavour",
+      "Giuseppe Mazzini",
+      "Víctor Manuel II"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-484",
+    "categoria": "historia",
+    "pregunta": "¿Qué guerra de 1839-1842 entre China y el Reino Unido terminó con la cesión de Hong Kong a los británicos?",
+    "respuesta": "Guerra del Opio",
+    "aceptadas": [
+      "Guerra del Opio",
+      "Primera Guerra del Opio",
+      "Opio"
+    ],
+    "distractores": [
+      "Guerra de Crimea",
+      "Guerra de los Bóxers",
+      "Guerra sino-japonesa"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-485",
+    "categoria": "historia",
+    "pregunta": "¿Qué archiduque, heredero del trono austrohúngaro, fue asesinado en Sarajevo en 1914?",
+    "respuesta": "Francisco Fernando",
+    "aceptadas": [
+      "Francisco Fernando",
+      "Francisco Fernando de Austria"
+    ],
+    "distractores": [
+      "Francisco José",
+      "Rodolfo de Habsburgo",
+      "Carlos de Habsburgo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-486",
+    "categoria": "historia",
+    "pregunta": "¿Qué batalla entre Francia y Alemania, librada durante casi todo 1916, fue la más larga de la Primera Guerra Mundial?",
+    "respuesta": "Verdún",
+    "aceptadas": [
+      "Verdún",
+      "Batalla de Verdún"
+    ],
+    "distractores": [
+      "Marne",
+      "Ypres",
+      "Galípoli"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-487",
+    "categoria": "historia",
+    "pregunta": "¿Qué nombre en clave tuvo la invasión alemana de la Unión Soviética en junio de 1941?",
+    "respuesta": "Operación Barbarroja",
+    "aceptadas": [
+      "Operación Barbarroja",
+      "Barbarroja"
+    ],
+    "distractores": [
+      "Operación Overlord",
+      "Operación León Marino",
+      "Operación Market Garden"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-488",
+    "categoria": "historia",
+    "pregunta": "¿En qué ciudad soviética se rindió el VI Ejército alemán de Friedrich Paulus a comienzos de 1943?",
+    "respuesta": "Stalingrado",
+    "aceptadas": [
+      "Stalingrado",
+      "Volgogrado"
+    ],
+    "distractores": [
+      "Leningrado",
+      "Kursk",
+      "Sebastopol"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-489",
+    "categoria": "historia",
+    "pregunta": "¿Qué primer ministro británico firmó con Hitler los Acuerdos de Múnich de 1938?",
+    "respuesta": "Neville Chamberlain",
+    "aceptadas": [
+      "Neville Chamberlain",
+      "Chamberlain"
+    ],
+    "distractores": [
+      "Winston Churchill",
+      "Stanley Baldwin",
+      "Clement Attlee"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-490",
+    "categoria": "historia",
+    "pregunta": "¿Cómo se llamó el programa de ayuda de Estados Unidos para reconstruir Europa occidental después de la Segunda Guerra Mundial?",
+    "respuesta": "Plan Marshall",
+    "aceptadas": [
+      "Plan Marshall",
+      "Marshall"
+    ],
+    "distractores": [
+      "Plan Dawes",
+      "Plan Monnet",
+      "Plan Morgenthau"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-491",
+    "categoria": "historia",
+    "pregunta": "¿En qué año se levantó el Muro de Berlín?",
+    "respuesta": "1961",
+    "aceptadas": [
+      "1961"
+    ],
+    "distractores": [
+      "1953",
+      "1948",
+      "1975"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-492",
+    "categoria": "historia",
+    "pregunta": "¿Quién fue el primer jefe de gobierno de la India independiente, desde 1947?",
+    "respuesta": "Jawaharlal Nehru",
+    "aceptadas": [
+      "Jawaharlal Nehru",
+      "Nehru"
+    ],
+    "distractores": [
+      "Mahatma Gandhi",
+      "Indira Gandhi",
+      "Muhammad Ali Jinnah"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-493",
+    "categoria": "historia",
+    "pregunta": "¿Qué dirigente chino impulsó desde fines de la década de 1970 las reformas de apertura económica, tras la muerte de Mao?",
+    "respuesta": "Deng Xiaoping",
+    "aceptadas": [
+      "Deng Xiaoping",
+      "Deng"
+    ],
+    "distractores": [
+      "Zhou Enlai",
+      "Jiang Zemin",
+      "Liu Shaoqi"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-494",
+    "categoria": "historia",
+    "pregunta": "¿Qué alianza militar formaron en 1955 la URSS y sus aliados de Europa del Este?",
+    "respuesta": "Pacto de Varsovia",
+    "aceptadas": [
+      "Pacto de Varsovia",
+      "Varsovia"
+    ],
+    "distractores": [
+      "Pacto de Bagdad",
+      "Pacto de Acero",
+      "Pacto Balcánico"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-495",
+    "categoria": "historia",
+    "pregunta": "¿Qué hermanos estadounidenses hicieron en 1903, en Kitty Hawk, el vuelo considerado el primero de un avión a motor controlado?",
+    "respuesta": "Los hermanos Wright",
+    "aceptadas": [
+      "Los hermanos Wright",
+      "Wright",
+      "Orville y Wilbur Wright"
+    ],
+    "distractores": [
+      "Los hermanos Lumière",
+      "Los hermanos Montgolfier",
+      "Los hermanos Dodge"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-496",
+    "categoria": "historia",
+    "pregunta": "¿Qué dirigible alemán se incendió en 1937 al intentar aterrizar en Nueva Jersey?",
+    "respuesta": "Hindenburg",
+    "aceptadas": [
+      "Hindenburg"
+    ],
+    "distractores": [
+      "Graf Zeppelin",
+      "Akron",
+      "Norge"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-497",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente egipcio nacionalizó el canal de Suez en 1956?",
+    "respuesta": "Gamal Abdel Nasser",
+    "aceptadas": [
+      "Gamal Abdel Nasser",
+      "Nasser",
+      "Abdel Nasser"
+    ],
+    "distractores": [
+      "Anwar el-Sadat",
+      "Hosni Mubarak",
+      "Mohamed Naguib"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-498",
+    "categoria": "historia",
+    "pregunta": "¿Qué paralelo se tomó en 1945 como línea divisoria entre el norte y el sur de Corea?",
+    "respuesta": "Paralelo 38",
+    "aceptadas": [
+      "Paralelo 38",
+      "38"
+    ],
+    "distractores": [
+      "Paralelo 17",
+      "Paralelo 45",
+      "Paralelo 49"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-499",
+    "categoria": "historia",
+    "pregunta": "¿En qué país europeo ocurrió en 1974 la Revolución de los Claveles, que terminó con una larga dictadura?",
+    "respuesta": "Portugal",
+    "aceptadas": [
+      "Portugal"
+    ],
+    "distractores": [
+      "España",
+      "Grecia",
+      "Italia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-500",
+    "categoria": "historia",
+    "pregunta": "¿En qué ciudad se firmó en junio de 1945 la Carta de las Naciones Unidas?",
+    "respuesta": "San Francisco",
+    "aceptadas": [
+      "San Francisco"
+    ],
+    "distractores": [
+      "Nueva York",
+      "Ginebra",
+      "Washington"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-501",
+    "categoria": "historia",
+    "pregunta": "¿En qué ciudad de Crimea se reunieron Roosevelt, Churchill y Stalin en febrero de 1945?",
+    "respuesta": "Yalta",
+    "aceptadas": [
+      "Yalta"
+    ],
+    "distractores": [
+      "Potsdam",
+      "Teherán",
+      "Casablanca"
+    ],
+    "dificultad": 2
   }
 ]

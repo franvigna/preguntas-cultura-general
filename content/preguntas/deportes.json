@@ -637,5 +637,973 @@
       "Pato"
     ],
     "dificultad": 2
+  },
+  {
+    "id": "CGX-268",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugador argentino marcó el gol del 3 a 2 ante Alemania Federal en la final del Mundial de 1986?",
+    "respuesta": "Jorge Burruchaga",
+    "aceptadas": [
+      "Jorge Burruchaga",
+      "Burruchaga",
+      "Burru"
+    ],
+    "distractores": [
+      "Jorge Valdano",
+      "José Luis Brown",
+      "Héctor Enrique"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-269",
+    "categoria": "deportes",
+    "pregunta": "¿Qué estadio, inaugurado en 2005, es la casa del Bayern Múnich?",
+    "respuesta": "Allianz Arena",
+    "aceptadas": [
+      "Allianz Arena",
+      "Allianz"
+    ],
+    "distractores": [
+      "Signal Iduna Park",
+      "Olympiastadion",
+      "Veltins-Arena"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-270",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección eliminó a la Argentina en los cuartos de final del Mundial de Francia 1998?",
+    "respuesta": "Países Bajos",
+    "aceptadas": [
+      "Países Bajos",
+      "Holanda"
+    ],
+    "distractores": [
+      "Inglaterra",
+      "Croacia",
+      "Dinamarca"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-271",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club argentino ganó tres Copas Libertadores consecutivas entre 1968 y 1970?",
+    "respuesta": "Estudiantes de La Plata",
+    "aceptadas": [
+      "Estudiantes de La Plata",
+      "Estudiantes"
+    ],
+    "distractores": [
+      "Independiente",
+      "Racing Club",
+      "Boca Juniors"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-272",
+    "categoria": "deportes",
+    "pregunta": "¿En qué estadio se jugó la final de vuelta de la Copa Libertadores 2018 entre River y Boca?",
+    "respuesta": "Santiago Bernabéu",
+    "aceptadas": [
+      "Santiago Bernabéu",
+      "Bernabéu"
+    ],
+    "distractores": [
+      "Camp Nou",
+      "Estadio Wembley",
+      "Maracaná"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-273",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugador uruguayo marcó el gol del triunfo ante Brasil en el \"Maracanazo\" de 1950?",
+    "respuesta": "Alcides Ghiggia",
+    "aceptadas": [
+      "Alcides Ghiggia",
+      "Ghiggia"
+    ],
+    "distractores": [
+      "Obdulio Varela",
+      "Juan Schiaffino",
+      "Óscar Míguez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-274",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugador brasileño fue el goleador del Mundial 2002, con 8 goles?",
+    "respuesta": "Ronaldo Nazário",
+    "aceptadas": [
+      "Ronaldo Nazário",
+      "Ronaldo",
+      "El Fenómeno"
+    ],
+    "distractores": [
+      "Miroslav Klose",
+      "Christian Vieri",
+      "Raúl González"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-275",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección le ganó a la Argentina las finales de la Copa América 2015 y 2016?",
+    "respuesta": "Chile",
+    "aceptadas": [
+      "Chile"
+    ],
+    "distractores": [
+      "Brasil",
+      "Colombia",
+      "Uruguay"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-276",
+    "categoria": "deportes",
+    "pregunta": "¿Qué entrenador dirigió a la selección argentina campeona del Mundial de 1978?",
+    "respuesta": "César Luis Menotti",
+    "aceptadas": [
+      "César Luis Menotti",
+      "Menotti",
+      "Flaco Menotti"
+    ],
+    "distractores": [
+      "Carlos Bilardo",
+      "Alfio Basile",
+      "Juan Carlos Lorenzo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-277",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club ganó sorpresivamente la Premier League inglesa en la temporada 2015-16?",
+    "respuesta": "Leicester City",
+    "aceptadas": [
+      "Leicester City",
+      "Leicester"
+    ],
+    "distractores": [
+      "Tottenham Hotspur",
+      "West Ham United",
+      "Everton"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-278",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club argentino es conocido como \"el Ciclón\"?",
+    "respuesta": "San Lorenzo",
+    "aceptadas": [
+      "San Lorenzo",
+      "San Lorenzo de Almagro"
+    ],
+    "distractores": [
+      "Huracán",
+      "Lanús",
+      "Vélez Sarsfield"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-279",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección fue la primera de África en llegar a una semifinal del Mundial, en Qatar 2022?",
+    "respuesta": "Marruecos",
+    "aceptadas": [
+      "Marruecos"
+    ],
+    "distractores": [
+      "Senegal",
+      "Camerún",
+      "Ghana"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-280",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugador francés marcó tres goles en la final del Mundial 2022 ante la Argentina?",
+    "respuesta": "Kylian Mbappé",
+    "aceptadas": [
+      "Kylian Mbappé",
+      "Mbappé"
+    ],
+    "distractores": [
+      "Antoine Griezmann",
+      "Olivier Giroud",
+      "Ousmane Dembélé"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-281",
+    "categoria": "deportes",
+    "pregunta": "¿Qué jugador español marcó el gol del título en la final del Mundial 2010 ante los Países Bajos?",
+    "respuesta": "Andrés Iniesta",
+    "aceptadas": [
+      "Andrés Iniesta",
+      "Iniesta"
+    ],
+    "distractores": [
+      "David Villa",
+      "Xavi Hernández",
+      "Fernando Torres"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-282",
+    "categoria": "deportes",
+    "pregunta": "¿Qué sigla identifica al sistema de asistencia por video al árbitro que se usó por primera vez en un Mundial en Rusia 2018?",
+    "respuesta": "VAR",
+    "aceptadas": [
+      "VAR"
+    ],
+    "distractores": [
+      "TMO",
+      "DRS",
+      "FVS"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-283",
+    "categoria": "deportes",
+    "pregunta": "¿Qué club ganó la primera Copa Libertadores, en 1960?",
+    "respuesta": "Peñarol",
+    "aceptadas": [
+      "Peñarol"
+    ],
+    "distractores": [
+      "Nacional",
+      "Santos",
+      "Independiente"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-284",
+    "categoria": "deportes",
+    "pregunta": "¿Qué delantero argentino fue el goleador del primer Mundial, en Uruguay 1930?",
+    "respuesta": "Guillermo Stábile",
+    "aceptadas": [
+      "Guillermo Stábile",
+      "Stábile",
+      "El Filtrador"
+    ],
+    "distractores": [
+      "Luis Monti",
+      "Carlos Peucelle",
+      "Francisco Varallo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-285",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección ganó el primer Mundial femenino de fútbol, disputado en China en 1991?",
+    "respuesta": "Estados Unidos",
+    "aceptadas": [
+      "Estados Unidos",
+      "EE. UU.",
+      "EEUU",
+      "USA"
+    ],
+    "distractores": [
+      "Noruega",
+      "Alemania",
+      "China"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-286",
+    "categoria": "deportes",
+    "pregunta": "¿A qué distancia de la línea de meta se ubica el punto de penal en el fútbol?",
+    "respuesta": "11 metros",
+    "aceptadas": [
+      "11 metros",
+      "11",
+      "Once metros"
+    ],
+    "distractores": [
+      "9 metros",
+      "12 metros",
+      "13 metros"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-287",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista argentino perdió la final de Roland Garros 2004 ante Gastón Gaudio?",
+    "respuesta": "Guillermo Coria",
+    "aceptadas": [
+      "Guillermo Coria",
+      "Coria",
+      "Mago Coria"
+    ],
+    "distractores": [
+      "Guillermo Cañas",
+      "David Nalbandian",
+      "Mariano Puerta"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-288",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista argentino ganó la Masters Cup de 2005 en Shanghái al vencer a Roger Federer en la final?",
+    "respuesta": "David Nalbandian",
+    "aceptadas": [
+      "David Nalbandian",
+      "Nalbandian",
+      "Rey David"
+    ],
+    "distractores": [
+      "Guillermo Cañas",
+      "Gastón Gaudio",
+      "Juan Mónaco"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-289",
+    "categoria": "deportes",
+    "pregunta": "¿En qué año ganó la Argentina su primera Copa Davis?",
+    "respuesta": "2016",
+    "aceptadas": [
+      "2016"
+    ],
+    "distractores": [
+      "2008",
+      "2005",
+      "2021"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-290",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista ganó en 1988 los cuatro Grand Slam y el oro olímpico, el llamado \"Golden Slam\"?",
+    "respuesta": "Steffi Graf",
+    "aceptadas": [
+      "Steffi Graf",
+      "Graf"
+    ],
+    "distractores": [
+      "Monica Seles",
+      "Martina Navratilova",
+      "Chris Evert"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-291",
+    "categoria": "deportes",
+    "pregunta": "En el tenis, ¿cómo se llama en español la situación en la que el game está 40 a 40?",
+    "respuesta": "Iguales",
+    "aceptadas": [
+      "Iguales",
+      "Deuce",
+      "Igualdad"
+    ],
+    "distractores": [
+      "Ventaja",
+      "Quiebre",
+      "Tie-break"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-292",
+    "categoria": "deportes",
+    "pregunta": "¿Qué tenista español ganó 14 veces Roland Garros?",
+    "respuesta": "Rafael Nadal",
+    "aceptadas": [
+      "Rafael Nadal",
+      "Nadal",
+      "Rafa Nadal"
+    ],
+    "distractores": [
+      "Carlos Alcaraz",
+      "David Ferrer",
+      "Carlos Moyá"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-293",
+    "categoria": "deportes",
+    "pregunta": "¿En qué año Los Pumas lograron el tercer puesto en el Mundial de rugby, disputado en Francia?",
+    "respuesta": "2007",
+    "aceptadas": [
+      "2007"
+    ],
+    "distractores": [
+      "1999",
+      "2011",
+      "2019"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-294",
+    "categoria": "deportes",
+    "pregunta": "¿Qué wing de los All Blacks le marcó cuatro tries a Inglaterra en la semifinal del Mundial de rugby de 1995?",
+    "respuesta": "Jonah Lomu",
+    "aceptadas": [
+      "Jonah Lomu",
+      "Lomu"
+    ],
+    "distractores": [
+      "Dan Carter",
+      "Richie McCaw",
+      "Sean Fitzpatrick"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-295",
+    "categoria": "deportes",
+    "pregunta": "¿Cómo se llama la danza ceremonial maorí que hacen los All Blacks antes de cada partido?",
+    "respuesta": "Haka",
+    "aceptadas": [
+      "Haka"
+    ],
+    "distractores": [
+      "Siva Tau",
+      "Cibi",
+      "Sipi Tau"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-296",
+    "categoria": "deportes",
+    "pregunta": "¿Cómo se llama el torneo de rugby al que se sumó la Argentina en 2012, junto a Australia, Nueva Zelanda y Sudáfrica?",
+    "respuesta": "Rugby Championship",
+    "aceptadas": [
+      "Rugby Championship"
+    ],
+    "distractores": [
+      "Seis Naciones",
+      "Super Rugby",
+      "Copa Bledisloe"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-297",
+    "categoria": "deportes",
+    "pregunta": "¿A qué selección le ganó la Argentina la final olímpica de básquet en Atenas 2004?",
+    "respuesta": "Italia",
+    "aceptadas": [
+      "Italia"
+    ],
+    "distractores": [
+      "Estados Unidos",
+      "Lituania",
+      "España"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-298",
+    "categoria": "deportes",
+    "pregunta": "En el básquet FIBA, ¿cuántos segundos tiene un equipo para lanzar al aro en cada posesión?",
+    "respuesta": "24 segundos",
+    "aceptadas": [
+      "24 segundos",
+      "24"
+    ],
+    "distractores": [
+      "30 segundos",
+      "20 segundos",
+      "35 segundos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-299",
+    "categoria": "deportes",
+    "pregunta": "¿Con qué equipo de la NBA ganó Michael Jordan sus seis títulos?",
+    "respuesta": "Chicago Bulls",
+    "aceptadas": [
+      "Chicago Bulls",
+      "Bulls",
+      "Chicago"
+    ],
+    "distractores": [
+      "Detroit Pistons",
+      "Boston Celtics",
+      "Utah Jazz"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-300",
+    "categoria": "deportes",
+    "pregunta": "¿Qué ala-pivote argentino de la Generación Dorada jugó cinco temporadas en los Houston Rockets?",
+    "respuesta": "Luis Scola",
+    "aceptadas": [
+      "Luis Scola",
+      "Scola"
+    ],
+    "distractores": [
+      "Andrés Nocioni",
+      "Fabricio Oberto",
+      "Walter Herrmann"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-301",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos títulos mundiales de Fórmula 1 ganó Juan Manuel Fangio?",
+    "respuesta": "5",
+    "aceptadas": [
+      "5",
+      "Cinco"
+    ],
+    "distractores": [
+      "4",
+      "3",
+      "7"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-302",
+    "categoria": "deportes",
+    "pregunta": "¿Qué piloto alemán ganó cuatro títulos seguidos de Fórmula 1 con Red Bull, entre 2010 y 2013?",
+    "respuesta": "Sebastian Vettel",
+    "aceptadas": [
+      "Sebastian Vettel",
+      "Vettel"
+    ],
+    "distractores": [
+      "Nico Rosberg",
+      "Michael Schumacher",
+      "Nico Hülkenberg"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-303",
+    "categoria": "deportes",
+    "pregunta": "En el automovilismo, ¿de qué color es la bandera que indica que la carrera se detiene?",
+    "respuesta": "Roja",
+    "aceptadas": [
+      "Roja"
+    ],
+    "distractores": [
+      "Negra",
+      "Amarilla",
+      "Azul"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-304",
+    "categoria": "deportes",
+    "pregunta": "¿En qué ciudad francesa se corre la carrera de resistencia de 24 horas más famosa del mundo?",
+    "respuesta": "Le Mans",
+    "aceptadas": [
+      "Le Mans"
+    ],
+    "distractores": [
+      "Magny-Cours",
+      "Reims",
+      "Dijon"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-305",
+    "categoria": "deportes",
+    "pregunta": "¿Qué ciudad organizó los Juegos Olímpicos de verano de 2008?",
+    "respuesta": "Pekín",
+    "aceptadas": [
+      "Pekín",
+      "Beijing"
+    ],
+    "distractores": [
+      "Shanghái",
+      "Seúl",
+      "Tokio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-306",
+    "categoria": "deportes",
+    "pregunta": "¿En qué Juegos Olímpicos ganaron Las Leonas su primera medalla?",
+    "respuesta": "Sídney 2000",
+    "aceptadas": [
+      "Sídney 2000",
+      "Sídney",
+      "Sydney",
+      "2000"
+    ],
+    "distractores": [
+      "Barcelona 1992",
+      "Atlanta 1996",
+      "Londres 2012"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-307",
+    "categoria": "deportes",
+    "pregunta": "¿Qué velocista jamaicano ganó los 100 metros llanos en los Juegos Olímpicos de 2008, 2012 y 2016?",
+    "respuesta": "Usain Bolt",
+    "aceptadas": [
+      "Usain Bolt",
+      "Bolt"
+    ],
+    "distractores": [
+      "Yohan Blake",
+      "Asafa Powell",
+      "Justin Gatlin"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-308",
+    "categoria": "deportes",
+    "pregunta": "¿Qué gimnasta rumana logró el primer 10 perfecto de la historia olímpica, en Montreal 1976?",
+    "respuesta": "Nadia Comăneci",
+    "aceptadas": [
+      "Nadia Comăneci",
+      "Comăneci"
+    ],
+    "distractores": [
+      "Olga Korbut",
+      "Nellie Kim",
+      "Ludmila Turíscheva"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-309",
+    "categoria": "deportes",
+    "pregunta": "¿En qué país se celebraron los primeros Juegos Olímpicos modernos, en 1896?",
+    "respuesta": "Grecia",
+    "aceptadas": [
+      "Grecia"
+    ],
+    "distractores": [
+      "Francia",
+      "Inglaterra",
+      "Estados Unidos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-310",
+    "categoria": "deportes",
+    "pregunta": "¿En qué deporte ganaron Santiago Lange y Cecilia Carranza la medalla de oro en Río 2016?",
+    "respuesta": "Vela",
+    "aceptadas": [
+      "Vela",
+      "Yachting",
+      "Navegación a vela"
+    ],
+    "distractores": [
+      "Remo",
+      "Canotaje",
+      "Natación"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-311",
+    "categoria": "deportes",
+    "pregunta": "¿Qué atleta estadounidense ganó cuatro medallas de oro en los Juegos Olímpicos de Berlín 1936?",
+    "respuesta": "Jesse Owens",
+    "aceptadas": [
+      "Jesse Owens",
+      "Owens"
+    ],
+    "distractores": [
+      "Carl Lewis",
+      "Jim Thorpe",
+      "Bob Beamon"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-312",
+    "categoria": "deportes",
+    "pregunta": "¿En qué deporte ganó Paula Pareto la medalla de oro en Río 2016?",
+    "respuesta": "Judo",
+    "aceptadas": [
+      "Judo"
+    ],
+    "distractores": [
+      "Taekwondo",
+      "Lucha",
+      "Esgrima"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-313",
+    "categoria": "deportes",
+    "pregunta": "¿Qué atleta estadounidense popularizó en México 1968 la técnica de salto en alto de espaldas que lleva su nombre?",
+    "respuesta": "Dick Fosbury",
+    "aceptadas": [
+      "Dick Fosbury",
+      "Fosbury"
+    ],
+    "distractores": [
+      "Javier Sotomayor",
+      "Valeri Brúmel",
+      "Bob Beamon"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-314",
+    "categoria": "deportes",
+    "pregunta": "¿Qué estilo de natación, el más rápido, usan casi todos los nadadores en las pruebas de estilo libre?",
+    "respuesta": "Crol",
+    "aceptadas": [
+      "Crol",
+      "Crawl"
+    ],
+    "distractores": [
+      "Mariposa",
+      "Espalda",
+      "Pecho"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-315",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos metros de largo mide una pileta olímpica de natación?",
+    "respuesta": "50 metros",
+    "aceptadas": [
+      "50 metros",
+      "50",
+      "Cincuenta metros"
+    ],
+    "distractores": [
+      "25 metros",
+      "100 metros",
+      "60 metros"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-316",
+    "categoria": "deportes",
+    "pregunta": "¿Qué boxeador mendocino fue el primer campeón mundial profesional de la Argentina, en 1954?",
+    "respuesta": "Pascual Pérez",
+    "aceptadas": [
+      "Pascual Pérez",
+      "Pascualito Pérez",
+      "Pascualito"
+    ],
+    "distractores": [
+      "Horacio Accavallo",
+      "Nicolino Locche",
+      "Víctor Galíndez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-317",
+    "categoria": "deportes",
+    "pregunta": "¿Contra qué boxeador peleó Muhammad Ali en \"The Rumble in the Jungle\", en Kinshasa en 1974?",
+    "respuesta": "George Foreman",
+    "aceptadas": [
+      "George Foreman",
+      "Foreman"
+    ],
+    "distractores": [
+      "Joe Frazier",
+      "Sonny Liston",
+      "Ken Norton"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-318",
+    "categoria": "deportes",
+    "pregunta": "¿Con qué apodo se conoce a la selección argentina masculina de hockey sobre césped, campeona olímpica en Río 2016?",
+    "respuesta": "Los Leones",
+    "aceptadas": [
+      "Los Leones"
+    ],
+    "distractores": [
+      "Los Pumas",
+      "Los Gladiadores",
+      "Los Murciélagos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-319",
+    "categoria": "deportes",
+    "pregunta": "¿En qué Juegos Olímpicos ganó la selección argentina masculina de vóley su primera medalla?",
+    "respuesta": "Seúl 1988",
+    "aceptadas": [
+      "Seúl 1988",
+      "Seúl",
+      "1988"
+    ],
+    "distractores": [
+      "Barcelona 1992",
+      "Atlanta 1996",
+      "Sídney 2000"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-320",
+    "categoria": "deportes",
+    "pregunta": "En el vóley, ¿cómo se llama el jugador especialista en defensa que usa una camiseta de distinto color?",
+    "respuesta": "Líbero",
+    "aceptadas": [
+      "Líbero"
+    ],
+    "distractores": [
+      "Armador",
+      "Opuesto",
+      "Central"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-321",
+    "categoria": "deportes",
+    "pregunta": "¿Qué golfista argentino ganó el Masters de Augusta en 2009?",
+    "respuesta": "Ángel Cabrera",
+    "aceptadas": [
+      "Ángel Cabrera",
+      "Cabrera",
+      "Pato Cabrera"
+    ],
+    "distractores": [
+      "Eduardo Romero",
+      "Emiliano Grillo",
+      "Roberto De Vicenzo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-322",
+    "categoria": "deportes",
+    "pregunta": "¿Qué prenda recibe el ganador del Masters de Augusta de golf?",
+    "respuesta": "Chaqueta verde",
+    "aceptadas": [
+      "Chaqueta verde",
+      "Saco verde",
+      "Campera verde",
+      "Green jacket"
+    ],
+    "distractores": [
+      "Chaqueta roja",
+      "Chaqueta azul",
+      "Chaqueta blanca"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-323",
+    "categoria": "deportes",
+    "pregunta": "En el golf, ¿cómo se llama completar un hoyo con un golpe menos que el par?",
+    "respuesta": "Birdie",
+    "aceptadas": [
+      "Birdie",
+      "Birdy"
+    ],
+    "distractores": [
+      "Eagle",
+      "Bogey",
+      "Albatros"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-324",
+    "categoria": "deportes",
+    "pregunta": "¿De qué color es la camiseta que identifica al líder de la clasificación general del Tour de Francia?",
+    "respuesta": "Amarilla",
+    "aceptadas": [
+      "Amarilla",
+      "Amarillo",
+      "Maillot amarillo"
+    ],
+    "distractores": [
+      "Rosa",
+      "Verde",
+      "Roja"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-325",
+    "categoria": "deportes",
+    "pregunta": "¿Qué ciclista estadounidense fue despojado en 2012 de sus siete títulos del Tour de Francia por dopaje?",
+    "respuesta": "Lance Armstrong",
+    "aceptadas": [
+      "Lance Armstrong",
+      "Armstrong"
+    ],
+    "distractores": [
+      "Greg LeMond",
+      "Floyd Landis",
+      "Chris Froome"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-326",
+    "categoria": "deportes",
+    "pregunta": "¿Qué ciclista belga, apodado \"el Caníbal\", ganó cinco veces el Tour de Francia?",
+    "respuesta": "Eddy Merckx",
+    "aceptadas": [
+      "Eddy Merckx",
+      "Merckx"
+    ],
+    "distractores": [
+      "Bernard Hinault",
+      "Jacques Anquetil",
+      "Miguel Induráin"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-327",
+    "categoria": "deportes",
+    "pregunta": "En el béisbol, ¿cómo se llama el batazo que saca la pelota del campo en zona válida y permite recorrer todas las bases?",
+    "respuesta": "Jonrón",
+    "aceptadas": [
+      "Jonrón",
+      "Home run",
+      "Cuadrangular"
+    ],
+    "distractores": [
+      "Ponche",
+      "Doble play",
+      "Robo de base"
+    ],
+    "dificultad": 2
   }
 ]

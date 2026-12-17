@@ -641,5 +641,891 @@
       "Uganda"
     ],
     "dificultad": 2
+  },
+  {
+    "id": "CGX-385",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la provincia de Río Negro?",
+    "respuesta": "Viedma",
+    "aceptadas": [
+      "Viedma"
+    ],
+    "distractores": [
+      "General Roca",
+      "Cipolletti",
+      "San Antonio Oeste"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-386",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la provincia de Santa Cruz?",
+    "respuesta": "Río Gallegos",
+    "aceptadas": [
+      "Río Gallegos"
+    ],
+    "distractores": [
+      "Caleta Olivia",
+      "Puerto Deseado",
+      "El Calafate"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-387",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la provincia del Chaco?",
+    "respuesta": "Resistencia",
+    "aceptadas": [
+      "Resistencia"
+    ],
+    "distractores": [
+      "Sáenz Peña",
+      "Villa Ángela",
+      "Charata"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-388",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina está el cerro Aconcagua?",
+    "respuesta": "Mendoza",
+    "aceptadas": [
+      "Mendoza"
+    ],
+    "distractores": [
+      "San Juan",
+      "Catamarca",
+      "Neuquén"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-389",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina está el Parque Provincial Ischigualasto, conocido como Valle de la Luna?",
+    "respuesta": "San Juan",
+    "aceptadas": [
+      "San Juan"
+    ],
+    "distractores": [
+      "La Rioja",
+      "Catamarca",
+      "Mendoza"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-390",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina está la península Valdés?",
+    "respuesta": "Chubut",
+    "aceptadas": [
+      "Chubut"
+    ],
+    "distractores": [
+      "Río Negro",
+      "Santa Cruz",
+      "Buenos Aires"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-391",
+    "categoria": "geografia",
+    "pregunta": "¿En qué ciudad argentina está el Monumento Nacional a la Bandera?",
+    "respuesta": "Rosario",
+    "aceptadas": [
+      "Rosario"
+    ],
+    "distractores": [
+      "Santa Fe",
+      "Paraná",
+      "San Nicolás"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-392",
+    "categoria": "geografia",
+    "pregunta": "¿Qué lago del altiplano comparten Bolivia y Perú?",
+    "respuesta": "Lago Titicaca",
+    "aceptadas": [
+      "Lago Titicaca",
+      "Titicaca"
+    ],
+    "distractores": [
+      "Lago Poopó",
+      "Lago Junín",
+      "Lago Chungará"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-393",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país centroamericano tiene como capital a Tegucigalpa?",
+    "respuesta": "Honduras",
+    "aceptadas": [
+      "Honduras"
+    ],
+    "distractores": [
+      "Nicaragua",
+      "El Salvador",
+      "Guatemala"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-394",
+    "categoria": "geografia",
+    "pregunta": "¿En qué isla chilena del océano Pacífico están los moáis?",
+    "respuesta": "Isla de Pascua",
+    "aceptadas": [
+      "Isla de Pascua",
+      "Rapa Nui",
+      "Pascua"
+    ],
+    "distractores": [
+      "Isla de Chiloé",
+      "Isla Navarino",
+      "Isla Dawson"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-395",
+    "categoria": "geografia",
+    "pregunta": "¿Qué lago se encuentra frente a la ciudad de San Carlos de Bariloche?",
+    "respuesta": "Nahuel Huapi",
+    "aceptadas": [
+      "Nahuel Huapi",
+      "Lago Nahuel Huapi"
+    ],
+    "distractores": [
+      "Traful",
+      "Lácar",
+      "Mascardi"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-396",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina está el volcán Lanín?",
+    "respuesta": "Neuquén",
+    "aceptadas": [
+      "Neuquén"
+    ],
+    "distractores": [
+      "Río Negro",
+      "Mendoza",
+      "Chubut"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-397",
+    "categoria": "geografia",
+    "pregunta": "¿A qué país pertenece la isla Margarita, en el mar Caribe?",
+    "respuesta": "Venezuela",
+    "aceptadas": [
+      "Venezuela"
+    ],
+    "distractores": [
+      "Colombia",
+      "Panamá",
+      "Cuba"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-398",
+    "categoria": "geografia",
+    "pregunta": "¿A qué país pertenecen las islas Galápagos?",
+    "respuesta": "Ecuador",
+    "aceptadas": [
+      "Ecuador"
+    ],
+    "distractores": [
+      "Perú",
+      "Colombia",
+      "Chile"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-399",
+    "categoria": "geografia",
+    "pregunta": "¿Qué paso marítimo separa América del Sur de la Antártida?",
+    "respuesta": "Pasaje de Drake",
+    "aceptadas": [
+      "Pasaje de Drake",
+      "Paso Drake",
+      "Paso de Drake",
+      "Drake",
+      "Mar de Hoces"
+    ],
+    "distractores": [
+      "Estrecho de Magallanes",
+      "Estrecho de Le Maire",
+      "Mar de Weddell"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-400",
+    "categoria": "geografia",
+    "pregunta": "¿Sobre qué canal está la ciudad de Ushuaia?",
+    "respuesta": "Canal Beagle",
+    "aceptadas": [
+      "Canal Beagle",
+      "Canal de Beagle",
+      "Beagle"
+    ],
+    "distractores": [
+      "Canal Moraleda",
+      "Canal Smyth",
+      "Estrecho de Le Maire"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-401",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país más pequeño de Sudamérica por superficie?",
+    "respuesta": "Surinam",
+    "aceptadas": [
+      "Surinam",
+      "Suriname"
+    ],
+    "distractores": [
+      "Uruguay",
+      "Guyana",
+      "Ecuador"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-402",
+    "categoria": "geografia",
+    "pregunta": "Además del español, ¿qué idioma es oficial en Paraguay?",
+    "respuesta": "Guaraní",
+    "aceptadas": [
+      "Guaraní"
+    ],
+    "distractores": [
+      "Quechua",
+      "Aimara",
+      "Portugués"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-403",
+    "categoria": "geografia",
+    "pregunta": "¿Sobre qué río está la ciudad de Asunción?",
+    "respuesta": "Río Paraguay",
+    "aceptadas": [
+      "Río Paraguay",
+      "Paraguay"
+    ],
+    "distractores": [
+      "Río Paraná",
+      "Río Pilcomayo",
+      "Río Bermejo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-404",
+    "categoria": "geografia",
+    "pregunta": "¿Con qué nombre de origen tehuelche se conoce también al cerro Fitz Roy?",
+    "respuesta": "Chaltén",
+    "aceptadas": [
+      "Chaltén",
+      "Cerro Chaltén"
+    ],
+    "distractores": [
+      "Tronador",
+      "Catedral",
+      "Huemul"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-405",
+    "categoria": "geografia",
+    "pregunta": "¿Qué línea imaginaria atraviesa las provincias de Jujuy, Salta y Formosa?",
+    "respuesta": "Trópico de Capricornio",
+    "aceptadas": [
+      "Trópico de Capricornio",
+      "Capricornio"
+    ],
+    "distractores": [
+      "Trópico de Cáncer",
+      "Línea del Ecuador",
+      "Círculo Polar Antártico"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-406",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene en su bandera el lema \"Orden y Progreso\"?",
+    "respuesta": "Brasil",
+    "aceptadas": [
+      "Brasil"
+    ],
+    "distractores": [
+      "Paraguay",
+      "Uruguay",
+      "Portugal"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-407",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Pakistán?",
+    "respuesta": "Islamabad",
+    "aceptadas": [
+      "Islamabad"
+    ],
+    "distractores": [
+      "Karachi",
+      "Lahore",
+      "Peshawar"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-408",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Croacia?",
+    "respuesta": "Zagreb",
+    "aceptadas": [
+      "Zagreb"
+    ],
+    "distractores": [
+      "Split",
+      "Dubrovnik",
+      "Liubliana"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-409",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Rumania?",
+    "respuesta": "Bucarest",
+    "aceptadas": [
+      "Bucarest",
+      "Bucuresti"
+    ],
+    "distractores": [
+      "Sofía",
+      "Belgrado",
+      "Timisoara"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-410",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Etiopía?",
+    "respuesta": "Adís Abeba",
+    "aceptadas": [
+      "Adís Abeba",
+      "Addis Abeba",
+      "Addis Ababa"
+    ],
+    "distractores": [
+      "Asmara",
+      "Jartum",
+      "Mogadiscio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-411",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Ghana?",
+    "respuesta": "Acra",
+    "aceptadas": [
+      "Acra",
+      "Accra"
+    ],
+    "distractores": [
+      "Lomé",
+      "Dakar",
+      "Abiyán"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-412",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Finlandia?",
+    "respuesta": "Helsinki",
+    "aceptadas": [
+      "Helsinki"
+    ],
+    "distractores": [
+      "Estocolmo",
+      "Tallin",
+      "Turku"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-413",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Islandia?",
+    "respuesta": "Reikiavik",
+    "aceptadas": [
+      "Reikiavik",
+      "Reykjavik",
+      "Reikiavic"
+    ],
+    "distractores": [
+      "Akureyri",
+      "Nuuk",
+      "Tórshavn"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-414",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Arabia Saudita?",
+    "respuesta": "Riad",
+    "aceptadas": [
+      "Riad",
+      "Riyadh",
+      "Riyad"
+    ],
+    "distractores": [
+      "Yeda",
+      "Medina",
+      "Dubái"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-415",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa las ciudades de Viena, Bratislava y Budapest?",
+    "respuesta": "Danubio",
+    "aceptadas": [
+      "Danubio"
+    ],
+    "distractores": [
+      "Rin",
+      "Elba",
+      "Vístula"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-416",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río desemboca en el océano Atlántico en Lisboa?",
+    "respuesta": "Tajo",
+    "aceptadas": [
+      "Tajo"
+    ],
+    "distractores": [
+      "Duero",
+      "Guadiana",
+      "Miño"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-417",
+    "categoria": "geografia",
+    "pregunta": "¿Sobre qué río están las cataratas Victoria?",
+    "respuesta": "Zambeze",
+    "aceptadas": [
+      "Zambeze",
+      "Zambezi"
+    ],
+    "distractores": [
+      "Limpopo",
+      "Congo",
+      "Níger"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-418",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el lago más profundo del mundo?",
+    "respuesta": "Baikal",
+    "aceptadas": [
+      "Baikal",
+      "Baical",
+      "Lago Baikal"
+    ],
+    "distractores": [
+      "Tanganica",
+      "Superior",
+      "Victoria"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-419",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la montaña más alta de los Alpes?",
+    "respuesta": "Mont Blanc",
+    "aceptadas": [
+      "Mont Blanc",
+      "Montblanc",
+      "Monte Blanco"
+    ],
+    "distractores": [
+      "Cervino",
+      "Monte Rosa",
+      "Eiger"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-420",
+    "categoria": "geografia",
+    "pregunta": "¿Qué desierto ocupa la mayor parte de Botsuana?",
+    "respuesta": "Kalahari",
+    "aceptadas": [
+      "Kalahari"
+    ],
+    "distractores": [
+      "Namib",
+      "Karoo",
+      "Ogadén"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-421",
+    "categoria": "geografia",
+    "pregunta": "¿A qué país pertenece Groenlandia?",
+    "respuesta": "Dinamarca",
+    "aceptadas": [
+      "Dinamarca"
+    ],
+    "distractores": [
+      "Noruega",
+      "Islandia",
+      "Canadá"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-422",
+    "categoria": "geografia",
+    "pregunta": "¿A qué país pertenece la isla de Córcega?",
+    "respuesta": "Francia",
+    "aceptadas": [
+      "Francia"
+    ],
+    "distractores": [
+      "Italia",
+      "España",
+      "Grecia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-423",
+    "categoria": "geografia",
+    "pregunta": "¿A qué país pertenece el archipiélago de las Azores?",
+    "respuesta": "Portugal",
+    "aceptadas": [
+      "Portugal"
+    ],
+    "distractores": [
+      "España",
+      "Francia",
+      "Reino Unido"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-424",
+    "categoria": "geografia",
+    "pregunta": "¿En qué país está la isla de Bali?",
+    "respuesta": "Indonesia",
+    "aceptadas": [
+      "Indonesia"
+    ],
+    "distractores": [
+      "Malasia",
+      "Filipinas",
+      "Tailandia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-425",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la isla más grande del mar Mediterráneo?",
+    "respuesta": "Sicilia",
+    "aceptadas": [
+      "Sicilia"
+    ],
+    "distractores": [
+      "Cerdeña",
+      "Chipre",
+      "Creta"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-426",
+    "categoria": "geografia",
+    "pregunta": "¿Qué estrecho separa Asia de América del Norte?",
+    "respuesta": "Estrecho de Bering",
+    "aceptadas": [
+      "Estrecho de Bering",
+      "Bering"
+    ],
+    "distractores": [
+      "Estrecho de Davis",
+      "Estrecho de Hudson",
+      "Estrecho de Malaca"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-427",
+    "categoria": "geografia",
+    "pregunta": "¿Qué estrecho divide en dos a la ciudad de Estambul?",
+    "respuesta": "Bósforo",
+    "aceptadas": [
+      "Bósforo"
+    ],
+    "distractores": [
+      "Dardanelos",
+      "Ormuz",
+      "Mesina"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-428",
+    "categoria": "geografia",
+    "pregunta": "¿Qué mar baña la ciudad de Venecia?",
+    "respuesta": "Mar Adriático",
+    "aceptadas": [
+      "Mar Adriático",
+      "Adriático"
+    ],
+    "distractores": [
+      "Mar Tirreno",
+      "Mar Jónico",
+      "Mar Egeo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-429",
+    "categoria": "geografia",
+    "pregunta": "¿Qué cuerpo de agua se considera el lago más grande del mundo por superficie?",
+    "respuesta": "Mar Caspio",
+    "aceptadas": [
+      "Mar Caspio",
+      "Caspio"
+    ],
+    "distractores": [
+      "Lago Superior",
+      "Lago Victoria",
+      "Lago Hurón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-430",
+    "categoria": "geografia",
+    "pregunta": "¿A orillas de qué mar está el punto más bajo de tierra firme del planeta?",
+    "respuesta": "Mar Muerto",
+    "aceptadas": [
+      "Mar Muerto"
+    ],
+    "distractores": [
+      "Mar Rojo",
+      "Mar de Galilea",
+      "Mar de Aral"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-431",
+    "categoria": "geografia",
+    "pregunta": "¿En qué país está el templo de Angkor Wat?",
+    "respuesta": "Camboya",
+    "aceptadas": [
+      "Camboya"
+    ],
+    "distractores": [
+      "Tailandia",
+      "Vietnam",
+      "Laos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-432",
+    "categoria": "geografia",
+    "pregunta": "¿En qué ciudad de la India está el Taj Mahal?",
+    "respuesta": "Agra",
+    "aceptadas": [
+      "Agra"
+    ],
+    "distractores": [
+      "Jaipur",
+      "Benarés",
+      "Bombay"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-433",
+    "categoria": "geografia",
+    "pregunta": "¿En qué ciudad española está la Alhambra?",
+    "respuesta": "Granada",
+    "aceptadas": [
+      "Granada"
+    ],
+    "distractores": [
+      "Sevilla",
+      "Córdoba",
+      "Toledo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-434",
+    "categoria": "geografia",
+    "pregunta": "¿En qué estado de Estados Unidos está el Gran Cañón?",
+    "respuesta": "Arizona",
+    "aceptadas": [
+      "Arizona"
+    ],
+    "distractores": [
+      "Colorado",
+      "Utah",
+      "Nevada"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-435",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país está completamente rodeado por Sudáfrica?",
+    "respuesta": "Lesoto",
+    "aceptadas": [
+      "Lesoto",
+      "Lesotho"
+    ],
+    "distractores": [
+      "Botsuana",
+      "Namibia",
+      "Zimbabue"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-436",
+    "categoria": "geografia",
+    "pregunta": "¿Qué pequeño país está en los Pirineos, entre España y Francia?",
+    "respuesta": "Andorra",
+    "aceptadas": [
+      "Andorra"
+    ],
+    "distractores": [
+      "Mónaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-437",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene un cedro en el centro de su bandera?",
+    "respuesta": "Líbano",
+    "aceptadas": [
+      "Líbano"
+    ],
+    "distractores": [
+      "Siria",
+      "Chipre",
+      "Jordania"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-438",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país tiene una bandera formada por dos triángulos superpuestos?",
+    "respuesta": "Nepal",
+    "aceptadas": [
+      "Nepal"
+    ],
+    "distractores": [
+      "Bután",
+      "Sri Lanka",
+      "Bangladés"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-439",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el idioma oficial de Mozambique?",
+    "respuesta": "Portugués",
+    "aceptadas": [
+      "Portugués"
+    ],
+    "distractores": [
+      "Francés",
+      "Inglés",
+      "Suajili"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-440",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país más extenso de África?",
+    "respuesta": "Argelia",
+    "aceptadas": [
+      "Argelia"
+    ],
+    "distractores": [
+      "Sudán",
+      "Libia",
+      "Chad"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-441",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa la ciudad de Bagdad?",
+    "respuesta": "Tigris",
+    "aceptadas": [
+      "Tigris"
+    ],
+    "distractores": [
+      "Éufrates",
+      "Jordán",
+      "Orontes"
+    ],
+    "dificultad": 2
   }
 ]

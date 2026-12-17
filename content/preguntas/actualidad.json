@@ -824,5 +824,804 @@
       "Indonesia"
     ],
     "dificultad": 2
+  },
+  {
+    "id": "CGX-161",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país se incorporó a la OTAN en abril de 2023?",
+    "respuesta": "Finlandia",
+    "aceptadas": [
+      "Finlandia",
+      "Finland"
+    ],
+    "distractores": [
+      "Suecia",
+      "Austria",
+      "Irlanda"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-162",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué año se concretó formalmente la salida del Reino Unido de la Unión Europea?",
+    "respuesta": "2020",
+    "aceptadas": [
+      "2020"
+    ],
+    "distractores": [
+      "2016",
+      "2018",
+      "2014"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-163",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué telescopio espacial, lanzado en diciembre de 2021, es considerado el sucesor del Hubble?",
+    "respuesta": "James Webb",
+    "aceptadas": [
+      "James Webb",
+      "Webb",
+      "JWST"
+    ],
+    "distractores": [
+      "Kepler",
+      "Spitzer",
+      "Chandra"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-164",
+    "categoria": "actualidad",
+    "pregunta": "¿Cómo se llama el programa de la NASA que busca volver a llevar astronautas a la Luna?",
+    "respuesta": "Artemis",
+    "aceptadas": [
+      "Artemis",
+      "Artemisa"
+    ],
+    "distractores": [
+      "Apolo",
+      "Géminis",
+      "Mercurio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-165",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué rover de la NASA llegó a Marte en 2021 junto con el helicóptero Ingenuity?",
+    "respuesta": "Perseverance",
+    "aceptadas": [
+      "Perseverance"
+    ],
+    "distractores": [
+      "Curiosity",
+      "Opportunity",
+      "Sojourner"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-166",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué empresa compró WhatsApp en 2014?",
+    "respuesta": "Facebook",
+    "aceptadas": [
+      "Facebook",
+      "Meta"
+    ],
+    "distractores": [
+      "Google",
+      "Microsoft",
+      "Apple"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-167",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué empresa concretó en 2023 la compra de Activision Blizzard, creadora de Call of Duty?",
+    "respuesta": "Microsoft",
+    "aceptadas": [
+      "Microsoft"
+    ],
+    "distractores": [
+      "Sony",
+      "Tencent",
+      "Amazon"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-168",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué ciudad alemana tiene su sede el Banco Central Europeo?",
+    "respuesta": "Fráncfort",
+    "aceptadas": [
+      "Fráncfort",
+      "Frankfurt",
+      "Frankfurt am Main"
+    ],
+    "distractores": [
+      "Berlín",
+      "Múnich",
+      "Hamburgo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-169",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país adoptó el euro en enero de 2023 y se convirtió en el miembro número 20 de la eurozona?",
+    "respuesta": "Croacia",
+    "aceptadas": [
+      "Croacia",
+      "Croatia"
+    ],
+    "distractores": [
+      "Rumania",
+      "Hungría",
+      "Polonia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-170",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué plataforma de criptomonedas, lanzada en 2015, tuvo como principal impulsor a Vitalik Buterin?",
+    "respuesta": "Ethereum",
+    "aceptadas": [
+      "Ethereum",
+      "Ether"
+    ],
+    "distractores": [
+      "Litecoin",
+      "Cardano",
+      "Solana"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-171",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué plataforma de intercambio de criptomonedas, fundada por Sam Bankman-Fried, quebró en noviembre de 2022?",
+    "respuesta": "FTX",
+    "aceptadas": [
+      "FTX"
+    ],
+    "distractores": [
+      "Binance",
+      "Coinbase",
+      "Kraken"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-172",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país fue sede de la COP28, la cumbre climática de 2023?",
+    "respuesta": "Emiratos Árabes Unidos",
+    "aceptadas": [
+      "Emiratos Árabes Unidos",
+      "Emiratos Árabes",
+      "Emiratos",
+      "EAU",
+      "Dubái"
+    ],
+    "distractores": [
+      "Arabia Saudita",
+      "Egipto",
+      "Qatar"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-173",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué ciudad se realizó la COP29, la cumbre climática de 2024?",
+    "respuesta": "Bakú",
+    "aceptadas": [
+      "Bakú"
+    ],
+    "distractores": [
+      "Dubái",
+      "Doha",
+      "Tiflis"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-174",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué cantautor ganó el Premio Nobel de Literatura en 2016?",
+    "respuesta": "Bob Dylan",
+    "aceptadas": [
+      "Bob Dylan",
+      "Dylan"
+    ],
+    "distractores": [
+      "Leonard Cohen",
+      "Bruce Springsteen",
+      "Paul Simon"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-175",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué catedral de París sufrió un grave incendio en abril de 2019?",
+    "respuesta": "Notre Dame",
+    "aceptadas": [
+      "Notre Dame",
+      "Nuestra Señora de París"
+    ],
+    "distractores": [
+      "Sacré-Cœur",
+      "Saint-Denis",
+      "Sainte-Chapelle"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-176",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué rey fue coronado en la abadía de Westminster en mayo de 2023?",
+    "respuesta": "Carlos III",
+    "aceptadas": [
+      "Carlos III",
+      "Carlos",
+      "Charles III",
+      "Carlos Tercero"
+    ],
+    "distractores": [
+      "Guillermo V",
+      "Jorge VII",
+      "Eduardo IX"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-177",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país fue el primero del mundo en legalizar la producción y venta de marihuana, en 2013?",
+    "respuesta": "Uruguay",
+    "aceptadas": [
+      "Uruguay"
+    ],
+    "distractores": [
+      "Canadá",
+      "Países Bajos",
+      "Portugal"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-178",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué empresa de comercio electrónico fundó Marcos Galperin en 1999?",
+    "respuesta": "Mercado Libre",
+    "aceptadas": [
+      "Mercado Libre",
+      "MercadoLibre",
+      "Meli"
+    ],
+    "distractores": [
+      "Despegar",
+      "Tiendanube",
+      "Linio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-179",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué provincia argentina se encuentra la mayor parte del yacimiento de Vaca Muerta?",
+    "respuesta": "Neuquén",
+    "aceptadas": [
+      "Neuquén"
+    ],
+    "distractores": [
+      "Chubut",
+      "Santa Cruz",
+      "Salta"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-180",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué empresa estatal con sede en Bariloche fabricó el ARSAT-1, primer satélite geoestacionario construido en la Argentina, lanzado en 2014?",
+    "respuesta": "INVAP",
+    "aceptadas": [
+      "INVAP"
+    ],
+    "distractores": [
+      "CONAE",
+      "Satellogic",
+      "CITEDEF"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-181",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué empresa alemana desarrolló junto con Pfizer una de las primeras vacunas contra el COVID-19?",
+    "respuesta": "BioNTech",
+    "aceptadas": [
+      "BioNTech"
+    ],
+    "distractores": [
+      "Moderna",
+      "AstraZeneca",
+      "Bayer"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-182",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué tecnología usan las vacunas contra el COVID-19 de Pfizer y de Moderna?",
+    "respuesta": "ARN mensajero",
+    "aceptadas": [
+      "ARN mensajero",
+      "ARNm",
+      "mRNA"
+    ],
+    "distractores": [
+      "Vector viral",
+      "Virus inactivado",
+      "Proteína recombinante"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-183",
+    "categoria": "actualidad",
+    "pregunta": "¿Cómo se llamaba la vacuna rusa contra el COVID-19 que se aplicó en la Argentina desde fines de 2020?",
+    "respuesta": "Sputnik V",
+    "aceptadas": [
+      "Sputnik V",
+      "Sputnik"
+    ],
+    "distractores": [
+      "CoronaVac",
+      "Covishield",
+      "Covaxin"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-184",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país sudamericano se volvió productor de petróleo tras los grandes hallazgos de ExxonMobil frente a sus costas desde 2015?",
+    "respuesta": "Guyana",
+    "aceptadas": [
+      "Guyana"
+    ],
+    "distractores": [
+      "Uruguay",
+      "Paraguay",
+      "Bolivia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-185",
+    "categoria": "actualidad",
+    "pregunta": "¿Quién asumió en octubre de 2024 como la primera mujer presidenta de México?",
+    "respuesta": "Claudia Sheinbaum",
+    "aceptadas": [
+      "Claudia Sheinbaum",
+      "Sheinbaum"
+    ],
+    "distractores": [
+      "Xóchitl Gálvez",
+      "Beatriz Paredes",
+      "Rocío Nahle"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-186",
+    "categoria": "actualidad",
+    "pregunta": "¿Con qué bloque anunció el Mercosur, en diciembre de 2024, el cierre de las negociaciones de un acuerdo comercial?",
+    "respuesta": "Unión Europea",
+    "aceptadas": [
+      "Unión Europea",
+      "UE",
+      "EU",
+      "European Union"
+    ],
+    "distractores": [
+      "Alianza del Pacífico",
+      "Unión Africana",
+      "ASEAN"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-187",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país fue suspendido del G8 en 2014 tras la anexión de Crimea?",
+    "respuesta": "Rusia",
+    "aceptadas": [
+      "Rusia",
+      "Russia"
+    ],
+    "distractores": [
+      "China",
+      "Turquía",
+      "Irán"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-188",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué empresa lanzó en 2023 el chatbot Bard, rebautizado luego como Gemini?",
+    "respuesta": "Google",
+    "aceptadas": [
+      "Google",
+      "Alphabet"
+    ],
+    "distractores": [
+      "Microsoft",
+      "Meta",
+      "Amazon"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-189",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué red social lanzó Meta en julio de 2023 para competir con Twitter?",
+    "respuesta": "Threads",
+    "aceptadas": [
+      "Threads"
+    ],
+    "distractores": [
+      "Bluesky",
+      "Mastodon",
+      "Vine"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-190",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué partícula subatómica anunció haber detectado el CERN en 2012?",
+    "respuesta": "Bosón de Higgs",
+    "aceptadas": [
+      "Bosón de Higgs",
+      "Higgs",
+      "Partícula de Dios"
+    ],
+    "distractores": [
+      "Quark top",
+      "Gravitón",
+      "Monopolo magnético"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-191",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país logró en 2019 el primer alunizaje en la cara oculta de la Luna?",
+    "respuesta": "China",
+    "aceptadas": [
+      "China"
+    ],
+    "distractores": [
+      "Japón",
+      "India",
+      "Rusia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-192",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué sonda de la NASA sobrevoló Plutón en 2015 y envió las primeras imágenes detalladas de su superficie?",
+    "respuesta": "New Horizons",
+    "aceptadas": [
+      "New Horizons"
+    ],
+    "distractores": [
+      "Voyager 2",
+      "Cassini",
+      "Juno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-193",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué ciudad será sede de los Juegos Olímpicos de verano de 2032?",
+    "respuesta": "Brisbane",
+    "aceptadas": [
+      "Brisbane"
+    ],
+    "distractores": [
+      "Sídney",
+      "Melbourne",
+      "Doha"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-194",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué piloto argentino debutó en la Fórmula 1 en 2024 con el equipo Williams?",
+    "respuesta": "Franco Colapinto",
+    "aceptadas": [
+      "Franco Colapinto",
+      "Colapinto"
+    ],
+    "distractores": [
+      "Agustín Canapino",
+      "José María López",
+      "Esteban Guerrieri"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-195",
+    "categoria": "actualidad",
+    "pregunta": "¿A qué club de la MLS se incorporó Lionel Messi en 2023?",
+    "respuesta": "Inter Miami",
+    "aceptadas": [
+      "Inter Miami",
+      "Miami"
+    ],
+    "distractores": [
+      "LA Galaxy",
+      "Orlando City",
+      "New York City"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-196",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué ciudad tiene su sede el Fondo Monetario Internacional?",
+    "respuesta": "Washington",
+    "aceptadas": [
+      "Washington",
+      "Washington D. C.",
+      "Washington DC"
+    ],
+    "distractores": [
+      "Nueva York",
+      "Ginebra",
+      "Londres"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-197",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué ciudad tiene su sede la OTAN?",
+    "respuesta": "Bruselas",
+    "aceptadas": [
+      "Bruselas",
+      "Brussels"
+    ],
+    "distractores": [
+      "Ginebra",
+      "Viena",
+      "París"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-198",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué ciudad tiene su sede la Corte Penal Internacional?",
+    "respuesta": "La Haya",
+    "aceptadas": [
+      "La Haya",
+      "The Hague"
+    ],
+    "distractores": [
+      "Ámsterdam",
+      "Estrasburgo",
+      "Luxemburgo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-199",
+    "categoria": "actualidad",
+    "pregunta": "¿Quién asumió en 2017 como secretario general de la ONU?",
+    "respuesta": "António Guterres",
+    "aceptadas": [
+      "António Guterres",
+      "Guterres"
+    ],
+    "distractores": [
+      "Ban Ki-moon",
+      "Kofi Annan",
+      "Javier Solana"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-200",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué programa de inteligencia artificial de DeepMind venció en 2016 al campeón surcoreano de go Lee Sedol?",
+    "respuesta": "AlphaGo",
+    "aceptadas": [
+      "AlphaGo",
+      "Alpha Go"
+    ],
+    "distractores": [
+      "Deep Blue",
+      "Watson",
+      "AlphaFold"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-201",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué empresa china lanzó en enero de 2025 un modelo de inteligencia artificial que provocó una fuerte caída de las acciones tecnológicas?",
+    "respuesta": "DeepSeek",
+    "aceptadas": [
+      "DeepSeek",
+      "Deep Seek"
+    ],
+    "distractores": [
+      "Baidu",
+      "Alibaba",
+      "Huawei"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-202",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país sudamericano rechazó en un plebiscito de 2022 una propuesta de nueva Constitución?",
+    "respuesta": "Chile",
+    "aceptadas": [
+      "Chile"
+    ],
+    "distractores": [
+      "Perú",
+      "Ecuador",
+      "Bolivia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-203",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué país se fundó en 2013 el banco digital Nubank?",
+    "respuesta": "Brasil",
+    "aceptadas": [
+      "Brasil",
+      "Brazil"
+    ],
+    "distractores": [
+      "México",
+      "Argentina",
+      "Uruguay"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-204",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país africano se independizó de Sudán en 2011?",
+    "respuesta": "Sudán del Sur",
+    "aceptadas": [
+      "Sudán del Sur",
+      "South Sudan"
+    ],
+    "distractores": [
+      "Eritrea",
+      "Chad",
+      "Uganda"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-205",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué actor y comediante ganó en 2019 la presidencia de Ucrania?",
+    "respuesta": "Volodímir Zelenski",
+    "aceptadas": [
+      "Volodímir Zelenski",
+      "Zelenski",
+      "Zelensky",
+      "Zelenskyy",
+      "Volodymyr Zelensky"
+    ],
+    "distractores": [
+      "Petró Poroshenko",
+      "Vitali Klitschko",
+      "Yulia Timoshenko"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-206",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué año se lanzó Instagram?",
+    "respuesta": "2010",
+    "aceptadas": [
+      "2010"
+    ],
+    "distractores": [
+      "2004",
+      "2007",
+      "2008"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-207",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué banco de California, muy ligado a las startups tecnológicas, quebró en marzo de 2023?",
+    "respuesta": "Silicon Valley Bank",
+    "aceptadas": [
+      "Silicon Valley Bank",
+      "SVB",
+      "Silicon Valley"
+    ],
+    "distractores": [
+      "Lehman Brothers",
+      "Wells Fargo",
+      "Goldman Sachs"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-208",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué ciudad escocesa fue sede de la COP26 en 2021?",
+    "respuesta": "Glasgow",
+    "aceptadas": [
+      "Glasgow"
+    ],
+    "distractores": [
+      "Edimburgo",
+      "Aberdeen",
+      "Dundee"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-209",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país europeo apagó en abril de 2023 sus últimas tres centrales nucleares?",
+    "respuesta": "Alemania",
+    "aceptadas": [
+      "Alemania",
+      "Germany"
+    ],
+    "distractores": [
+      "Francia",
+      "España",
+      "Suiza"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-210",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué provincia argentina se hallaron los fósiles del Patagotitan, uno de los dinosaurios más grandes conocidos, descrito en 2017?",
+    "respuesta": "Chubut",
+    "aceptadas": [
+      "Chubut"
+    ],
+    "distractores": [
+      "Neuquén",
+      "Río Negro",
+      "Santa Cruz"
+    ],
+    "dificultad": 2
   }
 ]

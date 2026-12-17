@@ -2322,6 +2322,4838 @@
         "Los olmecas"
       ],
       "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-161",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país se incorporó a la OTAN en abril de 2023?",
+      "respuesta": "Finlandia",
+      "aceptadas": [
+        "Finland"
+      ],
+      "distractores": [
+        "Suecia",
+        "Austria",
+        "Irlanda"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-162",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué año se concretó formalmente la salida del Reino Unido de la Unión Europea?",
+      "respuesta": "2020",
+      "distractores": [
+        "2016",
+        "2018",
+        "2014"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-163",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué telescopio espacial, lanzado en diciembre de 2021, es considerado el sucesor del Hubble?",
+      "respuesta": "James Webb",
+      "aceptadas": [
+        "Webb",
+        "JWST"
+      ],
+      "distractores": [
+        "Kepler",
+        "Spitzer",
+        "Chandra"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-164",
+      "categoria": "Actualidad",
+      "pregunta": "¿Cómo se llama el programa de la NASA que busca volver a llevar astronautas a la Luna?",
+      "respuesta": "Artemis",
+      "aceptadas": [
+        "Artemisa"
+      ],
+      "distractores": [
+        "Apolo",
+        "Géminis",
+        "Mercurio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-165",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué rover de la NASA llegó a Marte en 2021 junto con el helicóptero Ingenuity?",
+      "respuesta": "Perseverance",
+      "distractores": [
+        "Curiosity",
+        "Opportunity",
+        "Sojourner"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-166",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué empresa compró WhatsApp en 2014?",
+      "respuesta": "Facebook",
+      "aceptadas": [
+        "Meta"
+      ],
+      "distractores": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-167",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué empresa concretó en 2023 la compra de Activision Blizzard, creadora de Call of Duty?",
+      "respuesta": "Microsoft",
+      "distractores": [
+        "Sony",
+        "Tencent",
+        "Amazon"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-168",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué ciudad alemana tiene su sede el Banco Central Europeo?",
+      "respuesta": "Fráncfort",
+      "aceptadas": [
+        "Frankfurt",
+        "Frankfurt am Main"
+      ],
+      "distractores": [
+        "Berlín",
+        "Múnich",
+        "Hamburgo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-169",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país adoptó el euro en enero de 2023 y se convirtió en el miembro número 20 de la eurozona?",
+      "respuesta": "Croacia",
+      "aceptadas": [
+        "Croatia"
+      ],
+      "distractores": [
+        "Rumania",
+        "Hungría",
+        "Polonia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-170",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué plataforma de criptomonedas, lanzada en 2015, tuvo como principal impulsor a Vitalik Buterin?",
+      "respuesta": "Ethereum",
+      "aceptadas": [
+        "Ether"
+      ],
+      "distractores": [
+        "Litecoin",
+        "Cardano",
+        "Solana"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-171",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué plataforma de intercambio de criptomonedas, fundada por Sam Bankman-Fried, quebró en noviembre de 2022?",
+      "respuesta": "FTX",
+      "distractores": [
+        "Binance",
+        "Coinbase",
+        "Kraken"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-172",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país fue sede de la COP28, la cumbre climática de 2023?",
+      "respuesta": "Emiratos Árabes Unidos",
+      "aceptadas": [
+        "Emiratos Árabes",
+        "Emiratos",
+        "EAU",
+        "Dubái"
+      ],
+      "distractores": [
+        "Arabia Saudita",
+        "Egipto",
+        "Qatar"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-173",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué ciudad se realizó la COP29, la cumbre climática de 2024?",
+      "respuesta": "Bakú",
+      "distractores": [
+        "Dubái",
+        "Doha",
+        "Tiflis"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-174",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué cantautor ganó el Premio Nobel de Literatura en 2016?",
+      "respuesta": "Bob Dylan",
+      "aceptadas": [
+        "Dylan"
+      ],
+      "distractores": [
+        "Leonard Cohen",
+        "Bruce Springsteen",
+        "Paul Simon"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-175",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué catedral de París sufrió un grave incendio en abril de 2019?",
+      "respuesta": "Notre Dame",
+      "aceptadas": [
+        "Nuestra Señora de París"
+      ],
+      "distractores": [
+        "Sacré-Cœur",
+        "Saint-Denis",
+        "Sainte-Chapelle"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-176",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué rey fue coronado en la abadía de Westminster en mayo de 2023?",
+      "respuesta": "Carlos III",
+      "aceptadas": [
+        "Carlos",
+        "Charles III",
+        "Carlos Tercero"
+      ],
+      "distractores": [
+        "Guillermo V",
+        "Jorge VII",
+        "Eduardo IX"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-177",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país fue el primero del mundo en legalizar la producción y venta de marihuana, en 2013?",
+      "respuesta": "Uruguay",
+      "distractores": [
+        "Canadá",
+        "Países Bajos",
+        "Portugal"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-178",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué empresa de comercio electrónico fundó Marcos Galperin en 1999?",
+      "respuesta": "Mercado Libre",
+      "aceptadas": [
+        "MercadoLibre",
+        "Meli"
+      ],
+      "distractores": [
+        "Despegar",
+        "Tiendanube",
+        "Linio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-179",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué provincia argentina se encuentra la mayor parte del yacimiento de Vaca Muerta?",
+      "respuesta": "Neuquén",
+      "distractores": [
+        "Chubut",
+        "Santa Cruz",
+        "Salta"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-180",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué empresa estatal con sede en Bariloche fabricó el ARSAT-1, primer satélite geoestacionario construido en la Argentina, lanzado en 2014?",
+      "respuesta": "INVAP",
+      "distractores": [
+        "CONAE",
+        "Satellogic",
+        "CITEDEF"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-181",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué empresa alemana desarrolló junto con Pfizer una de las primeras vacunas contra el COVID-19?",
+      "respuesta": "BioNTech",
+      "distractores": [
+        "Moderna",
+        "AstraZeneca",
+        "Bayer"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-182",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué tecnología usan las vacunas contra el COVID-19 de Pfizer y de Moderna?",
+      "respuesta": "ARN mensajero",
+      "aceptadas": [
+        "ARNm",
+        "mRNA"
+      ],
+      "distractores": [
+        "Vector viral",
+        "Virus inactivado",
+        "Proteína recombinante"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-183",
+      "categoria": "Actualidad",
+      "pregunta": "¿Cómo se llamaba la vacuna rusa contra el COVID-19 que se aplicó en la Argentina desde fines de 2020?",
+      "respuesta": "Sputnik V",
+      "aceptadas": [
+        "Sputnik"
+      ],
+      "distractores": [
+        "CoronaVac",
+        "Covishield",
+        "Covaxin"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-184",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país sudamericano se volvió productor de petróleo tras los grandes hallazgos de ExxonMobil frente a sus costas desde 2015?",
+      "respuesta": "Guyana",
+      "distractores": [
+        "Uruguay",
+        "Paraguay",
+        "Bolivia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-185",
+      "categoria": "Actualidad",
+      "pregunta": "¿Quién asumió en octubre de 2024 como la primera mujer presidenta de México?",
+      "respuesta": "Claudia Sheinbaum",
+      "aceptadas": [
+        "Sheinbaum"
+      ],
+      "distractores": [
+        "Xóchitl Gálvez",
+        "Beatriz Paredes",
+        "Rocío Nahle"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-186",
+      "categoria": "Actualidad",
+      "pregunta": "¿Con qué bloque anunció el Mercosur, en diciembre de 2024, el cierre de las negociaciones de un acuerdo comercial?",
+      "respuesta": "Unión Europea",
+      "aceptadas": [
+        "UE",
+        "EU",
+        "European Union"
+      ],
+      "distractores": [
+        "Alianza del Pacífico",
+        "Unión Africana",
+        "ASEAN"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-187",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país fue suspendido del G8 en 2014 tras la anexión de Crimea?",
+      "respuesta": "Rusia",
+      "aceptadas": [
+        "Russia"
+      ],
+      "distractores": [
+        "China",
+        "Turquía",
+        "Irán"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-188",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué empresa lanzó en 2023 el chatbot Bard, rebautizado luego como Gemini?",
+      "respuesta": "Google",
+      "aceptadas": [
+        "Alphabet"
+      ],
+      "distractores": [
+        "Microsoft",
+        "Meta",
+        "Amazon"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-189",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué red social lanzó Meta en julio de 2023 para competir con Twitter?",
+      "respuesta": "Threads",
+      "distractores": [
+        "Bluesky",
+        "Mastodon",
+        "Vine"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-190",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué partícula subatómica anunció haber detectado el CERN en 2012?",
+      "respuesta": "Bosón de Higgs",
+      "aceptadas": [
+        "Higgs",
+        "Partícula de Dios"
+      ],
+      "distractores": [
+        "Quark top",
+        "Gravitón",
+        "Monopolo magnético"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-191",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país logró en 2019 el primer alunizaje en la cara oculta de la Luna?",
+      "respuesta": "China",
+      "distractores": [
+        "Japón",
+        "India",
+        "Rusia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-192",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué sonda de la NASA sobrevoló Plutón en 2015 y envió las primeras imágenes detalladas de su superficie?",
+      "respuesta": "New Horizons",
+      "distractores": [
+        "Voyager 2",
+        "Cassini",
+        "Juno"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-193",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué ciudad será sede de los Juegos Olímpicos de verano de 2032?",
+      "respuesta": "Brisbane",
+      "distractores": [
+        "Sídney",
+        "Melbourne",
+        "Doha"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-194",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué piloto argentino debutó en la Fórmula 1 en 2024 con el equipo Williams?",
+      "respuesta": "Franco Colapinto",
+      "aceptadas": [
+        "Colapinto"
+      ],
+      "distractores": [
+        "Agustín Canapino",
+        "José María López",
+        "Esteban Guerrieri"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-195",
+      "categoria": "Actualidad",
+      "pregunta": "¿A qué club de la MLS se incorporó Lionel Messi en 2023?",
+      "respuesta": "Inter Miami",
+      "aceptadas": [
+        "Miami"
+      ],
+      "distractores": [
+        "LA Galaxy",
+        "Orlando City",
+        "New York City"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-196",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué ciudad tiene su sede el Fondo Monetario Internacional?",
+      "respuesta": "Washington",
+      "aceptadas": [
+        "Washington D. C.",
+        "Washington DC"
+      ],
+      "distractores": [
+        "Nueva York",
+        "Ginebra",
+        "Londres"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-197",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué ciudad tiene su sede la OTAN?",
+      "respuesta": "Bruselas",
+      "aceptadas": [
+        "Brussels"
+      ],
+      "distractores": [
+        "Ginebra",
+        "Viena",
+        "París"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-198",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué ciudad tiene su sede la Corte Penal Internacional?",
+      "respuesta": "La Haya",
+      "aceptadas": [
+        "The Hague"
+      ],
+      "distractores": [
+        "Ámsterdam",
+        "Estrasburgo",
+        "Luxemburgo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-199",
+      "categoria": "Actualidad",
+      "pregunta": "¿Quién asumió en 2017 como secretario general de la ONU?",
+      "respuesta": "António Guterres",
+      "aceptadas": [
+        "Guterres"
+      ],
+      "distractores": [
+        "Ban Ki-moon",
+        "Kofi Annan",
+        "Javier Solana"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-200",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué programa de inteligencia artificial de DeepMind venció en 2016 al campeón surcoreano de go Lee Sedol?",
+      "respuesta": "AlphaGo",
+      "aceptadas": [
+        "Alpha Go"
+      ],
+      "distractores": [
+        "Deep Blue",
+        "Watson",
+        "AlphaFold"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-201",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué empresa china lanzó en enero de 2025 un modelo de inteligencia artificial que provocó una fuerte caída de las acciones tecnológicas?",
+      "respuesta": "DeepSeek",
+      "aceptadas": [
+        "Deep Seek"
+      ],
+      "distractores": [
+        "Baidu",
+        "Alibaba",
+        "Huawei"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-202",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país sudamericano rechazó en un plebiscito de 2022 una propuesta de nueva Constitución?",
+      "respuesta": "Chile",
+      "distractores": [
+        "Perú",
+        "Ecuador",
+        "Bolivia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-203",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué país se fundó en 2013 el banco digital Nubank?",
+      "respuesta": "Brasil",
+      "aceptadas": [
+        "Brazil"
+      ],
+      "distractores": [
+        "México",
+        "Argentina",
+        "Uruguay"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-204",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país africano se independizó de Sudán en 2011?",
+      "respuesta": "Sudán del Sur",
+      "aceptadas": [
+        "South Sudan"
+      ],
+      "distractores": [
+        "Eritrea",
+        "Chad",
+        "Uganda"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-205",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué actor y comediante ganó en 2019 la presidencia de Ucrania?",
+      "respuesta": "Volodímir Zelenski",
+      "aceptadas": [
+        "Zelenski",
+        "Zelensky",
+        "Zelenskyy",
+        "Volodymyr Zelensky"
+      ],
+      "distractores": [
+        "Petró Poroshenko",
+        "Vitali Klitschko",
+        "Yulia Timoshenko"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-206",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué año se lanzó Instagram?",
+      "respuesta": "2010",
+      "distractores": [
+        "2004",
+        "2007",
+        "2008"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-207",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué banco de California, muy ligado a las startups tecnológicas, quebró en marzo de 2023?",
+      "respuesta": "Silicon Valley Bank",
+      "aceptadas": [
+        "SVB",
+        "Silicon Valley"
+      ],
+      "distractores": [
+        "Lehman Brothers",
+        "Wells Fargo",
+        "Goldman Sachs"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-208",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué ciudad escocesa fue sede de la COP26 en 2021?",
+      "respuesta": "Glasgow",
+      "distractores": [
+        "Edimburgo",
+        "Aberdeen",
+        "Dundee"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-209",
+      "categoria": "Actualidad",
+      "pregunta": "¿Qué país europeo apagó en abril de 2023 sus últimas tres centrales nucleares?",
+      "respuesta": "Alemania",
+      "aceptadas": [
+        "Germany"
+      ],
+      "distractores": [
+        "Francia",
+        "España",
+        "Suiza"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-210",
+      "categoria": "Actualidad",
+      "pregunta": "¿En qué provincia argentina se hallaron los fósiles del Patagotitan, uno de los dinosaurios más grandes conocidos, descrito en 2017?",
+      "respuesta": "Chubut",
+      "distractores": [
+        "Neuquén",
+        "Río Negro",
+        "Santa Cruz"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-211",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cuál es el símbolo químico del sodio?",
+      "respuesta": "Na",
+      "distractores": [
+        "S",
+        "Sn",
+        "Sr"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-212",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué elemento químico tiene el símbolo W?",
+      "respuesta": "Wolframio",
+      "aceptadas": [
+        "Tungsteno",
+        "Wolfram",
+        "Tungsten"
+      ],
+      "distractores": [
+        "Vanadio",
+        "Osmio",
+        "Itrio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-213",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cuál es el símbolo químico de la plata?",
+      "respuesta": "Ag",
+      "distractores": [
+        "Au",
+        "Pt",
+        "Pb"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-214",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué gas noble produce la luz rojo anaranjada de los carteles luminosos clásicos?",
+      "respuesta": "Neón",
+      "distractores": [
+        "Argón",
+        "Kriptón",
+        "Helio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-215",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué gas es responsable del olor a huevo podrido?",
+      "respuesta": "Sulfuro de hidrógeno",
+      "aceptadas": [
+        "Ácido sulfhídrico",
+        "H2S"
+      ],
+      "distractores": [
+        "Dióxido de azufre",
+        "Monóxido de carbono",
+        "Cloruro de hidrógeno"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-216",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué químico francés del siglo XVIII enunció la ley de conservación de la masa?",
+      "respuesta": "Antoine Lavoisier",
+      "aceptadas": [
+        "Lavoisier"
+      ],
+      "distractores": [
+        "Louis Pasteur",
+        "Joseph Proust",
+        "Joseph Gay-Lussac"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-217",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cómo se llama el paso directo del estado sólido al gaseoso, sin pasar por el líquido?",
+      "respuesta": "Sublimación",
+      "distractores": [
+        "Evaporación",
+        "Condensación",
+        "Solidificación"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-218",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué físico británico descubrió el electrón en 1897?",
+      "respuesta": "J. J. Thomson",
+      "aceptadas": [
+        "Thomson",
+        "Joseph John Thomson"
+      ],
+      "distractores": [
+        "Ernest Rutherford",
+        "James Chadwick",
+        "Niels Bohr"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-219",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué físico alemán descubrió los rayos X en 1895?",
+      "respuesta": "Wilhelm Röntgen",
+      "aceptadas": [
+        "Röntgen",
+        "Roentgen",
+        "Wilhelm Roentgen"
+      ],
+      "distractores": [
+        "Max Planck",
+        "Heinrich Hertz",
+        "Hans Geiger"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-220",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué físico alemán formuló en 1927 el principio de incertidumbre?",
+      "respuesta": "Werner Heisenberg",
+      "aceptadas": [
+        "Heisenberg"
+      ],
+      "distractores": [
+        "Erwin Schrödinger",
+        "Niels Bohr",
+        "Max Born"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-221",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿A cuántos grados Fahrenheit hierve el agua a nivel del mar?",
+      "respuesta": "212 °F",
+      "aceptadas": [
+        "212"
+      ],
+      "distractores": [
+        "100 °F",
+        "180 °F",
+        "320 °F"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-222",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿A cuántos grados Celsius equivale, aproximadamente, el cero absoluto?",
+      "respuesta": "-273 °C",
+      "aceptadas": [
+        "-273",
+        "-273,15",
+        "-273,15 °C"
+      ],
+      "distractores": [
+        "-196 °C",
+        "-100 °C",
+        "-459 °C"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-223",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué científico inglés descubrió la inducción electromagnética en 1831?",
+      "respuesta": "Michael Faraday",
+      "aceptadas": [
+        "Faraday"
+      ],
+      "distractores": [
+        "James Clerk Maxwell",
+        "Humphry Davy",
+        "James Joule"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-224",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cuál es el hueso más pequeño del cuerpo humano?",
+      "respuesta": "El estribo",
+      "distractores": [
+        "El yunque",
+        "El martillo",
+        "El hioides"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-225",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿En qué órgano se almacena la bilis?",
+      "respuesta": "La vesícula biliar",
+      "aceptadas": [
+        "Vesícula"
+      ],
+      "distractores": [
+        "El páncreas",
+        "El bazo",
+        "El duodeno"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-226",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué enfermedad provoca la falta prolongada de vitamina C?",
+      "respuesta": "Escorbuto",
+      "distractores": [
+        "Raquitismo",
+        "Beriberi",
+        "Pelagra"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-227",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué científico es considerado el padre de la genética por sus experimentos con plantas de arvejas?",
+      "respuesta": "Gregor Mendel",
+      "aceptadas": [
+        "Mendel"
+      ],
+      "distractores": [
+        "Charles Darwin",
+        "Jean-Baptiste Lamarck",
+        "Louis Pasteur"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-228",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cómo se llamaba la oveja clonada en Escocia en 1996, primer mamífero clonado a partir de una célula adulta?",
+      "respuesta": "Dolly",
+      "distractores": [
+        "Bella",
+        "Nina",
+        "Lola"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-229",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué hormona regula el ciclo de sueño y vigilia?",
+      "respuesta": "Melatonina",
+      "distractores": [
+        "Adrenalina",
+        "Oxitocina",
+        "Insulina"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-230",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué parte del encéfalo coordina el equilibrio y la precisión de los movimientos?",
+      "respuesta": "El cerebelo",
+      "distractores": [
+        "El hipotálamo",
+        "El bulbo raquídeo",
+        "El hipocampo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-231",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué enfermedad causa el bacilo que descubrió Robert Koch en 1882?",
+      "respuesta": "La tuberculosis",
+      "distractores": [
+        "La lepra",
+        "La difteria",
+        "El tétanos"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-232",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué científico estadounidense desarrolló la vacuna inyectable contra la poliomielitis presentada en 1955?",
+      "respuesta": "Jonas Salk",
+      "aceptadas": [
+        "Salk"
+      ],
+      "distractores": [
+        "Albert Sabin",
+        "Alexander Fleming",
+        "Robert Koch"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-233",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué médico austríaco descubrió en 1901 los grupos sanguíneos del sistema ABO?",
+      "respuesta": "Karl Landsteiner",
+      "aceptadas": [
+        "Landsteiner"
+      ],
+      "distractores": [
+        "Paul Ehrlich",
+        "Rudolf Virchow",
+        "Emil von Behring"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-234",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué científica británica obtuvo en 1952 la \"Fotografía 51\", clave para descubrir la estructura del ADN?",
+      "respuesta": "Rosalind Franklin",
+      "aceptadas": [
+        "Franklin"
+      ],
+      "distractores": [
+        "Dorothy Hodgkin",
+        "Barbara McClintock",
+        "Lise Meitner"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-235",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué cirujano argentino desarrolló en 1967, en la Cleveland Clinic, la cirugía de bypass coronario?",
+      "respuesta": "René Favaloro",
+      "aceptadas": [
+        "Favaloro"
+      ],
+      "distractores": [
+        "Domingo Liotta",
+        "Enrique Finochietto",
+        "Luis Agote"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-236",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué médico argentino desarrolló en 1914 un método de transfusión que usaba citrato de sodio para que la sangre no se coagulara?",
+      "respuesta": "Luis Agote",
+      "aceptadas": [
+        "Agote"
+      ],
+      "distractores": [
+        "Salvador Mazza",
+        "Ricardo Gutiérrez",
+        "Cecilia Grierson"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-237",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué enfermedad estudió durante décadas el médico argentino Salvador Mazza en el norte del país?",
+      "respuesta": "Mal de Chagas",
+      "aceptadas": [
+        "Chagas",
+        "Enfermedad de Chagas",
+        "Chagas-Mazza"
+      ],
+      "distractores": [
+        "Fiebre amarilla",
+        "Dengue",
+        "Hantavirus"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-238",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué invento se asocia con Ladislao Biro, periodista húngaro radicado en la Argentina?",
+      "respuesta": "El bolígrafo",
+      "aceptadas": [
+        "Birome"
+      ],
+      "distractores": [
+        "La pluma fuente",
+        "El sacapuntas",
+        "La máquina de escribir"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-239",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué gran dinosaurio carnívoro fue hallado en 1993 cerca de Villa El Chocón, en Neuquén?",
+      "respuesta": "Giganotosaurus",
+      "aceptadas": [
+        "Giganotosaurio"
+      ],
+      "distractores": [
+        "Carnotaurus",
+        "Argentinosaurus",
+        "Spinosaurus"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-240",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué químico mexicano ganó el Nobel de Química en 1995 por sus estudios sobre la destrucción de la capa de ozono?",
+      "respuesta": "Mario Molina",
+      "aceptadas": [
+        "Molina"
+      ],
+      "distractores": [
+        "Baruj Benacerraf",
+        "César Milstein",
+        "Luis Federico Leloir"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-241",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué planeta del sistema solar gira prácticamente \"acostado\", con su eje inclinado unos 98 grados?",
+      "respuesta": "Urano",
+      "distractores": [
+        "Neptuno",
+        "Saturno",
+        "Mercurio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-242",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cuál es la estrella más brillante del cielo nocturno?",
+      "respuesta": "Sirio",
+      "aceptadas": [
+        "Sirius"
+      ],
+      "distractores": [
+        "Canopus",
+        "Vega",
+        "Betelgeuse"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-243",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Quién fue la primera mujer en viajar al espacio, en 1963?",
+      "respuesta": "Valentina Tereshkova",
+      "aceptadas": [
+        "Tereshkova"
+      ],
+      "distractores": [
+        "Sally Ride",
+        "Svetlana Savítskaya",
+        "Mae Jemison"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-244",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿En qué año se lanzó al espacio el telescopio Hubble?",
+      "respuesta": "1990",
+      "distractores": [
+        "1983",
+        "2002",
+        "1977"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-245",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué sonda de la NASA, lanzada en 1977, fue el primer objeto fabricado por el ser humano en llegar al espacio interestelar?",
+      "respuesta": "Voyager 1",
+      "aceptadas": [
+        "Voyager"
+      ],
+      "distractores": [
+        "Pioneer 10",
+        "New Horizons",
+        "Cassini"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-246",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué astrónomo alemán formuló a comienzos del siglo XVII las leyes de las órbitas elípticas de los planetas?",
+      "respuesta": "Johannes Kepler",
+      "aceptadas": [
+        "Kepler"
+      ],
+      "distractores": [
+        "Tycho Brahe",
+        "Edmund Halley",
+        "Christiaan Huygens"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-247",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cada cuántos años, aproximadamente, vuelve a verse el cometa Halley?",
+      "respuesta": "76 años",
+      "aceptadas": [
+        "76",
+        "75",
+        "75 años"
+      ],
+      "distractores": [
+        "50 años",
+        "120 años",
+        "30 años"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-248",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cuál es el mineral más blando de la escala de Mohs?",
+      "respuesta": "El talco",
+      "distractores": [
+        "El yeso",
+        "La calcita",
+        "La fluorita"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-249",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cómo se llama el supercontinente que reunía casi toda la tierra firme hace unos 300 millones de años?",
+      "respuesta": "Pangea",
+      "aceptadas": [
+        "Pangaea"
+      ],
+      "distractores": [
+        "Gondwana",
+        "Laurasia",
+        "Rodinia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-250",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cómo se llama el punto de la superficie terrestre ubicado justo encima del foco de un sismo?",
+      "respuesta": "Epicentro",
+      "distractores": [
+        "Hipocentro",
+        "Antípoda",
+        "Cenit"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-251",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué matemático da nombre a la sucesión 1, 1, 2, 3, 5, 8, 13...?",
+      "respuesta": "Fibonacci",
+      "aceptadas": [
+        "Leonardo de Pisa"
+      ],
+      "distractores": [
+        "Pascal",
+        "Euler",
+        "Fermat"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-252",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué matemático alemán, según una famosa anécdota, sumó de niño en segundos los números del 1 al 100?",
+      "respuesta": "Carl Friedrich Gauss",
+      "aceptadas": [
+        "Gauss"
+      ],
+      "distractores": [
+        "Leonhard Euler",
+        "Gottfried Leibniz",
+        "Bernhard Riemann"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-253",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué unidad del Sistema Internacional se usa para medir la fuerza?",
+      "respuesta": "El newton",
+      "distractores": [
+        "El julio",
+        "El pascal",
+        "El culombio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-254",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cuántos centímetros mide una pulgada?",
+      "respuesta": "2,54 cm",
+      "aceptadas": [
+        "2,54",
+        "2.54"
+      ],
+      "distractores": [
+        "1,27 cm",
+        "3,81 cm",
+        "4,16 cm"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-255",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué magnitud mide el año luz?",
+      "respuesta": "Distancia",
+      "aceptadas": [
+        "Una distancia",
+        "Longitud"
+      ],
+      "distractores": [
+        "Tiempo",
+        "Velocidad",
+        "Brillo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-256",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué inventor estadounidense creó el fonógrafo en 1877?",
+      "respuesta": "Thomas Edison",
+      "aceptadas": [
+        "Edison",
+        "Thomas Alva Edison"
+      ],
+      "distractores": [
+        "Emile Berliner",
+        "Alexander Graham Bell",
+        "Nikola Tesla"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-257",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué inventor italiano realizó a fines del siglo XIX las primeras transmisiones de radio a larga distancia?",
+      "respuesta": "Guglielmo Marconi",
+      "aceptadas": [
+        "Marconi"
+      ],
+      "distractores": [
+        "Enrico Fermi",
+        "Alessandro Volta",
+        "Galileo Ferraris"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-258",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué científico italiano inventó la pila eléctrica en 1800?",
+      "respuesta": "Alessandro Volta",
+      "aceptadas": [
+        "Volta"
+      ],
+      "distractores": [
+        "Luigi Galvani",
+        "André-Marie Ampère",
+        "Georg Ohm"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-259",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué químico sueco inventó la dinamita en 1867?",
+      "respuesta": "Alfred Nobel",
+      "aceptadas": [
+        "Nobel"
+      ],
+      "distractores": [
+        "Fritz Haber",
+        "Ernest Solvay",
+        "Werner von Siemens"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-260",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué componente electrónico, inventado en los Laboratorios Bell en 1947, reemplazó a las válvulas de vacío?",
+      "respuesta": "El transistor",
+      "distractores": [
+        "El microchip",
+        "El diodo",
+        "El capacitor"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-261",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué matemático británico, pionero de la computación, ayudó a descifrar los mensajes de la máquina Enigma?",
+      "respuesta": "Alan Turing",
+      "aceptadas": [
+        "Turing"
+      ],
+      "distractores": [
+        "John von Neumann",
+        "Charles Babbage",
+        "Claude Shannon"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-262",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué matemática británica es considerada la primera programadora, por su trabajo sobre la máquina analítica de Babbage?",
+      "respuesta": "Ada Lovelace",
+      "aceptadas": [
+        "Lovelace",
+        "Ada Byron"
+      ],
+      "distractores": [
+        "Grace Hopper",
+        "Hedy Lamarr",
+        "Margaret Hamilton"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-263",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cómo se llamaba la red creada en 1969 en Estados Unidos que se considera la antecesora de internet?",
+      "respuesta": "ARPANET",
+      "distractores": [
+        "Ethernet",
+        "Usenet",
+        "Minitel"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-264",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué programador finlandés creó en 1991 el núcleo del sistema operativo Linux?",
+      "respuesta": "Linus Torvalds",
+      "aceptadas": [
+        "Torvalds"
+      ],
+      "distractores": [
+        "Richard Stallman",
+        "Dennis Ritchie",
+        "Ken Thompson"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-265",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cómo se llamaba la computadora de IBM que venció al campeón mundial de ajedrez Garry Kasparov en 1997?",
+      "respuesta": "Deep Blue",
+      "distractores": [
+        "Watson",
+        "AlphaGo",
+        "Deep Thought"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-266",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Cómo se llamaba la computadora electrónica de propósito general presentada en 1946 en la Universidad de Pensilvania?",
+      "respuesta": "ENIAC",
+      "distractores": [
+        "Colossus",
+        "Harvard Mark I",
+        "Z3"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-267",
+      "categoria": "Ciencia y tecnología",
+      "pregunta": "¿Qué lenguaje de programación creó el holandés Guido van Rossum, publicado por primera vez en 1991?",
+      "respuesta": "Python",
+      "distractores": [
+        "Java",
+        "Ruby",
+        "Perl"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-268",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué jugador argentino marcó el gol del 3 a 2 ante Alemania Federal en la final del Mundial de 1986?",
+      "respuesta": "Jorge Burruchaga",
+      "aceptadas": [
+        "Burruchaga",
+        "Burru"
+      ],
+      "distractores": [
+        "Jorge Valdano",
+        "José Luis Brown",
+        "Héctor Enrique"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-269",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué estadio, inaugurado en 2005, es la casa del Bayern Múnich?",
+      "respuesta": "Allianz Arena",
+      "aceptadas": [
+        "Allianz"
+      ],
+      "distractores": [
+        "Signal Iduna Park",
+        "Olympiastadion",
+        "Veltins-Arena"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-270",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué selección eliminó a la Argentina en los cuartos de final del Mundial de Francia 1998?",
+      "respuesta": "Países Bajos",
+      "aceptadas": [
+        "Holanda"
+      ],
+      "distractores": [
+        "Inglaterra",
+        "Croacia",
+        "Dinamarca"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-271",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué club argentino ganó tres Copas Libertadores consecutivas entre 1968 y 1970?",
+      "respuesta": "Estudiantes de La Plata",
+      "aceptadas": [
+        "Estudiantes"
+      ],
+      "distractores": [
+        "Independiente",
+        "Racing Club",
+        "Boca Juniors"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-272",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué estadio se jugó la final de vuelta de la Copa Libertadores 2018 entre River y Boca?",
+      "respuesta": "Santiago Bernabéu",
+      "aceptadas": [
+        "Bernabéu"
+      ],
+      "distractores": [
+        "Camp Nou",
+        "Estadio Wembley",
+        "Maracaná"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-273",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué jugador uruguayo marcó el gol del triunfo ante Brasil en el \"Maracanazo\" de 1950?",
+      "respuesta": "Alcides Ghiggia",
+      "aceptadas": [
+        "Ghiggia"
+      ],
+      "distractores": [
+        "Obdulio Varela",
+        "Juan Schiaffino",
+        "Óscar Míguez"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-274",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué jugador brasileño fue el goleador del Mundial 2002, con 8 goles?",
+      "respuesta": "Ronaldo Nazário",
+      "aceptadas": [
+        "Ronaldo",
+        "El Fenómeno"
+      ],
+      "distractores": [
+        "Miroslav Klose",
+        "Christian Vieri",
+        "Raúl González"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-275",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué selección le ganó a la Argentina las finales de la Copa América 2015 y 2016?",
+      "respuesta": "Chile",
+      "distractores": [
+        "Brasil",
+        "Colombia",
+        "Uruguay"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-276",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué entrenador dirigió a la selección argentina campeona del Mundial de 1978?",
+      "respuesta": "César Luis Menotti",
+      "aceptadas": [
+        "Menotti",
+        "Flaco Menotti"
+      ],
+      "distractores": [
+        "Carlos Bilardo",
+        "Alfio Basile",
+        "Juan Carlos Lorenzo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-277",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué club ganó sorpresivamente la Premier League inglesa en la temporada 2015-16?",
+      "respuesta": "Leicester City",
+      "aceptadas": [
+        "Leicester"
+      ],
+      "distractores": [
+        "Tottenham Hotspur",
+        "West Ham United",
+        "Everton"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-278",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué club argentino es conocido como \"el Ciclón\"?",
+      "respuesta": "San Lorenzo",
+      "aceptadas": [
+        "San Lorenzo de Almagro"
+      ],
+      "distractores": [
+        "Huracán",
+        "Lanús",
+        "Vélez Sarsfield"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-279",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué selección fue la primera de África en llegar a una semifinal del Mundial, en Qatar 2022?",
+      "respuesta": "Marruecos",
+      "distractores": [
+        "Senegal",
+        "Camerún",
+        "Ghana"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-280",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué jugador francés marcó tres goles en la final del Mundial 2022 ante la Argentina?",
+      "respuesta": "Kylian Mbappé",
+      "aceptadas": [
+        "Mbappé"
+      ],
+      "distractores": [
+        "Antoine Griezmann",
+        "Olivier Giroud",
+        "Ousmane Dembélé"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-281",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué jugador español marcó el gol del título en la final del Mundial 2010 ante los Países Bajos?",
+      "respuesta": "Andrés Iniesta",
+      "aceptadas": [
+        "Iniesta"
+      ],
+      "distractores": [
+        "David Villa",
+        "Xavi Hernández",
+        "Fernando Torres"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-282",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué sigla identifica al sistema de asistencia por video al árbitro que se usó por primera vez en un Mundial en Rusia 2018?",
+      "respuesta": "VAR",
+      "distractores": [
+        "TMO",
+        "DRS",
+        "FVS"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-283",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué club ganó la primera Copa Libertadores, en 1960?",
+      "respuesta": "Peñarol",
+      "distractores": [
+        "Nacional",
+        "Santos",
+        "Independiente"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-284",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué delantero argentino fue el goleador del primer Mundial, en Uruguay 1930?",
+      "respuesta": "Guillermo Stábile",
+      "aceptadas": [
+        "Stábile",
+        "El Filtrador"
+      ],
+      "distractores": [
+        "Luis Monti",
+        "Carlos Peucelle",
+        "Francisco Varallo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-285",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué selección ganó el primer Mundial femenino de fútbol, disputado en China en 1991?",
+      "respuesta": "Estados Unidos",
+      "aceptadas": [
+        "EE. UU.",
+        "EEUU",
+        "USA"
+      ],
+      "distractores": [
+        "Noruega",
+        "Alemania",
+        "China"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-286",
+      "categoria": "Deportes",
+      "pregunta": "¿A qué distancia de la línea de meta se ubica el punto de penal en el fútbol?",
+      "respuesta": "11 metros",
+      "aceptadas": [
+        "11",
+        "Once metros"
+      ],
+      "distractores": [
+        "9 metros",
+        "12 metros",
+        "13 metros"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-287",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué tenista argentino perdió la final de Roland Garros 2004 ante Gastón Gaudio?",
+      "respuesta": "Guillermo Coria",
+      "aceptadas": [
+        "Coria",
+        "Mago Coria"
+      ],
+      "distractores": [
+        "Guillermo Cañas",
+        "David Nalbandian",
+        "Mariano Puerta"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-288",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué tenista argentino ganó la Masters Cup de 2005 en Shanghái al vencer a Roger Federer en la final?",
+      "respuesta": "David Nalbandian",
+      "aceptadas": [
+        "Nalbandian",
+        "Rey David"
+      ],
+      "distractores": [
+        "Guillermo Cañas",
+        "Gastón Gaudio",
+        "Juan Mónaco"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-289",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué año ganó la Argentina su primera Copa Davis?",
+      "respuesta": "2016",
+      "distractores": [
+        "2008",
+        "2005",
+        "2021"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-290",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué tenista ganó en 1988 los cuatro Grand Slam y el oro olímpico, el llamado \"Golden Slam\"?",
+      "respuesta": "Steffi Graf",
+      "aceptadas": [
+        "Graf"
+      ],
+      "distractores": [
+        "Monica Seles",
+        "Martina Navratilova",
+        "Chris Evert"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-291",
+      "categoria": "Deportes",
+      "pregunta": "En el tenis, ¿cómo se llama en español la situación en la que el game está 40 a 40?",
+      "respuesta": "Iguales",
+      "aceptadas": [
+        "Deuce",
+        "Igualdad"
+      ],
+      "distractores": [
+        "Ventaja",
+        "Quiebre",
+        "Tie-break"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-292",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué tenista español ganó 14 veces Roland Garros?",
+      "respuesta": "Rafael Nadal",
+      "aceptadas": [
+        "Nadal",
+        "Rafa Nadal"
+      ],
+      "distractores": [
+        "Carlos Alcaraz",
+        "David Ferrer",
+        "Carlos Moyá"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-293",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué año Los Pumas lograron el tercer puesto en el Mundial de rugby, disputado en Francia?",
+      "respuesta": "2007",
+      "distractores": [
+        "1999",
+        "2011",
+        "2019"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-294",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué wing de los All Blacks le marcó cuatro tries a Inglaterra en la semifinal del Mundial de rugby de 1995?",
+      "respuesta": "Jonah Lomu",
+      "aceptadas": [
+        "Lomu"
+      ],
+      "distractores": [
+        "Dan Carter",
+        "Richie McCaw",
+        "Sean Fitzpatrick"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-295",
+      "categoria": "Deportes",
+      "pregunta": "¿Cómo se llama la danza ceremonial maorí que hacen los All Blacks antes de cada partido?",
+      "respuesta": "Haka",
+      "distractores": [
+        "Siva Tau",
+        "Cibi",
+        "Sipi Tau"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-296",
+      "categoria": "Deportes",
+      "pregunta": "¿Cómo se llama el torneo de rugby al que se sumó la Argentina en 2012, junto a Australia, Nueva Zelanda y Sudáfrica?",
+      "respuesta": "Rugby Championship",
+      "distractores": [
+        "Seis Naciones",
+        "Super Rugby",
+        "Copa Bledisloe"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-297",
+      "categoria": "Deportes",
+      "pregunta": "¿A qué selección le ganó la Argentina la final olímpica de básquet en Atenas 2004?",
+      "respuesta": "Italia",
+      "distractores": [
+        "Estados Unidos",
+        "Lituania",
+        "España"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-298",
+      "categoria": "Deportes",
+      "pregunta": "En el básquet FIBA, ¿cuántos segundos tiene un equipo para lanzar al aro en cada posesión?",
+      "respuesta": "24 segundos",
+      "aceptadas": [
+        "24"
+      ],
+      "distractores": [
+        "30 segundos",
+        "20 segundos",
+        "35 segundos"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-299",
+      "categoria": "Deportes",
+      "pregunta": "¿Con qué equipo de la NBA ganó Michael Jordan sus seis títulos?",
+      "respuesta": "Chicago Bulls",
+      "aceptadas": [
+        "Bulls",
+        "Chicago"
+      ],
+      "distractores": [
+        "Detroit Pistons",
+        "Boston Celtics",
+        "Utah Jazz"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-300",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué ala-pivote argentino de la Generación Dorada jugó cinco temporadas en los Houston Rockets?",
+      "respuesta": "Luis Scola",
+      "aceptadas": [
+        "Scola"
+      ],
+      "distractores": [
+        "Andrés Nocioni",
+        "Fabricio Oberto",
+        "Walter Herrmann"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-301",
+      "categoria": "Deportes",
+      "pregunta": "¿Cuántos títulos mundiales de Fórmula 1 ganó Juan Manuel Fangio?",
+      "respuesta": "5",
+      "aceptadas": [
+        "Cinco"
+      ],
+      "distractores": [
+        "4",
+        "3",
+        "7"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-302",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué piloto alemán ganó cuatro títulos seguidos de Fórmula 1 con Red Bull, entre 2010 y 2013?",
+      "respuesta": "Sebastian Vettel",
+      "aceptadas": [
+        "Vettel"
+      ],
+      "distractores": [
+        "Nico Rosberg",
+        "Michael Schumacher",
+        "Nico Hülkenberg"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-303",
+      "categoria": "Deportes",
+      "pregunta": "En el automovilismo, ¿de qué color es la bandera que indica que la carrera se detiene?",
+      "respuesta": "Roja",
+      "distractores": [
+        "Negra",
+        "Amarilla",
+        "Azul"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-304",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué ciudad francesa se corre la carrera de resistencia de 24 horas más famosa del mundo?",
+      "respuesta": "Le Mans",
+      "distractores": [
+        "Magny-Cours",
+        "Reims",
+        "Dijon"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-305",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué ciudad organizó los Juegos Olímpicos de verano de 2008?",
+      "respuesta": "Pekín",
+      "aceptadas": [
+        "Beijing"
+      ],
+      "distractores": [
+        "Shanghái",
+        "Seúl",
+        "Tokio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-306",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué Juegos Olímpicos ganaron Las Leonas su primera medalla?",
+      "respuesta": "Sídney 2000",
+      "aceptadas": [
+        "Sídney",
+        "Sydney",
+        "2000"
+      ],
+      "distractores": [
+        "Barcelona 1992",
+        "Atlanta 1996",
+        "Londres 2012"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-307",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué velocista jamaicano ganó los 100 metros llanos en los Juegos Olímpicos de 2008, 2012 y 2016?",
+      "respuesta": "Usain Bolt",
+      "aceptadas": [
+        "Bolt"
+      ],
+      "distractores": [
+        "Yohan Blake",
+        "Asafa Powell",
+        "Justin Gatlin"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-308",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué gimnasta rumana logró el primer 10 perfecto de la historia olímpica, en Montreal 1976?",
+      "respuesta": "Nadia Comăneci",
+      "aceptadas": [
+        "Comăneci"
+      ],
+      "distractores": [
+        "Olga Korbut",
+        "Nellie Kim",
+        "Ludmila Turíscheva"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-309",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué país se celebraron los primeros Juegos Olímpicos modernos, en 1896?",
+      "respuesta": "Grecia",
+      "distractores": [
+        "Francia",
+        "Inglaterra",
+        "Estados Unidos"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-310",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué deporte ganaron Santiago Lange y Cecilia Carranza la medalla de oro en Río 2016?",
+      "respuesta": "Vela",
+      "aceptadas": [
+        "Yachting",
+        "Navegación a vela"
+      ],
+      "distractores": [
+        "Remo",
+        "Canotaje",
+        "Natación"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-311",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué atleta estadounidense ganó cuatro medallas de oro en los Juegos Olímpicos de Berlín 1936?",
+      "respuesta": "Jesse Owens",
+      "aceptadas": [
+        "Owens"
+      ],
+      "distractores": [
+        "Carl Lewis",
+        "Jim Thorpe",
+        "Bob Beamon"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-312",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué deporte ganó Paula Pareto la medalla de oro en Río 2016?",
+      "respuesta": "Judo",
+      "distractores": [
+        "Taekwondo",
+        "Lucha",
+        "Esgrima"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-313",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué atleta estadounidense popularizó en México 1968 la técnica de salto en alto de espaldas que lleva su nombre?",
+      "respuesta": "Dick Fosbury",
+      "aceptadas": [
+        "Fosbury"
+      ],
+      "distractores": [
+        "Javier Sotomayor",
+        "Valeri Brúmel",
+        "Bob Beamon"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-314",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué estilo de natación, el más rápido, usan casi todos los nadadores en las pruebas de estilo libre?",
+      "respuesta": "Crol",
+      "aceptadas": [
+        "Crawl"
+      ],
+      "distractores": [
+        "Mariposa",
+        "Espalda",
+        "Pecho"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-315",
+      "categoria": "Deportes",
+      "pregunta": "¿Cuántos metros de largo mide una pileta olímpica de natación?",
+      "respuesta": "50 metros",
+      "aceptadas": [
+        "50",
+        "Cincuenta metros"
+      ],
+      "distractores": [
+        "25 metros",
+        "100 metros",
+        "60 metros"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-316",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué boxeador mendocino fue el primer campeón mundial profesional de la Argentina, en 1954?",
+      "respuesta": "Pascual Pérez",
+      "aceptadas": [
+        "Pascualito Pérez",
+        "Pascualito"
+      ],
+      "distractores": [
+        "Horacio Accavallo",
+        "Nicolino Locche",
+        "Víctor Galíndez"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-317",
+      "categoria": "Deportes",
+      "pregunta": "¿Contra qué boxeador peleó Muhammad Ali en \"The Rumble in the Jungle\", en Kinshasa en 1974?",
+      "respuesta": "George Foreman",
+      "aceptadas": [
+        "Foreman"
+      ],
+      "distractores": [
+        "Joe Frazier",
+        "Sonny Liston",
+        "Ken Norton"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-318",
+      "categoria": "Deportes",
+      "pregunta": "¿Con qué apodo se conoce a la selección argentina masculina de hockey sobre césped, campeona olímpica en Río 2016?",
+      "respuesta": "Los Leones",
+      "distractores": [
+        "Los Pumas",
+        "Los Gladiadores",
+        "Los Murciélagos"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-319",
+      "categoria": "Deportes",
+      "pregunta": "¿En qué Juegos Olímpicos ganó la selección argentina masculina de vóley su primera medalla?",
+      "respuesta": "Seúl 1988",
+      "aceptadas": [
+        "Seúl",
+        "1988"
+      ],
+      "distractores": [
+        "Barcelona 1992",
+        "Atlanta 1996",
+        "Sídney 2000"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-320",
+      "categoria": "Deportes",
+      "pregunta": "En el vóley, ¿cómo se llama el jugador especialista en defensa que usa una camiseta de distinto color?",
+      "respuesta": "Líbero",
+      "distractores": [
+        "Armador",
+        "Opuesto",
+        "Central"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-321",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué golfista argentino ganó el Masters de Augusta en 2009?",
+      "respuesta": "Ángel Cabrera",
+      "aceptadas": [
+        "Cabrera",
+        "Pato Cabrera"
+      ],
+      "distractores": [
+        "Eduardo Romero",
+        "Emiliano Grillo",
+        "Roberto De Vicenzo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-322",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué prenda recibe el ganador del Masters de Augusta de golf?",
+      "respuesta": "Chaqueta verde",
+      "aceptadas": [
+        "Saco verde",
+        "Campera verde",
+        "Green jacket"
+      ],
+      "distractores": [
+        "Chaqueta roja",
+        "Chaqueta azul",
+        "Chaqueta blanca"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-323",
+      "categoria": "Deportes",
+      "pregunta": "En el golf, ¿cómo se llama completar un hoyo con un golpe menos que el par?",
+      "respuesta": "Birdie",
+      "aceptadas": [
+        "Birdy"
+      ],
+      "distractores": [
+        "Eagle",
+        "Bogey",
+        "Albatros"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-324",
+      "categoria": "Deportes",
+      "pregunta": "¿De qué color es la camiseta que identifica al líder de la clasificación general del Tour de Francia?",
+      "respuesta": "Amarilla",
+      "aceptadas": [
+        "Amarillo",
+        "Maillot amarillo"
+      ],
+      "distractores": [
+        "Rosa",
+        "Verde",
+        "Roja"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-325",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué ciclista estadounidense fue despojado en 2012 de sus siete títulos del Tour de Francia por dopaje?",
+      "respuesta": "Lance Armstrong",
+      "aceptadas": [
+        "Armstrong"
+      ],
+      "distractores": [
+        "Greg LeMond",
+        "Floyd Landis",
+        "Chris Froome"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-326",
+      "categoria": "Deportes",
+      "pregunta": "¿Qué ciclista belga, apodado \"el Caníbal\", ganó cinco veces el Tour de Francia?",
+      "respuesta": "Eddy Merckx",
+      "aceptadas": [
+        "Merckx"
+      ],
+      "distractores": [
+        "Bernard Hinault",
+        "Jacques Anquetil",
+        "Miguel Induráin"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-327",
+      "categoria": "Deportes",
+      "pregunta": "En el béisbol, ¿cómo se llama el batazo que saca la pelota del campo en zona válida y permite recorrer todas las bases?",
+      "respuesta": "Jonrón",
+      "aceptadas": [
+        "Home run",
+        "Cuadrangular"
+      ],
+      "distractores": [
+        "Ponche",
+        "Doble play",
+        "Robo de base"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-328",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama el amigo de Mafalda, hijo de un almacenero, que sueña con tener una cadena de supermercados?",
+      "respuesta": "Manolito",
+      "distractores": [
+        "Felipe",
+        "Miguelito",
+        "Guille"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-329",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Quién escribió el guion de la historieta \"El Eternauta\", publicada desde 1957?",
+      "respuesta": "Héctor Germán Oesterheld",
+      "aceptadas": [
+        "Oesterheld",
+        "Héctor Oesterheld"
+      ],
+      "distractores": [
+        "Francisco Solano López",
+        "Roberto Fontanarrosa",
+        "Carlos Trillo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-330",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama el perro de Inodoro Pereyra, el gaucho de Fontanarrosa?",
+      "respuesta": "Mendieta",
+      "distractores": [
+        "Sultán",
+        "Pichicho",
+        "Bartolo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-331",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué historietista argentino creó a Patoruzú?",
+      "respuesta": "Dante Quinterno",
+      "aceptadas": [
+        "Quinterno"
+      ],
+      "distractores": [
+        "Guillermo Divito",
+        "Lino Palacio",
+        "Joaquín Lavado"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-332",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué músico compuso \"Adiós Nonino\" en homenaje a su padre?",
+      "respuesta": "Astor Piazzolla",
+      "aceptadas": [
+        "Piazzolla",
+        "Piazzola"
+      ],
+      "distractores": [
+        "Aníbal Troilo",
+        "Osvaldo Pugliese",
+        "Horacio Salgán"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-333",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué cantor de tango era apodado \"el Polaco\"?",
+      "respuesta": "Roberto Goyeneche",
+      "aceptadas": [
+        "Goyeneche",
+        "Polaco Goyeneche"
+      ],
+      "distractores": [
+        "Edmundo Rivero",
+        "Julio Sosa",
+        "Alberto Castillo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-334",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿En qué ciudad colombiana murió Carlos Gardel en un accidente aéreo en 1935?",
+      "respuesta": "Medellín",
+      "distractores": [
+        "Bogotá",
+        "Cali",
+        "Barranquilla"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-335",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué folklorista compuso la zamba \"Luna tucumana\"?",
+      "respuesta": "Atahualpa Yupanqui",
+      "aceptadas": [
+        "Yupanqui"
+      ],
+      "distractores": [
+        "Eduardo Falú",
+        "Horacio Guarany",
+        "Jorge Cafrune"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-336",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué compositor argentino creó la \"Misa criolla\" en 1964?",
+      "respuesta": "Ariel Ramírez",
+      "aceptadas": [
+        "Ramírez"
+      ],
+      "distractores": [
+        "Alberto Ginastera",
+        "Eduardo Falú",
+        "Astor Piazzolla"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-337",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué banda argentina grabó la canción \"Matador\"?",
+      "respuesta": "Los Fabulosos Cadillacs",
+      "aceptadas": [
+        "Cadillacs"
+      ],
+      "distractores": [
+        "Los Pericos",
+        "Los Auténticos Decadentes",
+        "Los Ratones Paranoicos"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-338",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué banda de rock argentina lideraba el italiano Luca Prodan?",
+      "respuesta": "Sumo",
+      "distractores": [
+        "Virus",
+        "Riff",
+        "Los Twist"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-339",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué músico compuso y cantó \"Mil horas\" como integrante de Los Abuelos de la Nada?",
+      "respuesta": "Andrés Calamaro",
+      "aceptadas": [
+        "Calamaro"
+      ],
+      "distractores": [
+        "Miguel Abuelo",
+        "Pipo Cipolatti",
+        "Fito Páez"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-340",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué músico argentino compuso \"Sólo le pido a Dios\"?",
+      "respuesta": "León Gieco",
+      "aceptadas": [
+        "Gieco"
+      ],
+      "distractores": [
+        "Víctor Heredia",
+        "Litto Nebbia",
+        "Raúl Porchetto"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-341",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué banda grabó \"La balsa\" en 1967, considerada fundacional del rock argentino?",
+      "respuesta": "Los Gatos",
+      "distractores": [
+        "Almendra",
+        "Manal",
+        "Los Abuelos de la Nada"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-342",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué película fue la primera argentina en ganar el Oscar a mejor película extranjera, en 1986?",
+      "respuesta": "La historia oficial",
+      "distractores": [
+        "Camila",
+        "La tregua",
+        "Tango feroz"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-343",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Quién dirigió la película argentina \"Nueve reinas\" (2000)?",
+      "respuesta": "Fabián Bielinsky",
+      "aceptadas": [
+        "Bielinsky"
+      ],
+      "distractores": [
+        "Juan José Campanella",
+        "Pablo Trapero",
+        "Adolfo Aristarain"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-344",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué músico argentino ganó el Oscar a mejor banda sonora dos años seguidos, por \"Secreto en la montaña\" y \"Babel\"?",
+      "respuesta": "Gustavo Santaolalla",
+      "aceptadas": [
+        "Santaolalla"
+      ],
+      "distractores": [
+        "Lalo Schifrin",
+        "Luis Bacalov",
+        "Pedro Aznar"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-345",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué escritor argentino publicó la novela \"Rayuela\" en 1963?",
+      "respuesta": "Julio Cortázar",
+      "aceptadas": [
+        "Cortázar"
+      ],
+      "distractores": [
+        "Ernesto Sabato",
+        "Adolfo Bioy Casares",
+        "Manuel Puig"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-346",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿En qué pueblo ficticio transcurre \"Cien años de soledad\"?",
+      "respuesta": "Macondo",
+      "distractores": [
+        "Comala",
+        "Santa María",
+        "Yoknapatawpha"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-347",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Quién creó y protagonizó la serie mexicana \"El Chavo del 8\"?",
+      "respuesta": "Roberto Gómez Bolaños",
+      "aceptadas": [
+        "Chespirito",
+        "Gómez Bolaños"
+      ],
+      "distractores": [
+        "Carlos Villagrán",
+        "Ramón Valdés",
+        "Rubén Aguirre"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-348",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué serie argentina de 2002 seguía a un equipo de cuatro especialistas que resolvía problemas ajenos con elaborados operativos de engaño?",
+      "respuesta": "Los simuladores",
+      "distractores": [
+        "Los Roldán",
+        "Okupas",
+        "Epitafios"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-349",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué director mexicano filmó \"Roma\" (2018), ganadora del Oscar a mejor película extranjera?",
+      "respuesta": "Alfonso Cuarón",
+      "aceptadas": [
+        "Cuarón"
+      ],
+      "distractores": [
+        "Alejandro González Iñárritu",
+        "Guillermo del Toro",
+        "Carlos Reygadas"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-350",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué cantante cubana fue conocida como \"la Reina de la Salsa\"?",
+      "respuesta": "Celia Cruz",
+      "distractores": [
+        "Gloria Estefan",
+        "Olga Guillot",
+        "Omara Portuondo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-351",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué película surcoreana ganó el Oscar a mejor película en 2020, la primera de habla no inglesa en lograrlo?",
+      "respuesta": "Parásitos",
+      "aceptadas": [
+        "Parasite",
+        "Parásito"
+      ],
+      "distractores": [
+        "Oldboy",
+        "Burning",
+        "The Host"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-352",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Quién dirigió \"Pulp Fiction\" (1994)?",
+      "respuesta": "Quentin Tarantino",
+      "aceptadas": [
+        "Tarantino"
+      ],
+      "distractores": [
+        "Martin Scorsese",
+        "David Fincher",
+        "Guy Ritchie"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-353",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué actor interpretó a Neo en \"Matrix\" (1999)?",
+      "respuesta": "Keanu Reeves",
+      "aceptadas": [
+        "Reeves"
+      ],
+      "distractores": [
+        "Laurence Fishburne",
+        "Brad Pitt",
+        "Tom Cruise"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-354",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué actor interpretó a Hannibal Lecter en \"El silencio de los inocentes\" (1991)?",
+      "respuesta": "Anthony Hopkins",
+      "aceptadas": [
+        "Hopkins"
+      ],
+      "distractores": [
+        "Jack Nicholson",
+        "Robert De Niro",
+        "Gene Hackman"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-355",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Quién dirigió \"Psicosis\" (1960)?",
+      "respuesta": "Alfred Hitchcock",
+      "aceptadas": [
+        "Hitchcock"
+      ],
+      "distractores": [
+        "Stanley Kubrick",
+        "Orson Welles",
+        "Billy Wilder"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-356",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué compositor creó la música de \"Star Wars\" y \"Tiburón\"?",
+      "respuesta": "John Williams",
+      "aceptadas": [
+        "Williams"
+      ],
+      "distractores": [
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Howard Shore"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-357",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama el planeta desértico donde se crió Luke Skywalker?",
+      "respuesta": "Tatooine",
+      "distractores": [
+        "Naboo",
+        "Endor",
+        "Hoth"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-358",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama el elfo doméstico de la familia Malfoy al que Harry Potter libera?",
+      "respuesta": "Dobby",
+      "distractores": [
+        "Kreacher",
+        "Winky",
+        "Griphook"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-359",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué estudio de animación produjo \"Toy Story\" (1995)?",
+      "respuesta": "Pixar",
+      "distractores": [
+        "DreamWorks",
+        "Illumination",
+        "Blue Sky"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-360",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué estudio japonés produjo \"El viaje de Chihiro\" (2001)?",
+      "respuesta": "Studio Ghibli",
+      "aceptadas": [
+        "Ghibli",
+        "Estudio Ghibli"
+      ],
+      "distractores": [
+        "Toei Animation",
+        "Madhouse",
+        "Kyoto Animation"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-361",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué actriz interpretó a Holly Golightly en \"Desayuno en Tiffany's\" (1961)?",
+      "respuesta": "Audrey Hepburn",
+      "aceptadas": [
+        "Hepburn"
+      ],
+      "distractores": [
+        "Grace Kelly",
+        "Marilyn Monroe",
+        "Elizabeth Taylor"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-362",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama el protagonista adolescente de \"Volver al futuro\" (1985)?",
+      "respuesta": "Marty McFly",
+      "aceptadas": [
+        "McFly",
+        "Marty"
+      ],
+      "distractores": [
+        "Biff Tannen",
+        "Ferris Bueller",
+        "Danny Zuko"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-363",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué serie transcurre en el pueblo ficticio de Hawkins, Indiana?",
+      "respuesta": "Stranger Things",
+      "distractores": [
+        "Twin Peaks",
+        "Riverdale",
+        "Dark"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-364",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama el café donde se reúnen los protagonistas de \"Friends\"?",
+      "respuesta": "Central Perk",
+      "distractores": [
+        "Monk's Café",
+        "Luke's Diner",
+        "MacLaren's"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-365",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama la empresa papelera donde trabajan los personajes de \"The Office\" (versión de Estados Unidos)?",
+      "respuesta": "Dunder Mifflin",
+      "distractores": [
+        "Sterling Cooper",
+        "Pied Piper",
+        "Vandelay Industries"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-366",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué serie surcoreana de Netflix (2021) gira en torno a juegos infantiles mortales por un premio millonario?",
+      "respuesta": "El juego del calamar",
+      "aceptadas": [
+        "Squid Game"
+      ],
+      "distractores": [
+        "Kingdom",
+        "Sweet Home",
+        "Alice in Borderland"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-367",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué actor interpretó al doctor Gregory House en la serie \"House\"?",
+      "respuesta": "Hugh Laurie",
+      "aceptadas": [
+        "Laurie"
+      ],
+      "distractores": [
+        "Kiefer Sutherland",
+        "Patrick Dempsey",
+        "George Clooney"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-368",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué actor interpretó a Tony Soprano en \"Los Soprano\"?",
+      "respuesta": "James Gandolfini",
+      "aceptadas": [
+        "Gandolfini"
+      ],
+      "distractores": [
+        "Steve Buscemi",
+        "Michael Imperioli",
+        "Joe Pesci"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-369",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué empresa de videojuegos creó a Sonic?",
+      "respuesta": "Sega",
+      "distractores": [
+        "Nintendo",
+        "Capcom",
+        "Atari"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-370",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Cómo se llama el protagonista de la saga de videojuegos \"The Legend of Zelda\"?",
+      "respuesta": "Link",
+      "distractores": [
+        "Zelda",
+        "Ganon",
+        "Kirby"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-371",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿En qué país se creó el videojuego Tetris, en 1984?",
+      "respuesta": "Unión Soviética",
+      "aceptadas": [
+        "URSS",
+        "Rusia"
+      ],
+      "distractores": [
+        "Japón",
+        "Estados Unidos",
+        "Alemania Oriental"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-372",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Quién creó la serie animada \"Los Simpson\"?",
+      "respuesta": "Matt Groening",
+      "aceptadas": [
+        "Groening"
+      ],
+      "distractores": [
+        "Seth MacFarlane",
+        "Mike Judge",
+        "Trey Parker"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-373",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué escritora británica creó al detective Hércules Poirot?",
+      "respuesta": "Agatha Christie",
+      "aceptadas": [
+        "Christie"
+      ],
+      "distractores": [
+        "Jane Austen",
+        "Virginia Woolf",
+        "Mary Shelley"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-374",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué dramaturgo español escribió \"La casa de Bernarda Alba\"?",
+      "respuesta": "Federico García Lorca",
+      "aceptadas": [
+        "García Lorca",
+        "Lorca"
+      ],
+      "distractores": [
+        "Antonio Machado",
+        "Miguel de Unamuno",
+        "Ramón del Valle-Inclán"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-375",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué compositor escribió la ópera \"La flauta mágica\"?",
+      "respuesta": "Wolfgang Amadeus Mozart",
+      "aceptadas": [
+        "Mozart"
+      ],
+      "distractores": [
+        "Joseph Haydn",
+        "Antonio Salieri",
+        "Richard Wagner"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-376",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué compositor ruso creó el ballet \"El lago de los cisnes\"?",
+      "respuesta": "Piotr Chaikovski",
+      "aceptadas": [
+        "Chaikovski",
+        "Tchaikovsky",
+        "Chaikovsky",
+        "Tchaikovski"
+      ],
+      "distractores": [
+        "Ígor Stravinski",
+        "Serguéi Prokófiev",
+        "Nikolái Rimski-Kórsakov"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-377",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué compositor italiano escribió la ópera \"Aida\"?",
+      "respuesta": "Giuseppe Verdi",
+      "aceptadas": [
+        "Verdi"
+      ],
+      "distractores": [
+        "Giacomo Puccini",
+        "Gioachino Rossini",
+        "Gaetano Donizetti"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-378",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué compositor francés escribió el \"Bolero\" (1928)?",
+      "respuesta": "Maurice Ravel",
+      "aceptadas": [
+        "Ravel"
+      ],
+      "distractores": [
+        "Claude Debussy",
+        "Erik Satie",
+        "Camille Saint-Saëns"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-379",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué grupo sueco ganó Eurovisión 1974 con la canción \"Waterloo\"?",
+      "respuesta": "ABBA",
+      "distractores": [
+        "Roxette",
+        "Ace of Base",
+        "Europe"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-380",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué banda grabó \"Smoke on the Water\"?",
+      "respuesta": "Deep Purple",
+      "distractores": [
+        "Black Sabbath",
+        "Led Zeppelin",
+        "AC/DC"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-381",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué banda grabó \"(I Can't Get No) Satisfaction\" en 1965?",
+      "respuesta": "The Rolling Stones",
+      "aceptadas": [
+        "Stones"
+      ],
+      "distractores": [
+        "The Who",
+        "The Kinks",
+        "The Animals"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-382",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué cantante estadounidense es apodado \"The Boss\"?",
+      "respuesta": "Bruce Springsteen",
+      "aceptadas": [
+        "Springsteen"
+      ],
+      "distractores": [
+        "Jon Bon Jovi",
+        "Tom Petty",
+        "Bob Seger"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-383",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué banda grabó \"Stairway to Heaven\"?",
+      "respuesta": "Led Zeppelin",
+      "distractores": [
+        "Deep Purple",
+        "The Doors",
+        "Black Sabbath"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-384",
+      "categoria": "Entretenimiento",
+      "pregunta": "¿Qué músico estadounidense grabó el álbum \"Purple Rain\" (1984)?",
+      "respuesta": "Prince",
+      "distractores": [
+        "Stevie Wonder",
+        "Lionel Richie",
+        "George Michael"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-385",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de la provincia de Río Negro?",
+      "respuesta": "Viedma",
+      "distractores": [
+        "General Roca",
+        "Cipolletti",
+        "San Antonio Oeste"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-386",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de la provincia de Santa Cruz?",
+      "respuesta": "Río Gallegos",
+      "distractores": [
+        "Caleta Olivia",
+        "Puerto Deseado",
+        "El Calafate"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-387",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de la provincia del Chaco?",
+      "respuesta": "Resistencia",
+      "distractores": [
+        "Sáenz Peña",
+        "Villa Ángela",
+        "Charata"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-388",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué provincia argentina está el cerro Aconcagua?",
+      "respuesta": "Mendoza",
+      "distractores": [
+        "San Juan",
+        "Catamarca",
+        "Neuquén"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-389",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué provincia argentina está el Parque Provincial Ischigualasto, conocido como Valle de la Luna?",
+      "respuesta": "San Juan",
+      "distractores": [
+        "La Rioja",
+        "Catamarca",
+        "Mendoza"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-390",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué provincia argentina está la península Valdés?",
+      "respuesta": "Chubut",
+      "distractores": [
+        "Río Negro",
+        "Santa Cruz",
+        "Buenos Aires"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-391",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué ciudad argentina está el Monumento Nacional a la Bandera?",
+      "respuesta": "Rosario",
+      "distractores": [
+        "Santa Fe",
+        "Paraná",
+        "San Nicolás"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-392",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué lago del altiplano comparten Bolivia y Perú?",
+      "respuesta": "Lago Titicaca",
+      "aceptadas": [
+        "Titicaca"
+      ],
+      "distractores": [
+        "Lago Poopó",
+        "Lago Junín",
+        "Lago Chungará"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-393",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué país centroamericano tiene como capital a Tegucigalpa?",
+      "respuesta": "Honduras",
+      "distractores": [
+        "Nicaragua",
+        "El Salvador",
+        "Guatemala"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-394",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué isla chilena del océano Pacífico están los moáis?",
+      "respuesta": "Isla de Pascua",
+      "aceptadas": [
+        "Rapa Nui",
+        "Pascua"
+      ],
+      "distractores": [
+        "Isla de Chiloé",
+        "Isla Navarino",
+        "Isla Dawson"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-395",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué lago se encuentra frente a la ciudad de San Carlos de Bariloche?",
+      "respuesta": "Nahuel Huapi",
+      "aceptadas": [
+        "Lago Nahuel Huapi"
+      ],
+      "distractores": [
+        "Traful",
+        "Lácar",
+        "Mascardi"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-396",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué provincia argentina está el volcán Lanín?",
+      "respuesta": "Neuquén",
+      "distractores": [
+        "Río Negro",
+        "Mendoza",
+        "Chubut"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-397",
+      "categoria": "Geografía",
+      "pregunta": "¿A qué país pertenece la isla Margarita, en el mar Caribe?",
+      "respuesta": "Venezuela",
+      "distractores": [
+        "Colombia",
+        "Panamá",
+        "Cuba"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-398",
+      "categoria": "Geografía",
+      "pregunta": "¿A qué país pertenecen las islas Galápagos?",
+      "respuesta": "Ecuador",
+      "distractores": [
+        "Perú",
+        "Colombia",
+        "Chile"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-399",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué paso marítimo separa América del Sur de la Antártida?",
+      "respuesta": "Pasaje de Drake",
+      "aceptadas": [
+        "Paso Drake",
+        "Paso de Drake",
+        "Drake",
+        "Mar de Hoces"
+      ],
+      "distractores": [
+        "Estrecho de Magallanes",
+        "Estrecho de Le Maire",
+        "Mar de Weddell"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-400",
+      "categoria": "Geografía",
+      "pregunta": "¿Sobre qué canal está la ciudad de Ushuaia?",
+      "respuesta": "Canal Beagle",
+      "aceptadas": [
+        "Canal de Beagle",
+        "Beagle"
+      ],
+      "distractores": [
+        "Canal Moraleda",
+        "Canal Smyth",
+        "Estrecho de Le Maire"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-401",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es el país más pequeño de Sudamérica por superficie?",
+      "respuesta": "Surinam",
+      "aceptadas": [
+        "Suriname"
+      ],
+      "distractores": [
+        "Uruguay",
+        "Guyana",
+        "Ecuador"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-402",
+      "categoria": "Geografía",
+      "pregunta": "Además del español, ¿qué idioma es oficial en Paraguay?",
+      "respuesta": "Guaraní",
+      "distractores": [
+        "Quechua",
+        "Aimara",
+        "Portugués"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-403",
+      "categoria": "Geografía",
+      "pregunta": "¿Sobre qué río está la ciudad de Asunción?",
+      "respuesta": "Río Paraguay",
+      "aceptadas": [
+        "Paraguay"
+      ],
+      "distractores": [
+        "Río Paraná",
+        "Río Pilcomayo",
+        "Río Bermejo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-404",
+      "categoria": "Geografía",
+      "pregunta": "¿Con qué nombre de origen tehuelche se conoce también al cerro Fitz Roy?",
+      "respuesta": "Chaltén",
+      "aceptadas": [
+        "Cerro Chaltén"
+      ],
+      "distractores": [
+        "Tronador",
+        "Catedral",
+        "Huemul"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-405",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué línea imaginaria atraviesa las provincias de Jujuy, Salta y Formosa?",
+      "respuesta": "Trópico de Capricornio",
+      "aceptadas": [
+        "Capricornio"
+      ],
+      "distractores": [
+        "Trópico de Cáncer",
+        "Línea del Ecuador",
+        "Círculo Polar Antártico"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-406",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué país tiene en su bandera el lema \"Orden y Progreso\"?",
+      "respuesta": "Brasil",
+      "distractores": [
+        "Paraguay",
+        "Uruguay",
+        "Portugal"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-407",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Pakistán?",
+      "respuesta": "Islamabad",
+      "distractores": [
+        "Karachi",
+        "Lahore",
+        "Peshawar"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-408",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Croacia?",
+      "respuesta": "Zagreb",
+      "distractores": [
+        "Split",
+        "Dubrovnik",
+        "Liubliana"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-409",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Rumania?",
+      "respuesta": "Bucarest",
+      "aceptadas": [
+        "Bucuresti"
+      ],
+      "distractores": [
+        "Sofía",
+        "Belgrado",
+        "Timisoara"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-410",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Etiopía?",
+      "respuesta": "Adís Abeba",
+      "aceptadas": [
+        "Addis Abeba",
+        "Addis Ababa"
+      ],
+      "distractores": [
+        "Asmara",
+        "Jartum",
+        "Mogadiscio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-411",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Ghana?",
+      "respuesta": "Acra",
+      "aceptadas": [
+        "Accra"
+      ],
+      "distractores": [
+        "Lomé",
+        "Dakar",
+        "Abiyán"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-412",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Finlandia?",
+      "respuesta": "Helsinki",
+      "distractores": [
+        "Estocolmo",
+        "Tallin",
+        "Turku"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-413",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Islandia?",
+      "respuesta": "Reikiavik",
+      "aceptadas": [
+        "Reykjavik",
+        "Reikiavic"
+      ],
+      "distractores": [
+        "Akureyri",
+        "Nuuk",
+        "Tórshavn"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-414",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la capital de Arabia Saudita?",
+      "respuesta": "Riad",
+      "aceptadas": [
+        "Riyadh",
+        "Riyad"
+      ],
+      "distractores": [
+        "Yeda",
+        "Medina",
+        "Dubái"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-415",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué río atraviesa las ciudades de Viena, Bratislava y Budapest?",
+      "respuesta": "Danubio",
+      "distractores": [
+        "Rin",
+        "Elba",
+        "Vístula"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-416",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué río desemboca en el océano Atlántico en Lisboa?",
+      "respuesta": "Tajo",
+      "distractores": [
+        "Duero",
+        "Guadiana",
+        "Miño"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-417",
+      "categoria": "Geografía",
+      "pregunta": "¿Sobre qué río están las cataratas Victoria?",
+      "respuesta": "Zambeze",
+      "aceptadas": [
+        "Zambezi"
+      ],
+      "distractores": [
+        "Limpopo",
+        "Congo",
+        "Níger"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-418",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es el lago más profundo del mundo?",
+      "respuesta": "Baikal",
+      "aceptadas": [
+        "Baical",
+        "Lago Baikal"
+      ],
+      "distractores": [
+        "Tanganica",
+        "Superior",
+        "Victoria"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-419",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la montaña más alta de los Alpes?",
+      "respuesta": "Mont Blanc",
+      "aceptadas": [
+        "Montblanc",
+        "Monte Blanco"
+      ],
+      "distractores": [
+        "Cervino",
+        "Monte Rosa",
+        "Eiger"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-420",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué desierto ocupa la mayor parte de Botsuana?",
+      "respuesta": "Kalahari",
+      "distractores": [
+        "Namib",
+        "Karoo",
+        "Ogadén"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-421",
+      "categoria": "Geografía",
+      "pregunta": "¿A qué país pertenece Groenlandia?",
+      "respuesta": "Dinamarca",
+      "distractores": [
+        "Noruega",
+        "Islandia",
+        "Canadá"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-422",
+      "categoria": "Geografía",
+      "pregunta": "¿A qué país pertenece la isla de Córcega?",
+      "respuesta": "Francia",
+      "distractores": [
+        "Italia",
+        "España",
+        "Grecia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-423",
+      "categoria": "Geografía",
+      "pregunta": "¿A qué país pertenece el archipiélago de las Azores?",
+      "respuesta": "Portugal",
+      "distractores": [
+        "España",
+        "Francia",
+        "Reino Unido"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-424",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué país está la isla de Bali?",
+      "respuesta": "Indonesia",
+      "distractores": [
+        "Malasia",
+        "Filipinas",
+        "Tailandia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-425",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es la isla más grande del mar Mediterráneo?",
+      "respuesta": "Sicilia",
+      "distractores": [
+        "Cerdeña",
+        "Chipre",
+        "Creta"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-426",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué estrecho separa Asia de América del Norte?",
+      "respuesta": "Estrecho de Bering",
+      "aceptadas": [
+        "Bering"
+      ],
+      "distractores": [
+        "Estrecho de Davis",
+        "Estrecho de Hudson",
+        "Estrecho de Malaca"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-427",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué estrecho divide en dos a la ciudad de Estambul?",
+      "respuesta": "Bósforo",
+      "distractores": [
+        "Dardanelos",
+        "Ormuz",
+        "Mesina"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-428",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué mar baña la ciudad de Venecia?",
+      "respuesta": "Mar Adriático",
+      "aceptadas": [
+        "Adriático"
+      ],
+      "distractores": [
+        "Mar Tirreno",
+        "Mar Jónico",
+        "Mar Egeo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-429",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué cuerpo de agua se considera el lago más grande del mundo por superficie?",
+      "respuesta": "Mar Caspio",
+      "aceptadas": [
+        "Caspio"
+      ],
+      "distractores": [
+        "Lago Superior",
+        "Lago Victoria",
+        "Lago Hurón"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-430",
+      "categoria": "Geografía",
+      "pregunta": "¿A orillas de qué mar está el punto más bajo de tierra firme del planeta?",
+      "respuesta": "Mar Muerto",
+      "distractores": [
+        "Mar Rojo",
+        "Mar de Galilea",
+        "Mar de Aral"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-431",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué país está el templo de Angkor Wat?",
+      "respuesta": "Camboya",
+      "distractores": [
+        "Tailandia",
+        "Vietnam",
+        "Laos"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-432",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué ciudad de la India está el Taj Mahal?",
+      "respuesta": "Agra",
+      "distractores": [
+        "Jaipur",
+        "Benarés",
+        "Bombay"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-433",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué ciudad española está la Alhambra?",
+      "respuesta": "Granada",
+      "distractores": [
+        "Sevilla",
+        "Córdoba",
+        "Toledo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-434",
+      "categoria": "Geografía",
+      "pregunta": "¿En qué estado de Estados Unidos está el Gran Cañón?",
+      "respuesta": "Arizona",
+      "distractores": [
+        "Colorado",
+        "Utah",
+        "Nevada"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-435",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué país está completamente rodeado por Sudáfrica?",
+      "respuesta": "Lesoto",
+      "aceptadas": [
+        "Lesotho"
+      ],
+      "distractores": [
+        "Botsuana",
+        "Namibia",
+        "Zimbabue"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-436",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué pequeño país está en los Pirineos, entre España y Francia?",
+      "respuesta": "Andorra",
+      "distractores": [
+        "Mónaco",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-437",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué país tiene un cedro en el centro de su bandera?",
+      "respuesta": "Líbano",
+      "distractores": [
+        "Siria",
+        "Chipre",
+        "Jordania"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-438",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué país tiene una bandera formada por dos triángulos superpuestos?",
+      "respuesta": "Nepal",
+      "distractores": [
+        "Bután",
+        "Sri Lanka",
+        "Bangladés"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-439",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es el idioma oficial de Mozambique?",
+      "respuesta": "Portugués",
+      "distractores": [
+        "Francés",
+        "Inglés",
+        "Suajili"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-440",
+      "categoria": "Geografía",
+      "pregunta": "¿Cuál es el país más extenso de África?",
+      "respuesta": "Argelia",
+      "distractores": [
+        "Sudán",
+        "Libia",
+        "Chad"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-441",
+      "categoria": "Geografía",
+      "pregunta": "¿Qué río atraviesa la ciudad de Bagdad?",
+      "respuesta": "Tigris",
+      "distractores": [
+        "Éufrates",
+        "Jordán",
+        "Orontes"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-442",
+      "categoria": "Historia",
+      "pregunta": "¿Quién presidía el Congreso de Tucumán el 9 de julio de 1816, cuando se declaró la independencia?",
+      "respuesta": "Francisco Narciso de Laprida",
+      "aceptadas": [
+        "Laprida",
+        "Narciso Laprida",
+        "Francisco N. Laprida"
+      ],
+      "distractores": [
+        "Juan Martín de Pueyrredón",
+        "Juan José Paso",
+        "Cornelio Saavedra"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-443",
+      "categoria": "Historia",
+      "pregunta": "¿En qué combate de 1813, a orillas del Paraná, tuvo su bautismo de fuego el Regimiento de Granaderos a Caballo?",
+      "respuesta": "San Lorenzo",
+      "aceptadas": [
+        "Combate de San Lorenzo",
+        "Batalla de San Lorenzo"
+      ],
+      "distractores": [
+        "Chacabuco",
+        "Maipú",
+        "Suipacha"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-444",
+      "categoria": "Historia",
+      "pregunta": "¿Qué batalla de 1812 ganó Manuel Belgrano tras desobedecer la orden de retirarse hacia Córdoba?",
+      "respuesta": "Tucumán",
+      "aceptadas": [
+        "Batalla de Tucumán"
+      ],
+      "distractores": [
+        "Salta",
+        "Vilcapugio",
+        "Ayohuma"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-445",
+      "categoria": "Historia",
+      "pregunta": "¿Qué militar encabezó la Reconquista de Buenos Aires durante la primera invasión inglesa, en 1806?",
+      "respuesta": "Santiago de Liniers",
+      "aceptadas": [
+        "Liniers"
+      ],
+      "distractores": [
+        "Martín de Álzaga",
+        "Rafael de Sobremonte",
+        "Francisco Javier de Elío"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-446",
+      "categoria": "Historia",
+      "pregunta": "¿Qué secretario de la Primera Junta fundó la Gazeta de Buenos Ayres en 1810?",
+      "respuesta": "Mariano Moreno",
+      "aceptadas": [
+        "Moreno"
+      ],
+      "distractores": [
+        "Juan José Castelli",
+        "Manuel Belgrano",
+        "Bernardino Rivadavia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-447",
+      "categoria": "Historia",
+      "pregunta": "¿En qué batalla de 1852 fue derrotado Juan Manuel de Rosas?",
+      "respuesta": "Caseros",
+      "aceptadas": [
+        "Batalla de Caseros"
+      ],
+      "distractores": [
+        "Pavón",
+        "Cepeda",
+        "Ituzaingó"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-448",
+      "categoria": "Historia",
+      "pregunta": "¿Cómo se llama el combate de 1845 en el río Paraná entre la Confederación Argentina y la flota anglo-francesa, recordado cada 20 de noviembre?",
+      "respuesta": "Vuelta de Obligado",
+      "aceptadas": [
+        "Combate de la Vuelta de Obligado",
+        "Obligado"
+      ],
+      "distractores": [
+        "Arroyo Grande",
+        "Martín García",
+        "Paso de Patria"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-449",
+      "categoria": "Historia",
+      "pregunta": "¿Qué presidente argentino promulgó en 1884 la Ley 1420 de educación común, gratuita y obligatoria?",
+      "respuesta": "Julio Argentino Roca",
+      "aceptadas": [
+        "Roca",
+        "Julio A. Roca"
+      ],
+      "distractores": [
+        "Domingo F. Sarmiento",
+        "Nicolás Avellaneda",
+        "Carlos Pellegrini"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-450",
+      "categoria": "Historia",
+      "pregunta": "¿Qué presidente argentino renunció en 1890, tras la Revolución del Parque?",
+      "respuesta": "Miguel Juárez Celman",
+      "aceptadas": [
+        "Juárez Celman"
+      ],
+      "distractores": [
+        "Carlos Pellegrini",
+        "Luis Sáenz Peña",
+        "Nicolás Avellaneda"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-451",
+      "categoria": "Historia",
+      "pregunta": "¿Qué dirigente fundó la Unión Cívica Radical en 1891?",
+      "respuesta": "Leandro N. Alem",
+      "aceptadas": [
+        "Alem",
+        "Leandro Alem",
+        "Leandro Nicéforo Alem"
+      ],
+      "distractores": [
+        "Juan B. Justo",
+        "Joaquín V. González",
+        "Estanislao Zeballos"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-452",
+      "categoria": "Historia",
+      "pregunta": "¿Qué crucero argentino fue hundido por un submarino británico durante la guerra de Malvinas?",
+      "respuesta": "ARA General Belgrano",
+      "aceptadas": [
+        "General Belgrano",
+        "Belgrano",
+        "Crucero General Belgrano"
+      ],
+      "distractores": [
+        "ARA Santísima Trinidad",
+        "ARA Veinticinco de Mayo",
+        "ARA Almirante Brown"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-453",
+      "categoria": "Historia",
+      "pregunta": "¿Qué presidente de facto ordenó en 1982 el desembarco argentino en las islas Malvinas?",
+      "respuesta": "Leopoldo Galtieri",
+      "aceptadas": [
+        "Galtieri",
+        "Leopoldo Fortunato Galtieri"
+      ],
+      "distractores": [
+        "Jorge Rafael Videla",
+        "Roberto Viola",
+        "Reynaldo Bignone"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-454",
+      "categoria": "Historia",
+      "pregunta": "¿Con qué título se publicó en 1984 el informe de la CONADEP sobre los desaparecidos de la última dictadura?",
+      "respuesta": "Nunca más",
+      "distractores": [
+        "Ni olvido ni perdón",
+        "Memoria y justicia",
+        "Verdad y memoria"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-455",
+      "categoria": "Historia",
+      "pregunta": "¿Qué presidente argentino fue derrocado por el golpe de Estado de 1966, autodenominado \"Revolución Argentina\"?",
+      "respuesta": "Arturo Illia",
+      "aceptadas": [
+        "Illia",
+        "Arturo Umberto Illia"
+      ],
+      "distractores": [
+        "Arturo Frondizi",
+        "José María Guido",
+        "Isabel Perón"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-456",
+      "categoria": "Historia",
+      "pregunta": "¿Qué policía argentino, nacido en Croacia, desarrolló a fines del siglo XIX un sistema de identificación por huellas digitales?",
+      "respuesta": "Juan Vucetich",
+      "aceptadas": [
+        "Vucetich"
+      ],
+      "distractores": [
+        "Ramón L. Falcón",
+        "Florentino Ameghino",
+        "Francisco P. Moreno"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-457",
+      "categoria": "Historia",
+      "pregunta": "¿Cuál es la ciudad más antigua de la Argentina entre las que siguen existiendo, fundada en 1553?",
+      "respuesta": "Santiago del Estero",
+      "distractores": [
+        "Córdoba",
+        "San Miguel de Tucumán",
+        "Mendoza"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-458",
+      "categoria": "Historia",
+      "pregunta": "¿Qué general venezolano comandó a los patriotas en la batalla de Ayacucho, en 1824?",
+      "respuesta": "Antonio José de Sucre",
+      "aceptadas": [
+        "Sucre"
+      ],
+      "distractores": [
+        "Simón Bolívar",
+        "Francisco de Miranda",
+        "José Antonio Páez"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-459",
+      "categoria": "Historia",
+      "pregunta": "¿En qué ciudad se reunieron José de San Martín y Simón Bolívar en julio de 1822?",
+      "respuesta": "Guayaquil",
+      "distractores": [
+        "Quito",
+        "Lima",
+        "Cuenca"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-460",
+      "categoria": "Historia",
+      "pregunta": "¿Qué sacerdote lanzó en 1810 el Grito de Dolores, que inició la lucha por la independencia de México?",
+      "respuesta": "Miguel Hidalgo",
+      "aceptadas": [
+        "Hidalgo",
+        "Miguel Hidalgo y Costilla"
+      ],
+      "distractores": [
+        "José María Morelos",
+        "Agustín de Iturbide",
+        "Vicente Guerrero"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-461",
+      "categoria": "Historia",
+      "pregunta": "¿Qué país fue el primero de América Latina y el Caribe en declarar su independencia, en 1804?",
+      "respuesta": "Haití",
+      "distractores": [
+        "México",
+        "Paraguay",
+        "Venezuela"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-462",
+      "categoria": "Historia",
+      "pregunta": "¿Qué dictador cubano huyó de la isla el 1 de enero de 1959, ante el avance de los revolucionarios?",
+      "respuesta": "Fulgencio Batista",
+      "aceptadas": [
+        "Batista"
+      ],
+      "distractores": [
+        "Gerardo Machado",
+        "Anastasio Somoza",
+        "Rafael Trujillo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-463",
+      "categoria": "Historia",
+      "pregunta": "¿Qué guerra enfrentó a Bolivia y Paraguay entre 1932 y 1935?",
+      "respuesta": "Guerra del Chaco",
+      "aceptadas": [
+        "Chaco"
+      ],
+      "distractores": [
+        "Guerra del Pacífico",
+        "Guerra del Acre",
+        "Guerra de la Triple Alianza"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-464",
+      "categoria": "Historia",
+      "pregunta": "¿Qué rey de Babilonia es famoso por un código de leyes grabado en una estela de piedra, hacia el 1750 a. C.?",
+      "respuesta": "Hammurabi",
+      "aceptadas": [
+        "Hamurabi"
+      ],
+      "distractores": [
+        "Nabucodonosor",
+        "Sargón",
+        "Asurbanipal"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-465",
+      "categoria": "Historia",
+      "pregunta": "¿En qué batalla de 480 a. C. el rey espartano Leónidas resistió con sus 300 hombres el avance persa?",
+      "respuesta": "Termópilas",
+      "aceptadas": [
+        "Batalla de las Termópilas"
+      ],
+      "distractores": [
+        "Maratón",
+        "Salamina",
+        "Platea"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-466",
+      "categoria": "Historia",
+      "pregunta": "¿Qué general cartaginés cruzó los Alpes con elefantes para invadir Italia en el 218 a. C.?",
+      "respuesta": "Aníbal",
+      "aceptadas": [
+        "Aníbal Barca"
+      ],
+      "distractores": [
+        "Amílcar",
+        "Escipión",
+        "Masinisa"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-467",
+      "categoria": "Historia",
+      "pregunta": "¿Qué río cruzó Julio César con sus tropas en el 49 a. C., desatando la guerra civil contra Pompeyo?",
+      "respuesta": "Rubicón",
+      "distractores": [
+        "Tíber",
+        "Arno",
+        "Adigio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-468",
+      "categoria": "Historia",
+      "pregunta": "¿Qué emperador romano legalizó el culto cristiano con el Edicto de Milán, en el año 313?",
+      "respuesta": "Constantino",
+      "aceptadas": [
+        "Constantino I",
+        "Constantino el Grande"
+      ],
+      "distractores": [
+        "Teodosio",
+        "Diocleciano",
+        "Nerón"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-469",
+      "categoria": "Historia",
+      "pregunta": "¿En qué año cayó el Imperio romano de Occidente, con la deposición de Rómulo Augústulo?",
+      "respuesta": "476",
+      "distractores": [
+        "410",
+        "395",
+        "532"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-470",
+      "categoria": "Historia",
+      "pregunta": "¿Qué filósofo griego fue el maestro de Alejandro Magno?",
+      "respuesta": "Aristóteles",
+      "distractores": [
+        "Platón",
+        "Sócrates",
+        "Diógenes"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-471",
+      "categoria": "Historia",
+      "pregunta": "¿Qué rey de los francos fue coronado emperador por el papa en la Navidad del año 800?",
+      "respuesta": "Carlomagno",
+      "distractores": [
+        "Clodoveo",
+        "Pipino el Breve",
+        "Carlos Martel"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-472",
+      "categoria": "Historia",
+      "pregunta": "¿Qué guerra enfrentó a Inglaterra y Francia entre 1337 y 1453?",
+      "respuesta": "Guerra de los Cien Años",
+      "aceptadas": [
+        "Cien Años"
+      ],
+      "distractores": [
+        "Guerra de los Treinta Años",
+        "Guerra de las Dos Rosas",
+        "Guerra de los Siete Años"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-473",
+      "categoria": "Historia",
+      "pregunta": "¿En qué batalla de 1066 Guillermo el Conquistador derrotó al rey Haroldo y se quedó con el trono de Inglaterra?",
+      "respuesta": "Hastings",
+      "aceptadas": [
+        "Batalla de Hastings"
+      ],
+      "distractores": [
+        "Azincourt",
+        "Crécy",
+        "Bannockburn"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-474",
+      "categoria": "Historia",
+      "pregunta": "¿Qué ciudad, capital del último reino musulmán de la península ibérica, conquistaron los Reyes Católicos en 1492?",
+      "respuesta": "Granada",
+      "distractores": [
+        "Córdoba",
+        "Sevilla",
+        "Toledo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-475",
+      "categoria": "Historia",
+      "pregunta": "¿Qué monje alemán difundió en 1517 sus 95 tesis, punto de partida de la Reforma protestante?",
+      "respuesta": "Martín Lutero",
+      "aceptadas": [
+        "Lutero"
+      ],
+      "distractores": [
+        "Juan Calvino",
+        "Erasmo de Róterdam",
+        "Ulrico Zuinglio"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-476",
+      "categoria": "Historia",
+      "pregunta": "¿Qué rey inglés rompió con la Iglesia de Roma en el siglo XVI para anular su matrimonio con Catalina de Aragón?",
+      "respuesta": "Enrique VIII",
+      "distractores": [
+        "Eduardo VI",
+        "Ricardo III",
+        "Jacobo I"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-477",
+      "categoria": "Historia",
+      "pregunta": "¿Qué tratado de 1494 repartió entre España y Portugal las tierras descubiertas y por descubrir?",
+      "respuesta": "Tratado de Tordesillas",
+      "aceptadas": [
+        "Tordesillas"
+      ],
+      "distractores": [
+        "Tratado de Madrid",
+        "Tratado de Lisboa",
+        "Tratado de París"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-478",
+      "categoria": "Historia",
+      "pregunta": "¿Qué conjunto de tratados de 1648 puso fin a la Guerra de los Treinta Años?",
+      "respuesta": "Paz de Westfalia",
+      "aceptadas": [
+        "Westfalia",
+        "Tratado de Westfalia"
+      ],
+      "distractores": [
+        "Paz de Augsburgo",
+        "Tratado de Utrecht",
+        "Congreso de Viena"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-479",
+      "categoria": "Historia",
+      "pregunta": "¿Qué líder jacobino dominó el Comité de Salvación Pública durante el Terror y fue guillotinado en 1794?",
+      "respuesta": "Maximilien Robespierre",
+      "aceptadas": [
+        "Robespierre"
+      ],
+      "distractores": [
+        "Jean-Paul Marat",
+        "Honoré de Mirabeau",
+        "Joseph Fouché"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-480",
+      "categoria": "Historia",
+      "pregunta": "¿En qué isla del Atlántico Sur murió Napoleón en 1821, durante su segundo exilio?",
+      "respuesta": "Santa Elena",
+      "distractores": [
+        "Elba",
+        "Córcega",
+        "Cerdeña"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-481",
+      "categoria": "Historia",
+      "pregunta": "¿Qué ingeniero escocés perfeccionó la máquina de vapor en el siglo XVIII, un paso clave de la Revolución Industrial?",
+      "respuesta": "James Watt",
+      "aceptadas": [
+        "Watt"
+      ],
+      "distractores": [
+        "George Stephenson",
+        "Richard Arkwright",
+        "Robert Fulton"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-482",
+      "categoria": "Historia",
+      "pregunta": "¿Qué canciller prusiano condujo la unificación de Alemania, concretada en 1871?",
+      "respuesta": "Otto von Bismarck",
+      "aceptadas": [
+        "Bismarck"
+      ],
+      "distractores": [
+        "Klemens von Metternich",
+        "Helmuth von Moltke",
+        "Guillermo I"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-483",
+      "categoria": "Historia",
+      "pregunta": "¿Qué líder italiano encabezó en 1860 la Expedición de los Mil, que conquistó el Reino de las Dos Sicilias?",
+      "respuesta": "Giuseppe Garibaldi",
+      "aceptadas": [
+        "Garibaldi"
+      ],
+      "distractores": [
+        "Camillo Cavour",
+        "Giuseppe Mazzini",
+        "Víctor Manuel II"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-484",
+      "categoria": "Historia",
+      "pregunta": "¿Qué guerra de 1839-1842 entre China y el Reino Unido terminó con la cesión de Hong Kong a los británicos?",
+      "respuesta": "Guerra del Opio",
+      "aceptadas": [
+        "Primera Guerra del Opio",
+        "Opio"
+      ],
+      "distractores": [
+        "Guerra de Crimea",
+        "Guerra de los Bóxers",
+        "Guerra sino-japonesa"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-485",
+      "categoria": "Historia",
+      "pregunta": "¿Qué archiduque, heredero del trono austrohúngaro, fue asesinado en Sarajevo en 1914?",
+      "respuesta": "Francisco Fernando",
+      "aceptadas": [
+        "Francisco Fernando de Austria"
+      ],
+      "distractores": [
+        "Francisco José",
+        "Rodolfo de Habsburgo",
+        "Carlos de Habsburgo"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-486",
+      "categoria": "Historia",
+      "pregunta": "¿Qué batalla entre Francia y Alemania, librada durante casi todo 1916, fue la más larga de la Primera Guerra Mundial?",
+      "respuesta": "Verdún",
+      "aceptadas": [
+        "Batalla de Verdún"
+      ],
+      "distractores": [
+        "Marne",
+        "Ypres",
+        "Galípoli"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-487",
+      "categoria": "Historia",
+      "pregunta": "¿Qué nombre en clave tuvo la invasión alemana de la Unión Soviética en junio de 1941?",
+      "respuesta": "Operación Barbarroja",
+      "aceptadas": [
+        "Barbarroja"
+      ],
+      "distractores": [
+        "Operación Overlord",
+        "Operación León Marino",
+        "Operación Market Garden"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-488",
+      "categoria": "Historia",
+      "pregunta": "¿En qué ciudad soviética se rindió el VI Ejército alemán de Friedrich Paulus a comienzos de 1943?",
+      "respuesta": "Stalingrado",
+      "aceptadas": [
+        "Volgogrado"
+      ],
+      "distractores": [
+        "Leningrado",
+        "Kursk",
+        "Sebastopol"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-489",
+      "categoria": "Historia",
+      "pregunta": "¿Qué primer ministro británico firmó con Hitler los Acuerdos de Múnich de 1938?",
+      "respuesta": "Neville Chamberlain",
+      "aceptadas": [
+        "Chamberlain"
+      ],
+      "distractores": [
+        "Winston Churchill",
+        "Stanley Baldwin",
+        "Clement Attlee"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-490",
+      "categoria": "Historia",
+      "pregunta": "¿Cómo se llamó el programa de ayuda de Estados Unidos para reconstruir Europa occidental después de la Segunda Guerra Mundial?",
+      "respuesta": "Plan Marshall",
+      "aceptadas": [
+        "Marshall"
+      ],
+      "distractores": [
+        "Plan Dawes",
+        "Plan Monnet",
+        "Plan Morgenthau"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-491",
+      "categoria": "Historia",
+      "pregunta": "¿En qué año se levantó el Muro de Berlín?",
+      "respuesta": "1961",
+      "distractores": [
+        "1953",
+        "1948",
+        "1975"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-492",
+      "categoria": "Historia",
+      "pregunta": "¿Quién fue el primer jefe de gobierno de la India independiente, desde 1947?",
+      "respuesta": "Jawaharlal Nehru",
+      "aceptadas": [
+        "Nehru"
+      ],
+      "distractores": [
+        "Mahatma Gandhi",
+        "Indira Gandhi",
+        "Muhammad Ali Jinnah"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-493",
+      "categoria": "Historia",
+      "pregunta": "¿Qué dirigente chino impulsó desde fines de la década de 1970 las reformas de apertura económica, tras la muerte de Mao?",
+      "respuesta": "Deng Xiaoping",
+      "aceptadas": [
+        "Deng"
+      ],
+      "distractores": [
+        "Zhou Enlai",
+        "Jiang Zemin",
+        "Liu Shaoqi"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-494",
+      "categoria": "Historia",
+      "pregunta": "¿Qué alianza militar formaron en 1955 la URSS y sus aliados de Europa del Este?",
+      "respuesta": "Pacto de Varsovia",
+      "aceptadas": [
+        "Varsovia"
+      ],
+      "distractores": [
+        "Pacto de Bagdad",
+        "Pacto de Acero",
+        "Pacto Balcánico"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-495",
+      "categoria": "Historia",
+      "pregunta": "¿Qué hermanos estadounidenses hicieron en 1903, en Kitty Hawk, el vuelo considerado el primero de un avión a motor controlado?",
+      "respuesta": "Los hermanos Wright",
+      "aceptadas": [
+        "Wright",
+        "Orville y Wilbur Wright"
+      ],
+      "distractores": [
+        "Los hermanos Lumière",
+        "Los hermanos Montgolfier",
+        "Los hermanos Dodge"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-496",
+      "categoria": "Historia",
+      "pregunta": "¿Qué dirigible alemán se incendió en 1937 al intentar aterrizar en Nueva Jersey?",
+      "respuesta": "Hindenburg",
+      "distractores": [
+        "Graf Zeppelin",
+        "Akron",
+        "Norge"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-497",
+      "categoria": "Historia",
+      "pregunta": "¿Qué presidente egipcio nacionalizó el canal de Suez en 1956?",
+      "respuesta": "Gamal Abdel Nasser",
+      "aceptadas": [
+        "Nasser",
+        "Abdel Nasser"
+      ],
+      "distractores": [
+        "Anwar el-Sadat",
+        "Hosni Mubarak",
+        "Mohamed Naguib"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-498",
+      "categoria": "Historia",
+      "pregunta": "¿Qué paralelo se tomó en 1945 como línea divisoria entre el norte y el sur de Corea?",
+      "respuesta": "Paralelo 38",
+      "aceptadas": [
+        "38"
+      ],
+      "distractores": [
+        "Paralelo 17",
+        "Paralelo 45",
+        "Paralelo 49"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-499",
+      "categoria": "Historia",
+      "pregunta": "¿En qué país europeo ocurrió en 1974 la Revolución de los Claveles, que terminó con una larga dictadura?",
+      "respuesta": "Portugal",
+      "distractores": [
+        "España",
+        "Grecia",
+        "Italia"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-500",
+      "categoria": "Historia",
+      "pregunta": "¿En qué ciudad se firmó en junio de 1945 la Carta de las Naciones Unidas?",
+      "respuesta": "San Francisco",
+      "distractores": [
+        "Nueva York",
+        "Ginebra",
+        "Washington"
+      ],
+      "dificultad": "intermedia"
+    },
+    {
+      "id": "CGX-501",
+      "categoria": "Historia",
+      "pregunta": "¿En qué ciudad de Crimea se reunieron Roosevelt, Churchill y Stalin en febrero de 1945?",
+      "respuesta": "Yalta",
+      "distractores": [
+        "Potsdam",
+        "Teherán",
+        "Casablanca"
+      ],
+      "dificultad": "intermedia"
     }
   ]
 }

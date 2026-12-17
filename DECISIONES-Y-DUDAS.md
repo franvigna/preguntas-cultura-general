@@ -153,3 +153,19 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - Supervivencia: "¿Cuántas seguidas aguantás?" va en un renglón aparte.
 - Partida de 20: se sacó "Máximo 60." del texto de la tarjeta. El máximo sigue apareciendo en el top y en el resultado.
 
+## Banco ampliado a 596 preguntas (v1.0.0.12)
+
+- Pedido: "muchas más" preguntas en todas las categorías, para que sea difícil que se repitan. La dificultad se mantiene: media.
+- Se agregaron **341 preguntas** (`CGX-161` a `CGX-501` en `data/preguntas_adicionales.json`). Las escribieron seis agentes de Claude en paralelo, uno por categoría. Cada uno leyó el banco existente para no repetir datos y probó sus preguntas con un script que imita al corrector. Después se revisaron a mano.
+- **Descartadas en la revisión:** 3 demasiado fáciles (quién escribió *El principito*, *El señor de los anillos* y *1984*); la capital de Australia, la de Canadá y con cuántos países limita la Argentina, porque el banco original las marcaba como básicas o ya se habían descartado por fáciles; y 3 que se pisaban entre categorías (Vucetich, el ARSAT-1 y los hermanos Wright).
+- Se corrigieron los distractores de los símbolos del sodio y de la plata, porque incluían símbolos que no existen ("So", "Sd", "Pl").
+- Banco final: **596 preguntas**: Deportes 100, Entretenimiento 98, Historia 101, Geografía 98, Ciencia y tecnología 98, Actualidad 101. En la partida de 20 entran 586 (las 10 definiciones largas son solo para supervivencia).
+- A 5 segundos por pregunta, verlas todas lleva unos 50 minutos (unos 80 si se cuenta la ruleta).
+- **Para revisar** (los agentes marcaron dudas de redacción, no de datos):
+  - El mar Caspio como "el lago más grande del mundo".
+  - "Chaltén", el nombre tehuelche del Fitz Roy, que es lo más difícil del grupo.
+  - Gran Cañón: "Colorado" es un distractor tramposo a propósito.
+  - Laprida como presidente del Congreso de Tucumán el 9 de julio de 1816.
+  - Luis Agote: se lo menciona por el método con citrato, sin decir que fue el primero.
+  - En Deportes, Merckx tiene como distractores a otros ganadores de cinco Tours. Lo distinguen "belga" y "el Caníbal".
+

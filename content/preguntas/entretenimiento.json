@@ -652,5 +652,908 @@
       "Juan Manuel Tenuta"
     ],
     "dificultad": 2
+  },
+  {
+    "id": "CGX-328",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el amigo de Mafalda, hijo de un almacenero, que sueña con tener una cadena de supermercados?",
+    "respuesta": "Manolito",
+    "aceptadas": [
+      "Manolito"
+    ],
+    "distractores": [
+      "Felipe",
+      "Miguelito",
+      "Guille"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-329",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién escribió el guion de la historieta \"El Eternauta\", publicada desde 1957?",
+    "respuesta": "Héctor Germán Oesterheld",
+    "aceptadas": [
+      "Héctor Germán Oesterheld",
+      "Oesterheld",
+      "Héctor Oesterheld"
+    ],
+    "distractores": [
+      "Francisco Solano López",
+      "Roberto Fontanarrosa",
+      "Carlos Trillo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-330",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el perro de Inodoro Pereyra, el gaucho de Fontanarrosa?",
+    "respuesta": "Mendieta",
+    "aceptadas": [
+      "Mendieta"
+    ],
+    "distractores": [
+      "Sultán",
+      "Pichicho",
+      "Bartolo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-331",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué historietista argentino creó a Patoruzú?",
+    "respuesta": "Dante Quinterno",
+    "aceptadas": [
+      "Dante Quinterno",
+      "Quinterno"
+    ],
+    "distractores": [
+      "Guillermo Divito",
+      "Lino Palacio",
+      "Joaquín Lavado"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-332",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico compuso \"Adiós Nonino\" en homenaje a su padre?",
+    "respuesta": "Astor Piazzolla",
+    "aceptadas": [
+      "Astor Piazzolla",
+      "Piazzolla",
+      "Piazzola"
+    ],
+    "distractores": [
+      "Aníbal Troilo",
+      "Osvaldo Pugliese",
+      "Horacio Salgán"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-333",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantor de tango era apodado \"el Polaco\"?",
+    "respuesta": "Roberto Goyeneche",
+    "aceptadas": [
+      "Roberto Goyeneche",
+      "Goyeneche",
+      "Polaco Goyeneche"
+    ],
+    "distractores": [
+      "Edmundo Rivero",
+      "Julio Sosa",
+      "Alberto Castillo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-334",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué ciudad colombiana murió Carlos Gardel en un accidente aéreo en 1935?",
+    "respuesta": "Medellín",
+    "aceptadas": [
+      "Medellín"
+    ],
+    "distractores": [
+      "Bogotá",
+      "Cali",
+      "Barranquilla"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-335",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué folklorista compuso la zamba \"Luna tucumana\"?",
+    "respuesta": "Atahualpa Yupanqui",
+    "aceptadas": [
+      "Atahualpa Yupanqui",
+      "Yupanqui"
+    ],
+    "distractores": [
+      "Eduardo Falú",
+      "Horacio Guarany",
+      "Jorge Cafrune"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-336",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor argentino creó la \"Misa criolla\" en 1964?",
+    "respuesta": "Ariel Ramírez",
+    "aceptadas": [
+      "Ariel Ramírez",
+      "Ramírez"
+    ],
+    "distractores": [
+      "Alberto Ginastera",
+      "Eduardo Falú",
+      "Astor Piazzolla"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-337",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda argentina grabó la canción \"Matador\"?",
+    "respuesta": "Los Fabulosos Cadillacs",
+    "aceptadas": [
+      "Los Fabulosos Cadillacs",
+      "Cadillacs"
+    ],
+    "distractores": [
+      "Los Pericos",
+      "Los Auténticos Decadentes",
+      "Los Ratones Paranoicos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-338",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda de rock argentina lideraba el italiano Luca Prodan?",
+    "respuesta": "Sumo",
+    "aceptadas": [
+      "Sumo"
+    ],
+    "distractores": [
+      "Virus",
+      "Riff",
+      "Los Twist"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-339",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico compuso y cantó \"Mil horas\" como integrante de Los Abuelos de la Nada?",
+    "respuesta": "Andrés Calamaro",
+    "aceptadas": [
+      "Andrés Calamaro",
+      "Calamaro"
+    ],
+    "distractores": [
+      "Miguel Abuelo",
+      "Pipo Cipolatti",
+      "Fito Páez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-340",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico argentino compuso \"Sólo le pido a Dios\"?",
+    "respuesta": "León Gieco",
+    "aceptadas": [
+      "León Gieco",
+      "Gieco"
+    ],
+    "distractores": [
+      "Víctor Heredia",
+      "Litto Nebbia",
+      "Raúl Porchetto"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-341",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda grabó \"La balsa\" en 1967, considerada fundacional del rock argentino?",
+    "respuesta": "Los Gatos",
+    "aceptadas": [
+      "Los Gatos"
+    ],
+    "distractores": [
+      "Almendra",
+      "Manal",
+      "Los Abuelos de la Nada"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-342",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué película fue la primera argentina en ganar el Oscar a mejor película extranjera, en 1986?",
+    "respuesta": "La historia oficial",
+    "aceptadas": [
+      "La historia oficial"
+    ],
+    "distractores": [
+      "Camila",
+      "La tregua",
+      "Tango feroz"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-343",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién dirigió la película argentina \"Nueve reinas\" (2000)?",
+    "respuesta": "Fabián Bielinsky",
+    "aceptadas": [
+      "Fabián Bielinsky",
+      "Bielinsky"
+    ],
+    "distractores": [
+      "Juan José Campanella",
+      "Pablo Trapero",
+      "Adolfo Aristarain"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-344",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico argentino ganó el Oscar a mejor banda sonora dos años seguidos, por \"Secreto en la montaña\" y \"Babel\"?",
+    "respuesta": "Gustavo Santaolalla",
+    "aceptadas": [
+      "Gustavo Santaolalla",
+      "Santaolalla"
+    ],
+    "distractores": [
+      "Lalo Schifrin",
+      "Luis Bacalov",
+      "Pedro Aznar"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-345",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué escritor argentino publicó la novela \"Rayuela\" en 1963?",
+    "respuesta": "Julio Cortázar",
+    "aceptadas": [
+      "Julio Cortázar",
+      "Cortázar"
+    ],
+    "distractores": [
+      "Ernesto Sabato",
+      "Adolfo Bioy Casares",
+      "Manuel Puig"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-346",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué pueblo ficticio transcurre \"Cien años de soledad\"?",
+    "respuesta": "Macondo",
+    "aceptadas": [
+      "Macondo"
+    ],
+    "distractores": [
+      "Comala",
+      "Santa María",
+      "Yoknapatawpha"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-347",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién creó y protagonizó la serie mexicana \"El Chavo del 8\"?",
+    "respuesta": "Roberto Gómez Bolaños",
+    "aceptadas": [
+      "Roberto Gómez Bolaños",
+      "Chespirito",
+      "Gómez Bolaños"
+    ],
+    "distractores": [
+      "Carlos Villagrán",
+      "Ramón Valdés",
+      "Rubén Aguirre"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-348",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué serie argentina de 2002 seguía a un equipo de cuatro especialistas que resolvía problemas ajenos con elaborados operativos de engaño?",
+    "respuesta": "Los simuladores",
+    "aceptadas": [
+      "Los simuladores"
+    ],
+    "distractores": [
+      "Los Roldán",
+      "Okupas",
+      "Epitafios"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-349",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué director mexicano filmó \"Roma\" (2018), ganadora del Oscar a mejor película extranjera?",
+    "respuesta": "Alfonso Cuarón",
+    "aceptadas": [
+      "Alfonso Cuarón",
+      "Cuarón"
+    ],
+    "distractores": [
+      "Alejandro González Iñárritu",
+      "Guillermo del Toro",
+      "Carlos Reygadas"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-350",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantante cubana fue conocida como \"la Reina de la Salsa\"?",
+    "respuesta": "Celia Cruz",
+    "aceptadas": [
+      "Celia Cruz"
+    ],
+    "distractores": [
+      "Gloria Estefan",
+      "Olga Guillot",
+      "Omara Portuondo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-351",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué película surcoreana ganó el Oscar a mejor película en 2020, la primera de habla no inglesa en lograrlo?",
+    "respuesta": "Parásitos",
+    "aceptadas": [
+      "Parásitos",
+      "Parasite",
+      "Parásito"
+    ],
+    "distractores": [
+      "Oldboy",
+      "Burning",
+      "The Host"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-352",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién dirigió \"Pulp Fiction\" (1994)?",
+    "respuesta": "Quentin Tarantino",
+    "aceptadas": [
+      "Quentin Tarantino",
+      "Tarantino"
+    ],
+    "distractores": [
+      "Martin Scorsese",
+      "David Fincher",
+      "Guy Ritchie"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-353",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó a Neo en \"Matrix\" (1999)?",
+    "respuesta": "Keanu Reeves",
+    "aceptadas": [
+      "Keanu Reeves",
+      "Reeves"
+    ],
+    "distractores": [
+      "Laurence Fishburne",
+      "Brad Pitt",
+      "Tom Cruise"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-354",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó a Hannibal Lecter en \"El silencio de los inocentes\" (1991)?",
+    "respuesta": "Anthony Hopkins",
+    "aceptadas": [
+      "Anthony Hopkins",
+      "Hopkins"
+    ],
+    "distractores": [
+      "Jack Nicholson",
+      "Robert De Niro",
+      "Gene Hackman"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-355",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién dirigió \"Psicosis\" (1960)?",
+    "respuesta": "Alfred Hitchcock",
+    "aceptadas": [
+      "Alfred Hitchcock",
+      "Hitchcock"
+    ],
+    "distractores": [
+      "Stanley Kubrick",
+      "Orson Welles",
+      "Billy Wilder"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-356",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor creó la música de \"Star Wars\" y \"Tiburón\"?",
+    "respuesta": "John Williams",
+    "aceptadas": [
+      "John Williams",
+      "Williams"
+    ],
+    "distractores": [
+      "Hans Zimmer",
+      "Ennio Morricone",
+      "Howard Shore"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-357",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el planeta desértico donde se crió Luke Skywalker?",
+    "respuesta": "Tatooine",
+    "aceptadas": [
+      "Tatooine"
+    ],
+    "distractores": [
+      "Naboo",
+      "Endor",
+      "Hoth"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-358",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el elfo doméstico de la familia Malfoy al que Harry Potter libera?",
+    "respuesta": "Dobby",
+    "aceptadas": [
+      "Dobby"
+    ],
+    "distractores": [
+      "Kreacher",
+      "Winky",
+      "Griphook"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-359",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué estudio de animación produjo \"Toy Story\" (1995)?",
+    "respuesta": "Pixar",
+    "aceptadas": [
+      "Pixar"
+    ],
+    "distractores": [
+      "DreamWorks",
+      "Illumination",
+      "Blue Sky"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-360",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué estudio japonés produjo \"El viaje de Chihiro\" (2001)?",
+    "respuesta": "Studio Ghibli",
+    "aceptadas": [
+      "Studio Ghibli",
+      "Ghibli",
+      "Estudio Ghibli"
+    ],
+    "distractores": [
+      "Toei Animation",
+      "Madhouse",
+      "Kyoto Animation"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-361",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actriz interpretó a Holly Golightly en \"Desayuno en Tiffany's\" (1961)?",
+    "respuesta": "Audrey Hepburn",
+    "aceptadas": [
+      "Audrey Hepburn",
+      "Hepburn"
+    ],
+    "distractores": [
+      "Grace Kelly",
+      "Marilyn Monroe",
+      "Elizabeth Taylor"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-362",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el protagonista adolescente de \"Volver al futuro\" (1985)?",
+    "respuesta": "Marty McFly",
+    "aceptadas": [
+      "Marty McFly",
+      "McFly",
+      "Marty"
+    ],
+    "distractores": [
+      "Biff Tannen",
+      "Ferris Bueller",
+      "Danny Zuko"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-363",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué serie transcurre en el pueblo ficticio de Hawkins, Indiana?",
+    "respuesta": "Stranger Things",
+    "aceptadas": [
+      "Stranger Things"
+    ],
+    "distractores": [
+      "Twin Peaks",
+      "Riverdale",
+      "Dark"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-364",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el café donde se reúnen los protagonistas de \"Friends\"?",
+    "respuesta": "Central Perk",
+    "aceptadas": [
+      "Central Perk"
+    ],
+    "distractores": [
+      "Monk's Café",
+      "Luke's Diner",
+      "MacLaren's"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-365",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama la empresa papelera donde trabajan los personajes de \"The Office\" (versión de Estados Unidos)?",
+    "respuesta": "Dunder Mifflin",
+    "aceptadas": [
+      "Dunder Mifflin"
+    ],
+    "distractores": [
+      "Sterling Cooper",
+      "Pied Piper",
+      "Vandelay Industries"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-366",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué serie surcoreana de Netflix (2021) gira en torno a juegos infantiles mortales por un premio millonario?",
+    "respuesta": "El juego del calamar",
+    "aceptadas": [
+      "El juego del calamar",
+      "Squid Game"
+    ],
+    "distractores": [
+      "Kingdom",
+      "Sweet Home",
+      "Alice in Borderland"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-367",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó al doctor Gregory House en la serie \"House\"?",
+    "respuesta": "Hugh Laurie",
+    "aceptadas": [
+      "Hugh Laurie",
+      "Laurie"
+    ],
+    "distractores": [
+      "Kiefer Sutherland",
+      "Patrick Dempsey",
+      "George Clooney"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-368",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó a Tony Soprano en \"Los Soprano\"?",
+    "respuesta": "James Gandolfini",
+    "aceptadas": [
+      "James Gandolfini",
+      "Gandolfini"
+    ],
+    "distractores": [
+      "Steve Buscemi",
+      "Michael Imperioli",
+      "Joe Pesci"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-369",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué empresa de videojuegos creó a Sonic?",
+    "respuesta": "Sega",
+    "aceptadas": [
+      "Sega"
+    ],
+    "distractores": [
+      "Nintendo",
+      "Capcom",
+      "Atari"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-370",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Cómo se llama el protagonista de la saga de videojuegos \"The Legend of Zelda\"?",
+    "respuesta": "Link",
+    "aceptadas": [
+      "Link"
+    ],
+    "distractores": [
+      "Zelda",
+      "Ganon",
+      "Kirby"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-371",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué país se creó el videojuego Tetris, en 1984?",
+    "respuesta": "Unión Soviética",
+    "aceptadas": [
+      "Unión Soviética",
+      "URSS",
+      "Rusia"
+    ],
+    "distractores": [
+      "Japón",
+      "Estados Unidos",
+      "Alemania Oriental"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-372",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién creó la serie animada \"Los Simpson\"?",
+    "respuesta": "Matt Groening",
+    "aceptadas": [
+      "Matt Groening",
+      "Groening"
+    ],
+    "distractores": [
+      "Seth MacFarlane",
+      "Mike Judge",
+      "Trey Parker"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-373",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué escritora británica creó al detective Hércules Poirot?",
+    "respuesta": "Agatha Christie",
+    "aceptadas": [
+      "Agatha Christie",
+      "Christie"
+    ],
+    "distractores": [
+      "Jane Austen",
+      "Virginia Woolf",
+      "Mary Shelley"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-374",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué dramaturgo español escribió \"La casa de Bernarda Alba\"?",
+    "respuesta": "Federico García Lorca",
+    "aceptadas": [
+      "Federico García Lorca",
+      "García Lorca",
+      "Lorca"
+    ],
+    "distractores": [
+      "Antonio Machado",
+      "Miguel de Unamuno",
+      "Ramón del Valle-Inclán"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-375",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor escribió la ópera \"La flauta mágica\"?",
+    "respuesta": "Wolfgang Amadeus Mozart",
+    "aceptadas": [
+      "Wolfgang Amadeus Mozart",
+      "Mozart"
+    ],
+    "distractores": [
+      "Joseph Haydn",
+      "Antonio Salieri",
+      "Richard Wagner"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-376",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor ruso creó el ballet \"El lago de los cisnes\"?",
+    "respuesta": "Piotr Chaikovski",
+    "aceptadas": [
+      "Piotr Chaikovski",
+      "Chaikovski",
+      "Tchaikovsky",
+      "Chaikovsky",
+      "Tchaikovski"
+    ],
+    "distractores": [
+      "Ígor Stravinski",
+      "Serguéi Prokófiev",
+      "Nikolái Rimski-Kórsakov"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-377",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor italiano escribió la ópera \"Aida\"?",
+    "respuesta": "Giuseppe Verdi",
+    "aceptadas": [
+      "Giuseppe Verdi",
+      "Verdi"
+    ],
+    "distractores": [
+      "Giacomo Puccini",
+      "Gioachino Rossini",
+      "Gaetano Donizetti"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-378",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor francés escribió el \"Bolero\" (1928)?",
+    "respuesta": "Maurice Ravel",
+    "aceptadas": [
+      "Maurice Ravel",
+      "Ravel"
+    ],
+    "distractores": [
+      "Claude Debussy",
+      "Erik Satie",
+      "Camille Saint-Saëns"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-379",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué grupo sueco ganó Eurovisión 1974 con la canción \"Waterloo\"?",
+    "respuesta": "ABBA",
+    "aceptadas": [
+      "ABBA"
+    ],
+    "distractores": [
+      "Roxette",
+      "Ace of Base",
+      "Europe"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-380",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda grabó \"Smoke on the Water\"?",
+    "respuesta": "Deep Purple",
+    "aceptadas": [
+      "Deep Purple"
+    ],
+    "distractores": [
+      "Black Sabbath",
+      "Led Zeppelin",
+      "AC/DC"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-381",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda grabó \"(I Can't Get No) Satisfaction\" en 1965?",
+    "respuesta": "The Rolling Stones",
+    "aceptadas": [
+      "The Rolling Stones",
+      "Stones"
+    ],
+    "distractores": [
+      "The Who",
+      "The Kinks",
+      "The Animals"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-382",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué cantante estadounidense es apodado \"The Boss\"?",
+    "respuesta": "Bruce Springsteen",
+    "aceptadas": [
+      "Bruce Springsteen",
+      "Springsteen"
+    ],
+    "distractores": [
+      "Jon Bon Jovi",
+      "Tom Petty",
+      "Bob Seger"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-383",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda grabó \"Stairway to Heaven\"?",
+    "respuesta": "Led Zeppelin",
+    "aceptadas": [
+      "Led Zeppelin"
+    ],
+    "distractores": [
+      "Deep Purple",
+      "The Doors",
+      "Black Sabbath"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-384",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico estadounidense grabó el álbum \"Purple Rain\" (1984)?",
+    "respuesta": "Prince",
+    "aceptadas": [
+      "Prince"
+    ],
+    "distractores": [
+      "Stevie Wonder",
+      "Lionel Richie",
+      "George Michael"
+    ],
+    "dificultad": 2
   }
 ]
