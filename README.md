@@ -7,7 +7,7 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
 ## Qué hace
 
 - **Ruleta de categorías**: cada pregunta empieza girando una ruleta que elige la categoría (misma mecánica que [ruleta-estudio](https://github.com/franvigna/ruleta-estudio)).
-- **Modo supervivencia** (siempre con opciones): una respuesta mal y *¡a la pileta!* El puntaje es la cantidad de respuestas correctas seguidas.
+- **Modo Pileta** (antes "supervivencia") (siempre con opciones): una respuesta mal y *¡a la pileta!* El puntaje es la cantidad de respuestas correctas seguidas.
 - **Partida de 20**: 20 preguntas al azar. Respuesta **escrita** correcta = **3 pts**, con **opciones** = **1 pt**. Se elige antes de responder; si escribís y le errás, son 0 pts.
 - **Corrección automática tolerante**: no distingue tildes, mayúsculas ni artículos, acepta variantes ("Bolívar" / "Simón Bolívar") y errores de tipeo chicos. Los números tienen que ser exactos, y si lo escrito se parece más a una opción incorrecta, cuenta como error.
 - **Dos rankings compartidos** en la home:

@@ -239,7 +239,7 @@ export function Inicio(props: InicioProps): JSX.Element {
           <span className={styles.modeIcon}>
             <Icono nombre="olas" tam="lg" />
           </span>
-          <span className={styles.modeTitle}>Modo supervivencia</span>
+          <span className={styles.modeTitle}>Modo Pileta</span>
           <span className={styles.modeText}>
             Con opciones. Una respuesta mal y a la pileta.
             <br />
@@ -264,7 +264,7 @@ export function Inicio(props: InicioProps): JSX.Element {
         </div>
         <p className={styles.panelIntro}>
           {sup
-            ? 'La mayor cantidad de respuestas correctas seguidas en modo supervivencia. Se muestra la mejor marca de cada persona.'
+            ? 'La mayor cantidad de respuestas correctas seguidas en el Modo Pileta. Se muestra la mejor marca de cada persona.'
             : `El mayor puntaje en una partida de ${PREGUNTAS_POR_PARTIDA} preguntas (máximo ${PUNTAJE_MAXIMO}). Se muestra la mejor marca de cada persona.`}
         </p>
         {error ? (

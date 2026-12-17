@@ -37,7 +37,7 @@ async function girarHastaPregunta() {
 describe('reiniciar ranking', () => {
   it('sin permiso de administrador no aparece el botón', async () => {
     montar();
-    await screen.findByRole('button', { name: /Modo supervivencia/ });
+    await screen.findByRole('button', { name: /Modo Pileta/ });
     expect(screen.queryByRole('button', { name: /Reiniciar ranking/ })).toBeNull();
   });
 
@@ -93,7 +93,7 @@ describe('detalle por categoría en el top', () => {
 describe('flujo completo de la UI', () => {
   it('supervivencia: va directo a las opciones y una mal termina la partida', async () => {
     const repo = montar();
-    fireEvent.click(await screen.findByRole('button', { name: /Modo supervivencia/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Modo Pileta/ }));
     fireEvent.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
     // Sin paso de elegir: aparecen las 4 opciones.
     await waitFor(() => expect(opcionesVisibles()).toHaveLength(4), { timeout: 4000 });
@@ -172,14 +172,14 @@ describe('flujo completo de la UI', () => {
     // Confirmar: vuelve al inicio sin guardar.
     fireEvent.click(screen.getByRole('button', { name: 'Volver al inicio' }));
     fireEvent.click(within(await screen.findByRole('alertdialog')).getByRole('button', { name: 'Volver y perder el progreso' }));
-    await screen.findByRole('button', { name: /Modo supervivencia/ });
+    await screen.findByRole('button', { name: /Modo Pileta/ });
     expect(screen.queryByRole('alertdialog')).toBeNull();
     expect(await repo.listar()).toEqual([]);
   });
 
   it('en supervivencia también está la flecha de volver', async () => {
     montar();
-    fireEvent.click(await screen.findByRole('button', { name: /Modo supervivencia/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Modo Pileta/ }));
     fireEvent.click(await screen.findByRole('button', { name: 'Volver al inicio' }));
     fireEvent.keyDown(document, { key: 'Escape' });
     await waitFor(() => expect(screen.queryByRole('alertdialog')).toBeNull());
@@ -212,7 +212,7 @@ describe('home', () => {
     }
     montar(repo);
     const partida = await screen.findByRole('button', { name: /Partida de 20/ });
-    const superv = screen.getByRole('button', { name: /Modo supervivencia/ });
+    const superv = screen.getByRole('button', { name: /Modo Pileta/ });
     expect(partida.compareDocumentPosition(superv) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(screen.getByText(/^Versión \d+\.\d+\.\d+\.\d+$/)).toBeTruthy();
     await waitFor(() => expect(screen.getByText('Puesto 3')).toBeTruthy());
