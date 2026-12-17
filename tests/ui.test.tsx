@@ -203,3 +203,20 @@ describe('flujo completo de la UI', () => {
     expect(registro).toMatchObject({ mejorPuntaje: 60, intentosPartida: 2 });
   }, 120000);
 });
+
+describe('home', () => {
+  it('muestra la versión del paquete, Partida de 20 antes que Supervivencia y copas en el top 3', async () => {
+    const repo = new RankingEnMemoria();
+    for (const [login, nombre, racha] of [['a@x.com', 'A', 5], ['b@x.com', 'B', 4], ['c@x.com', 'C', 3], ['d@x.com', 'D', 2]] as const) {
+      await repo.registrarResultado({ login, nombre }, { modo: 'Supervivencia', puntaje: racha, racha, fecha: '2026-12-16T10:00:00Z' });
+    }
+    montar(repo);
+    const partida = await screen.findByRole('button', { name: /Partida de 20/ });
+    const superv = screen.getByRole('button', { name: /Modo supervivencia/ });
+    expect(partida.compareDocumentPosition(superv) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(screen.getByText(/^Versión \d+\.\d+\.\d+\.\d+$/)).toBeTruthy();
+    await waitFor(() => expect(screen.getByText('Puesto 3')).toBeTruthy());
+    expect(screen.getByText('Puesto 1')).toBeTruthy();
+    expect(screen.queryByText('Puesto 4')).toBeNull();
+  });
+});

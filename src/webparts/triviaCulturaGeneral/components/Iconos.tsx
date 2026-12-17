@@ -58,3 +58,26 @@ export function IconoCategoria(props: { id: string; tam?: 'sm' | 'lg' }): JSX.El
     </svg>
   );
 }
+
+const COPAS: Record<number, { relleno: string; borde: string; brillo: string; tinta: string }> = {
+  1: { relleno: '#F4C430', borde: '#B8891A', brillo: '#FBE08A', tinta: '#5A3F06' },
+  2: { relleno: '#C9D0D9', borde: '#8A94A3', brillo: '#E8ECF1', tinta: '#2F3744' },
+  3: { relleno: '#D98E57', borde: '#9A5A2B', brillo: '#EDB88F', tinta: '#4A2308' },
+};
+
+/** Copa de oro, plata o bronce para los tres primeros puestos del ranking. */
+export function Copa(props: { puesto: 1 | 2 | 3 }): JSX.Element {
+  const c = COPAS[props.puesto];
+  return (
+    <svg className={styles.cup} viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M7 6H4.5v1.5A3.5 3.5 0 0 0 8 11M17 6h2.5v1.5A3.5 3.5 0 0 1 16 11" fill="none" stroke={c.borde} strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M7 3h10v6.5a5 5 0 0 1-10 0z" fill={c.relleno} stroke={c.borde} strokeWidth="1.2" strokeLinejoin="round" />
+      <path d="M9 4.5v5a3 3 0 0 0 1 2.2" fill="none" stroke={c.brillo} strokeWidth="1.2" strokeLinecap="round" />
+      <path d="M10.5 14.5h3V17h-3z" fill={c.relleno} stroke={c.borde} strokeWidth="1" />
+      <path d="M8 18.5h8V21H8z" fill={c.relleno} stroke={c.borde} strokeWidth="1.2" strokeLinejoin="round" />
+      <text x="12" y="9.2" textAnchor="middle" fontSize="6.5" fontWeight="700" fill={c.tinta} fontFamily="Segoe UI, sans-serif">
+        {props.puesto}
+      </text>
+    </svg>
+  );
+}

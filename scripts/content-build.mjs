@@ -18,3 +18,12 @@ export const PREGUNTAS: readonly Pregunta[] = ${JSON.stringify(preguntas, null, 
 mkdirSync(join(raiz, 'src', 'content'), { recursive: true });
 writeFileSync(join(raiz, 'src', 'content', 'banco.generado.ts'), salida);
 console.log(`✓ src/content/banco.generado.ts: ${preguntas.length} preguntas, ${categorias.length} categorias.`);
+
+// Versión del paquete (se muestra en la home): se toma de config/package-solution.json.
+const solucion = JSON.parse(readFileSync(join(raiz, 'config', 'package-solution.json'), 'utf8'));
+const version = solucion.solution.version;
+writeFileSync(
+  join(raiz, 'src', 'content', 'version.generado.ts'),
+  `// Archivo generado por scripts/content-build.mjs desde config/package-solution.json. No editar a mano.\nexport const VERSION_PAQUETE = '${version}';\n`,
+);
+console.log(`✓ src/content/version.generado.ts: ${version}`);

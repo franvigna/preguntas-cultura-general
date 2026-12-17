@@ -4,7 +4,8 @@ import { PREGUNTAS_POR_PARTIDA, PUNTAJE_MAXIMO } from '../../../domain/puntaje';
 import type { AlcanceReinicio } from '../../../domain/reinicio';
 import type { Categoria, ModoJuego, RegistroJugador } from '../../../domain/types';
 import { DetalleJugador } from './DetalleJugador';
-import { Icono } from './Iconos';
+import { VERSION_PAQUETE } from '../../../content/version.generado';
+import { Copa, Icono } from './Iconos';
 import styles from './Trivia.module.scss';
 
 export interface InicioProps {
@@ -23,15 +24,14 @@ export interface InicioProps {
 type Pestania = 'puntaje' | 'supervivencia';
 
 const TOP = 10;
-const MEDALLAS = [styles.medalGold, styles.medalSilver, styles.medalBronze];
 
 function Posicion(props: { indice: number }): JSX.Element {
   const { indice } = props;
   if (indice < 3) {
     return (
-      <span className={`${styles.medal} ${MEDALLAS[indice]}`}>
-        <span className={styles.srOnly}>Puesto </span>
-        {indice + 1}
+      <span className={styles.cupCell}>
+        <span className={styles.srOnly}>Puesto {indice + 1}</span>
+        <Copa puesto={(indice + 1) as 1 | 2 | 3} />
       </span>
     );
   }
@@ -225,6 +225,16 @@ export function Inicio(props: InicioProps): JSX.Element {
       </header>
 
       <div className={styles.modeGrid}>
+        <button type="button" className={styles.modeCard} onClick={() => alJugar('Partida20')}>
+          <span className={styles.modeIcon}>
+            <Icono nombre="diana" tam="lg" />
+          </span>
+          <span className={styles.modeTitle}>Partida de {PREGUNTAS_POR_PARTIDA}</span>
+          <span className={styles.modeText}>{PREGUNTAS_POR_PARTIDA} preguntas. Escrita = 3 pts, con opciones = 1 pt.</span>
+          <span className={styles.modeCta}>
+            Jugar <Icono nombre="flecha" tam="sm" />
+          </span>
+        </button>
         <button type="button" className={styles.modeCard} onClick={() => alJugar('Supervivencia')}>
           <span className={styles.modeIcon}>
             <Icono nombre="olas" tam="lg" />
@@ -235,16 +245,6 @@ export function Inicio(props: InicioProps): JSX.Element {
             <br />
             ¿Cuántas seguidas aguantás?
           </span>
-          <span className={styles.modeCta}>
-            Jugar <Icono nombre="flecha" tam="sm" />
-          </span>
-        </button>
-        <button type="button" className={styles.modeCard} onClick={() => alJugar('Partida20')}>
-          <span className={styles.modeIcon}>
-            <Icono nombre="diana" tam="lg" />
-          </span>
-          <span className={styles.modeTitle}>Partida de {PREGUNTAS_POR_PARTIDA}</span>
-          <span className={styles.modeText}>{PREGUNTAS_POR_PARTIDA} preguntas. Escrita = 3 pts, con opciones = 1 pt.</span>
           <span className={styles.modeCta}>
             Jugar <Icono nombre="flecha" tam="sm" />
           </span>
@@ -297,6 +297,7 @@ export function Inicio(props: InicioProps): JSX.Element {
       </section>
       {alReiniciar ? <ReiniciarRanking alReiniciar={alReiniciar} /> : null}
       <p className={styles.footnote}>{totalPreguntas} preguntas en el banco · Podés jugar todas las veces que quieras. Tocá un nombre del top para ver sus aciertos por categoría.</p>
+      <p className={styles.version}>Versión {VERSION_PAQUETE}</p>
       {detalle && registroDetalle ? (
         <DetalleJugador registro={registroDetalle} modo={detalle.modo} categorias={categorias} alCerrar={cerrarDetalle} />
       ) : null}
