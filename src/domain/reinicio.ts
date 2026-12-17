@@ -11,10 +11,10 @@ export function reiniciarRegistro(r: RegistroJugador, alcance: AlcanceReinicio):
   if (alcance === 'todo') return null;
   if (alcance === 'partida') {
     if (r.intentosSupervivencia === 0) return null;
-    return { ...r, mejorPuntaje: 0, intentosPartida: 0, fechaMejorPuntaje: null };
+    return { ...r, mejorPuntaje: 0, intentosPartida: 0, fechaMejorPuntaje: null, categoriasPartida: {} };
   }
   if (r.intentosPartida === 0) return null;
-  return { ...r, mejorRacha: 0, intentosSupervivencia: 0, fechaMejorRacha: null };
+  return { ...r, mejorRacha: 0, intentosSupervivencia: 0, fechaMejorRacha: null, categoriasSupervivencia: {} };
 }
 
 /**

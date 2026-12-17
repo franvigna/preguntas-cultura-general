@@ -2,13 +2,15 @@ import * as React from 'react';
 import { rankingPuntaje, rankingSupervivencia, type FilaRanking } from '../../../domain/ranking';
 import { PREGUNTAS_POR_PARTIDA, PUNTAJE_MAXIMO } from '../../../domain/puntaje';
 import type { AlcanceReinicio } from '../../../domain/reinicio';
-import type { ModoJuego, RegistroJugador } from '../../../domain/types';
+import type { Categoria, ModoJuego, RegistroJugador } from '../../../domain/types';
+import { DetalleJugador } from './DetalleJugador';
 import { Icono } from './Iconos';
 import styles from './Trivia.module.scss';
 
 export interface InicioProps {
   usuario: { login: string; nombre: string };
   registros: readonly RegistroJugador[];
+  categorias: readonly Categoria[];
   cargando: boolean;
   error: string | null;
   totalPreguntas: number;
@@ -36,8 +38,14 @@ function Posicion(props: { indice: number }): JSX.Element {
   return <span className={styles.rankNum}>{indice + 1}</span>;
 }
 
-function TablaRanking(props: { filas: FilaRanking[]; login: string; columna: string; maximo?: number }): JSX.Element {
-  const { filas, login, columna, maximo } = props;
+function TablaRanking(props: {
+  filas: FilaRanking[];
+  login: string;
+  columna: string;
+  maximo?: number;
+  alVerDetalle(login: string): void;
+}): JSX.Element {
+  const { filas, login, columna, maximo, alVerDetalle } = props;
   if (filas.length === 0) {
     return (
       <div className={styles.emptyState}>
@@ -58,10 +66,13 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; columna: str
           <Posicion indice={i} />
         </td>
         <th scope="row">
-          <span className={styles.playerName}>
-            <span>{f.nombre}</span>
-            {i === propia ? <span className={styles.youTag}>Vos</span> : null}
-          </span>
+          <button type="button" className={styles.playerButton} onClick={() => alVerDetalle(f.login)} aria-haspopup="dialog">
+            <span className={styles.playerName}>
+              <span>{f.nombre}</span>
+              {i === propia ? <span className={styles.youTag}>Vos</span> : null}
+            </span>
+            <span className={styles.srOnly}> (ver aciertos por categoría)</span>
+          </button>
         </th>
         <td>
           <span className={styles.scoreValue}>{f.mejor}</span>
@@ -186,8 +197,11 @@ function Esqueleto(): JSX.Element {
 }
 
 export function Inicio(props: InicioProps): JSX.Element {
-  const { usuario, registros, cargando, error, totalPreguntas, alJugar, alRecargar, alReiniciar } = props;
+  const { usuario, registros, categorias, cargando, error, totalPreguntas, alJugar, alRecargar, alReiniciar } = props;
   const [pestania, setPestania] = React.useState<Pestania>('supervivencia');
+  const [detalle, setDetalle] = React.useState<{ login: string; modo: ModoJuego } | null>(null);
+  const registroDetalle = detalle ? registros.find((r) => r.login.toLowerCase() === detalle.login.toLowerCase()) : undefined;
+  const cerrarDetalle = React.useCallback(() => setDetalle(null), []);
   const filasPuntaje = React.useMemo(() => rankingPuntaje(registros), [registros]);
   const filasSup = React.useMemo(() => rankingSupervivencia(registros), [registros]);
   const sup = pestania === 'supervivencia';
@@ -216,7 +230,11 @@ export function Inicio(props: InicioProps): JSX.Element {
             <Icono nombre="olas" tam="lg" />
           </span>
           <span className={styles.modeTitle}>Modo supervivencia</span>
-          <span className={styles.modeText}>Con opciones. Una respuesta mal y a la pileta. ¿Cuántas seguidas aguantás?</span>
+          <span className={styles.modeText}>
+            Con opciones. Una respuesta mal y a la pileta.
+            <br />
+            ¿Cuántas seguidas aguantás?
+          </span>
           <span className={styles.modeCta}>
             Jugar <Icono nombre="flecha" tam="sm" />
           </span>
@@ -226,7 +244,7 @@ export function Inicio(props: InicioProps): JSX.Element {
             <Icono nombre="diana" tam="lg" />
           </span>
           <span className={styles.modeTitle}>Partida de {PREGUNTAS_POR_PARTIDA}</span>
-          <span className={styles.modeText}>{PREGUNTAS_POR_PARTIDA} preguntas. Escrita = 3 pts, con opciones = 1 pt. Máximo {PUNTAJE_MAXIMO}.</span>
+          <span className={styles.modeText}>{PREGUNTAS_POR_PARTIDA} preguntas. Escrita = 3 pts, con opciones = 1 pt.</span>
           <span className={styles.modeCta}>
             Jugar <Icono nombre="flecha" tam="sm" />
           </span>
@@ -261,13 +279,27 @@ export function Inicio(props: InicioProps): JSX.Element {
         {cargando && registros.length === 0 ? (
           <Esqueleto />
         ) : sup ? (
-          <TablaRanking filas={filasSup} login={usuario.login} columna="Correctas seguidas" />
+          <TablaRanking
+            filas={filasSup}
+            login={usuario.login}
+            columna="Correctas seguidas"
+            alVerDetalle={(login) => setDetalle({ login, modo: 'Supervivencia' })}
+          />
         ) : (
-          <TablaRanking filas={filasPuntaje} login={usuario.login} columna="Puntaje" maximo={PUNTAJE_MAXIMO} />
+          <TablaRanking
+            filas={filasPuntaje}
+            login={usuario.login}
+            columna="Puntaje"
+            maximo={PUNTAJE_MAXIMO}
+            alVerDetalle={(login) => setDetalle({ login, modo: 'Partida20' })}
+          />
         )}
       </section>
       {alReiniciar ? <ReiniciarRanking alReiniciar={alReiniciar} /> : null}
-      <p className={styles.footnote}>{totalPreguntas} preguntas en el banco · Podés jugar todas las veces que quieras.</p>
+      <p className={styles.footnote}>{totalPreguntas} preguntas en el banco · Podés jugar todas las veces que quieras. Tocá un nombre del top para ver sus aciertos por categoría.</p>
+      {detalle && registroDetalle ? (
+        <DetalleJugador registro={registroDetalle} modo={detalle.modo} categorias={categorias} alCerrar={cerrarDetalle} />
+      ) : null}
     </div>
   );
 }

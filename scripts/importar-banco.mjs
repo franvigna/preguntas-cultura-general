@@ -6,11 +6,13 @@ import { dirname, join } from 'node:path';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const banco = JSON.parse(readFileSync(join(raiz, 'data', 'banco_cultura_general_opciones.json'), 'utf8'));
+// Preguntas agregadas despues, ya en el formato del contenido (respuesta, aceptadas, distractores).
+const adicionales = JSON.parse(readFileSync(join(raiz, 'data', 'preguntas_adicionales.json'), 'utf8')).preguntas;
 
 const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // El banco trae la respuesta correcta con punto final y casi todos los distractores sin punto: delataria la correcta.
 const limpiar = (s) => s.trim().replace(/\.$/, '').trim();
-const DIFICULTAD = { 'básica': 1, intermedia: 2, avanzada: 3 };
+const DIFICULTAD = { intermedia: 2 };
 
 /**
  * Correcciones minimas sobre el banco original:
@@ -19,19 +21,6 @@ const DIFICULTAD = { 'básica': 1, intermedia: 2, avanzada: 3 };
  * - distractores/respuesta/pregunta: solo donde el original tenia dos opciones correctas o una que se delataba.
  */
 const AJUSTES = {
-  'CG-003': { aceptadas: ['Messi'] },
-  'CG-004': {
-    pregunta: '¿Cuántos títulos de Grand Slam tenía Novak Djokovic al terminar 2024?',
-    respuesta: '24 títulos',
-    aceptadas: ['24', 'Veinticuatro'],
-    distractores: ['12 títulos', '22 títulos', '18 títulos'],
-  },
-  'CG-005': { aceptadas: ['Fangio'] },
-  'CG-006': { aceptadas: ['Básquet', 'Basket', 'Básquetbol', 'Baloncesto'] },
-  'CG-010': { aceptadas: ['Argentina'] },
-  'CG-014': { aceptadas: ['Beatles'] },
-  'CG-018': { aceptadas: ['Jackson'] },
-  'CG-019': { aceptadas: ['La guerra de las galaxias'] },
   'CG-051': { aceptadas: ['Francia'] },
   'CG-054': { aceptadas: ['Open AI'] },
   'CG-055': { aceptadas: ['EE. UU.', 'EEUU', 'USA'] },
@@ -132,6 +121,8 @@ const porCategoria = new Map(categorias.map((c) => [c.id, []]));
 
 for (const p of banco.preguntas) {
   if (REPETIDAS.has(p.id)) continue;
+  // Todas las preguntas tienen que ser de dificultad media: las "básicas" del banco original quedan afuera.
+  if (p.dificultad === 'básica') continue;
   const aj = AJUSTES[p.id] ?? {};
   const cat = slug(p.categoria);
   if (!porCategoria.has(cat)) throw new Error(`${p.id}: categoria desconocida "${p.categoria}"`);
@@ -152,6 +143,24 @@ for (const p of banco.preguntas) {
   porCategoria.get(cat).push(pregunta);
 }
 
+for (const p of adicionales) {
+  const cat = slug(p.categoria);
+  if (!porCategoria.has(cat)) throw new Error(`${p.id}: categoria desconocida "${p.categoria}"`);
+  const dificultad = DIFICULTAD[p.dificultad];
+  if (!dificultad) throw new Error(`${p.id}: dificultad desconocida "${p.dificultad}"`);
+  const pregunta = {
+    id: p.id,
+    categoria: cat,
+    pregunta: p.pregunta,
+    respuesta: p.respuesta,
+    aceptadas: [...new Set([p.respuesta, ...(p.aceptadas ?? [])])],
+    distractores: p.distractores,
+    dificultad,
+  };
+  if (p.soloOpciones) pregunta.soloOpciones = true;
+  porCategoria.get(cat).push(pregunta);
+}
+
 const dirPreguntas = join(raiz, 'content', 'preguntas');
 mkdirSync(dirPreguntas, { recursive: true });
 for (const f of readdirSync(dirPreguntas)) rmSync(join(dirPreguntas, f));
@@ -160,4 +169,5 @@ for (const [id, preguntas] of porCategoria) {
 }
 writeFileSync(join(raiz, 'content', 'categorias.json'), `${JSON.stringify(categorias, null, 2)}\n`);
 const total = [...porCategoria.values()].reduce((n, ps) => n + ps.length, 0);
-console.log(`✓ ${total} preguntas importadas (${REPETIDAS.size} repetidas descartadas) en ${categorias.length} categorias.`);
+const basicas = banco.preguntas.filter((p) => p.dificultad === 'básica' && !REPETIDAS.has(p.id)).length;
+console.log(`✓ ${total} preguntas importadas (${REPETIDAS.size} repetidas y ${basicas} básicas descartadas) en ${categorias.length} categorias.`);

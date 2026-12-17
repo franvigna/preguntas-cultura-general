@@ -1,65 +1,5 @@
 [
   {
-    "id": "CG-032",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la capital de Australia?",
-    "respuesta": "Canberra",
-    "aceptadas": [
-      "Canberra"
-    ],
-    "distractores": [
-      "Wellington",
-      "Bombay",
-      "Toronto"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-033",
-    "categoria": "geografia",
-    "pregunta": "¿Qué río atraviesa la ciudad de París?",
-    "respuesta": "El Sena",
-    "aceptadas": [
-      "El Sena"
-    ],
-    "distractores": [
-      "El Yangtsé",
-      "El Nilo",
-      "El Misisipi"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-037",
-    "categoria": "geografia",
-    "pregunta": "¿Qué país tiene forma de bota?",
-    "respuesta": "Italia",
-    "aceptadas": [
-      "Italia"
-    ],
-    "distractores": [
-      "Canadá",
-      "Grecia",
-      "Portugal"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-040",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la capital de Canadá?",
-    "respuesta": "Ottawa",
-    "aceptadas": [
-      "Ottawa"
-    ],
-    "distractores": [
-      "Montreal",
-      "Melbourne",
-      "Canberra"
-    ],
-    "dificultad": 1
-  },
-  {
     "id": "CG-109",
     "categoria": "geografia",
     "pregunta": "¿Cuál es el país más extenso del mundo por superficie?",
@@ -185,6 +125,520 @@
       "España",
       "Japón",
       "Sudáfrica"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-066",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Suiza?",
+    "respuesta": "Berna",
+    "aceptadas": [
+      "Berna"
+    ],
+    "distractores": [
+      "Zúrich",
+      "Ginebra",
+      "Basilea"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-067",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Vietnam?",
+    "respuesta": "Hanói",
+    "aceptadas": [
+      "Hanói",
+      "Hanoi"
+    ],
+    "distractores": [
+      "Ho Chi Minh",
+      "Da Nang",
+      "Hue"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-068",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el país sin salida al mar más extenso del mundo?",
+    "respuesta": "Kazajistán",
+    "aceptadas": [
+      "Kazajistán",
+      "Kazajstán",
+      "Kazakhstan"
+    ],
+    "distractores": [
+      "Mongolia",
+      "Bolivia",
+      "Chad"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-069",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina está el glaciar Perito Moreno?",
+    "respuesta": "Santa Cruz",
+    "aceptadas": [
+      "Santa Cruz"
+    ],
+    "distractores": [
+      "Tierra del Fuego",
+      "Chubut",
+      "Neuquén"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-070",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Turquía?",
+    "respuesta": "Ankara",
+    "aceptadas": [
+      "Ankara"
+    ],
+    "distractores": [
+      "Estambul",
+      "Esmirna",
+      "Antalya"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-071",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Nueva Zelanda?",
+    "respuesta": "Wellington",
+    "aceptadas": [
+      "Wellington"
+    ],
+    "distractores": [
+      "Auckland",
+      "Christchurch",
+      "Sídney"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-072",
+    "categoria": "geografia",
+    "pregunta": "Según la ONU, ¿qué país pasó a ser el más poblado del mundo en 2023?",
+    "respuesta": "India",
+    "aceptadas": [
+      "India"
+    ],
+    "distractores": [
+      "China",
+      "Estados Unidos",
+      "Indonesia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-073",
+    "categoria": "geografia",
+    "pregunta": "¿Qué dos países de Sudamérica no tienen salida al mar?",
+    "respuesta": "Bolivia y Paraguay",
+    "aceptadas": [
+      "Bolivia y Paraguay",
+      "Paraguay y Bolivia"
+    ],
+    "distractores": [
+      "Bolivia y Ecuador",
+      "Paraguay y Uruguay",
+      "Bolivia y Venezuela"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-074",
+    "categoria": "geografia",
+    "pregunta": "¿Qué estrecho separa el continente sudamericano de la isla Grande de Tierra del Fuego?",
+    "respuesta": "El estrecho de Magallanes",
+    "aceptadas": [
+      "El estrecho de Magallanes",
+      "Magallanes",
+      "Estrecho de Magallanes"
+    ],
+    "distractores": [
+      "El canal de Beagle",
+      "El estrecho de Gibraltar",
+      "El pasaje de Drake"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-075",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la provincia de Chubut?",
+    "respuesta": "Rawson",
+    "aceptadas": [
+      "Rawson"
+    ],
+    "distractores": [
+      "Comodoro Rivadavia",
+      "Trelew",
+      "Puerto Madryn"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-076",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la provincia de Misiones?",
+    "respuesta": "Posadas",
+    "aceptadas": [
+      "Posadas"
+    ],
+    "distractores": [
+      "Oberá",
+      "Puerto Iguazú",
+      "Eldorado"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-077",
+    "categoria": "geografia",
+    "pregunta": "¿Cómo se llama el punto más bajo de América, en la provincia de Santa Cruz?",
+    "respuesta": "Laguna del Carbón",
+    "aceptadas": [
+      "Laguna del Carbón"
+    ],
+    "distractores": [
+      "Salinas Grandes",
+      "Valle de la Muerte",
+      "Bajo del Gualicho"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-078",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina está la Quebrada de Humahuaca?",
+    "respuesta": "Jujuy",
+    "aceptadas": [
+      "Jujuy"
+    ],
+    "distractores": [
+      "Salta",
+      "Catamarca",
+      "Tucumán"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-079",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina están los Esteros del Iberá?",
+    "respuesta": "Corrientes",
+    "aceptadas": [
+      "Corrientes"
+    ],
+    "distractores": [
+      "Misiones",
+      "Entre Ríos",
+      "Chaco"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-080",
+    "categoria": "geografia",
+    "pregunta": "¿Qué cordillera se toma habitualmente como límite entre Europa y Asia?",
+    "respuesta": "Los montes Urales",
+    "aceptadas": [
+      "Los montes Urales",
+      "Urales",
+      "Montes Urales"
+    ],
+    "distractores": [
+      "Los Alpes",
+      "Los Cárpatos",
+      "Los Pirineos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-081",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río marca buena parte del límite entre la Argentina y Uruguay?",
+    "respuesta": "El río Uruguay",
+    "aceptadas": [
+      "El río Uruguay",
+      "Uruguay",
+      "Río Uruguay"
+    ],
+    "distractores": [
+      "El río Paraná",
+      "El río Paraguay",
+      "El río Pilcomayo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-082",
+    "categoria": "geografia",
+    "pregunta": "¿En qué provincia argentina está el Parque Nacional Talampaya?",
+    "respuesta": "La Rioja",
+    "aceptadas": [
+      "La Rioja"
+    ],
+    "distractores": [
+      "San Juan",
+      "Mendoza",
+      "Catamarca"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-083",
+    "categoria": "geografia",
+    "pregunta": "¿En qué país están las ruinas de Petra?",
+    "respuesta": "Jordania",
+    "aceptadas": [
+      "Jordania"
+    ],
+    "distractores": [
+      "Egipto",
+      "Siria",
+      "Israel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-084",
+    "categoria": "geografia",
+    "pregunta": "¿Qué estuario se forma por la unión de los ríos Paraná y Uruguay?",
+    "respuesta": "El Río de la Plata",
+    "aceptadas": [
+      "El Río de la Plata",
+      "Río de la Plata"
+    ],
+    "distractores": [
+      "El río Paraguay",
+      "El río Salado",
+      "El río Iguazú"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-085",
+    "categoria": "geografia",
+    "pregunta": "¿Qué país africano tiene como capital a Abuya?",
+    "respuesta": "Nigeria",
+    "aceptadas": [
+      "Nigeria"
+    ],
+    "distractores": [
+      "Ghana",
+      "Etiopía",
+      "Camerún"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-086",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la ciudad más poblada de Sudamérica?",
+    "respuesta": "San Pablo",
+    "aceptadas": [
+      "San Pablo",
+      "São Paulo",
+      "Sao Paulo"
+    ],
+    "distractores": [
+      "Buenos Aires",
+      "Lima",
+      "Bogotá"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-087",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es el río más largo de Europa?",
+    "respuesta": "El Volga",
+    "aceptadas": [
+      "El Volga",
+      "Volga"
+    ],
+    "distractores": [
+      "El Danubio",
+      "El Rin",
+      "El Dniéper"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-088",
+    "categoria": "geografia",
+    "pregunta": "¿Qué canal une el mar Mediterráneo con el mar Rojo?",
+    "respuesta": "El canal de Suez",
+    "aceptadas": [
+      "El canal de Suez",
+      "Suez",
+      "Canal de Suez"
+    ],
+    "distractores": [
+      "El canal de Panamá",
+      "El canal de Corinto",
+      "El canal de Kiel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-089",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Escocia?",
+    "respuesta": "Edimburgo",
+    "aceptadas": [
+      "Edimburgo"
+    ],
+    "distractores": [
+      "Glasgow",
+      "Aberdeen",
+      "Dundee"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-090",
+    "categoria": "geografia",
+    "pregunta": "¿En qué país está el salar de Uyuni?",
+    "respuesta": "Bolivia",
+    "aceptadas": [
+      "Bolivia"
+    ],
+    "distractores": [
+      "Chile",
+      "Perú",
+      "Argentina"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-091",
+    "categoria": "geografia",
+    "pregunta": "¿Qué salto de agua de Venezuela es el más alto del mundo?",
+    "respuesta": "El Salto Ángel",
+    "aceptadas": [
+      "El Salto Ángel",
+      "Salto Ángel"
+    ],
+    "distractores": [
+      "Las cataratas del Niágara",
+      "Las cataratas Victoria",
+      "Las cataratas del Iguazú"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-092",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la provincia de Entre Ríos?",
+    "respuesta": "Paraná",
+    "aceptadas": [
+      "Paraná"
+    ],
+    "distractores": [
+      "Concordia",
+      "Gualeguaychú",
+      "Concepción del Uruguay"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-093",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la provincia de La Pampa?",
+    "respuesta": "Santa Rosa",
+    "aceptadas": [
+      "Santa Rosa"
+    ],
+    "distractores": [
+      "General Pico",
+      "Toay",
+      "General Acha"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-094",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de Marruecos?",
+    "respuesta": "Rabat",
+    "aceptadas": [
+      "Rabat"
+    ],
+    "distractores": [
+      "Casablanca",
+      "Marrakech",
+      "Fez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-154",
+    "categoria": "geografia",
+    "pregunta": "¿Qué ciudad es la sede del poder ejecutivo de Sudáfrica?",
+    "respuesta": "Pretoria",
+    "aceptadas": [
+      "Pretoria"
+    ],
+    "distractores": [
+      "Johannesburgo",
+      "Durban",
+      "Port Elizabeth"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-155",
+    "categoria": "geografia",
+    "pregunta": "¿Qué río atraviesa la ciudad de Roma?",
+    "respuesta": "El Tíber",
+    "aceptadas": [
+      "El Tíber",
+      "Tíber"
+    ],
+    "distractores": [
+      "El Po",
+      "El Arno",
+      "El Danubio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-156",
+    "categoria": "geografia",
+    "pregunta": "¿Cuál es la capital de la India?",
+    "respuesta": "Nueva Delhi",
+    "aceptadas": [
+      "Nueva Delhi",
+      "Delhi"
+    ],
+    "distractores": [
+      "Bombay",
+      "Calcuta",
+      "Bangalore"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-157",
+    "categoria": "geografia",
+    "pregunta": "¿En qué país está el monte Kilimanjaro?",
+    "respuesta": "Tanzania",
+    "aceptadas": [
+      "Tanzania"
+    ],
+    "distractores": [
+      "Kenia",
+      "Etiopía",
+      "Uganda"
     ],
     "dificultad": 2
   }

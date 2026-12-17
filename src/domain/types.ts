@@ -38,6 +38,9 @@ export interface RespuestaRegistrada {
   readonly puntos: number;
 }
 
+/** Respuestas correctas y respondidas por id de categoria. */
+export type AciertosPorCategoria = Readonly<Record<string, { readonly bien: number; readonly total: number }>>;
+
 /** Lo que deja una partida terminada. */
 export interface ResultadoPartida {
   readonly modo: ModoJuego;
@@ -47,6 +50,8 @@ export interface ResultadoPartida {
   readonly racha: number;
   /** ISO 8601. */
   readonly fecha: string;
+  /** Aciertos de esta partida por categoria (se suman al acumulado de la persona). */
+  readonly porCategoria?: AciertosPorCategoria;
 }
 
 /**
@@ -63,4 +68,8 @@ export interface RegistroJugador {
   readonly mejorRacha: number;
   readonly intentosSupervivencia: number;
   readonly fechaMejorRacha: string | null;
+  /** Acumulado de todas sus partidas de 20, por categoria. */
+  readonly categoriasPartida: AciertosPorCategoria;
+  /** Acumulado de todas sus partidas de supervivencia, por categoria. */
+  readonly categoriasSupervivencia: AciertosPorCategoria;
 }

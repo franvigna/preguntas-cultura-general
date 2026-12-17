@@ -15,8 +15,9 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
   - **Top 20 preguntas**: el mayor puntaje en una partida de 20 (máximo 60).
 
   Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo.
+- **Detalle por categoría**: al tocar un nombre del top se abre un popup con el porcentaje de aciertos de esa persona en cada categoría, en barras. Suma todas sus partidas del modo de ese top.
 - **Reiniciar ranking**: solo para los administradores configurados en el panel del web part (campo *Administradores del ranking*).
-- **120 preguntas** en 6 categorías: Deportes, Entretenimiento, Historia, Geografía, Ciencia y tecnología, Actualidad. Salen de `data/banco_cultura_general_opciones.json`. Al practicar se priorizan las preguntas que todavía no viste.
+- **255 preguntas de dificultad media** en 6 categorías: Deportes, Entretenimiento, Historia, Geografía, Ciencia y tecnología, Actualidad. Salen de `data/banco_cultura_general_opciones.json` (las de dificultad intermedia, sin repetidas) y de `data/preguntas_adicionales.json`. Al practicar se priorizan las preguntas que todavía no viste.
 
 ## Reglas del concurso (referencia)
 
@@ -63,16 +64,16 @@ npm run build            # tests + bundle de producción + sharepoint/solution/p
 
 ## Lista `TriviaRanking`
 
-**Una fila por persona.** Columnas: `Title` (nombre), `JugadorLogin`, `MejorPuntaje`, `IntentosPartida`, `FechaMejorPuntaje`, `MejorRacha`, `IntentosSupervivencia` y `FechaMejorRacha`.
+**Una fila por persona.** Columnas: `Title` (nombre), `JugadorLogin`, `MejorPuntaje`, `IntentosPartida`, `FechaMejorPuntaje`, `MejorRacha`, `IntentosSupervivencia`, `FechaMejorRacha`, `CategoriasPartida` y `CategoriasSupervivencia`. Las dos últimas son texto con JSON (`{"historia":{"bien":3,"total":4}}`) y el web part las agrega solo a una lista existente cuando la abre alguien con permiso para crear columnas.
 
 Al terminar una partida, la app busca la fila de la persona (o la crea), suma el intento y **reescribe `MejorPuntaje` o `MejorRacha` solo si lo superó**. Si empata, no lo reescribe, así se conserva la fecha original, que sirve de desempate: a igual marca gana quien la logró primero.
 
 ## Agregar o corregir preguntas
 
-1. Editá `data/banco_cultura_general_opciones.json` (la fuente) y corré `node scripts/importar-banco.mjs`. El script reescribe `content/` y aplica los ajustes de `AJUSTES` (variantes aceptadas al escribir, preguntas solo con opciones, distractores corregidos) y descarta las de `REPETIDAS` (el mismo hecho preguntado dos veces). Formato resultante:
+1. Editá `data/banco_cultura_general_opciones.json` o `data/preguntas_adicionales.json` (las fuentes) y corré `node scripts/importar-banco.mjs`. Del banco original se descartan las preguntas "básica": todas tienen que ser de dificultad media. El script reescribe `content/` y aplica los ajustes de `AJUSTES` (variantes aceptadas al escribir, preguntas solo con opciones, distractores corregidos) y descarta las de `REPETIDAS` (el mismo hecho preguntado dos veces). Formato resultante:
    ```json
    { "id": "CG-001", "categoria": "deportes", "pregunta": "¿...?", "respuesta": "Respuesta",
-     "aceptadas": ["Respuesta", "variante"], "distractores": ["mal 1", "mal 2", "mal 3"], "dificultad": 1, "soloOpciones": false }
+     "aceptadas": ["Respuesta", "variante"], "distractores": ["mal 1", "mal 2", "mal 3"], "dificultad": 2, "soloOpciones": false }
    ```
 2. `npm run content:check`: valida ids únicos, 3 distractores distintos, que no haya duplicados, etc.
 3. `npm run content:build`: regenera `src/content/banco.generado.ts`, que es lo que se empaqueta. `npm start` y `npm run build` lo corren solos.

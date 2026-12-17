@@ -6,6 +6,7 @@ const TRAZOS = {
   olas: 'M3 8c2 0 2-1.5 4.5-1.5S10 8 12 8s2.5-1.5 4.5-1.5S19 8 21 8M3 13c2 0 2-1.5 4.5-1.5S10 13 12 13s2.5-1.5 4.5-1.5S19 13 21 13M3 18c2 0 2-1.5 4.5-1.5S10 18 12 18s2.5-1.5 4.5-1.5S19 18 21 18',
   diana: 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10zM12 11a1 1 0 1 0 0 2a1 1 0 0 0 0-2z',
   flecha: 'M5 12h14M13 6l6 6-6 6',
+  atras: 'M19 12H5M11 6l-6 6 6 6',
   refrescar: 'M20 11a8 8 0 0 0-14.5-4M4 5v4h4M4 13a8 8 0 0 0 14.5 4M20 19v-4h-4',
   trofeo: 'M8 4h8v5a4 4 0 0 1-8 0zM8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v4M8.5 20h7M10 17h4',
   check: 'M5 12.5l4.5 4.5L19 7.5',
@@ -13,7 +14,6 @@ const TRAZOS = {
   lapiz: 'M4 20l1-4 11-11 3 3L8 19zM14 7l3 3',
   lista: 'M9 6h11M9 12h11M9 18h11M4 6h2M4 12h2M4 18h2',
   alerta: 'M12 4l9 16H3zM12 10v4M12 17h.01',
-  estrella: 'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z',
   historia: 'M3 21h18M6 10v11M10 10v11M14 10v11M18 10v11M3 10l9-6 9 6z',
   geografia: 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',
   ciencia: 'M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 15h9',
@@ -56,22 +56,5 @@ export function IconoCategoria(props: { id: string; tam?: 'sm' | 'lg' }): JSX.El
     <svg className={clases} viewBox="0 0 24 24" aria-hidden="true">
       <path d={trazoCategoria(props.id)} />
     </svg>
-  );
-}
-
-export function Estrellas(props: { valor: number; maximo?: number }): JSX.Element {
-  const maximo = props.maximo ?? 3;
-  const items: JSX.Element[] = [];
-  for (let i = 0; i < maximo; i++) {
-    items.push(
-      <svg key={i} className={`${styles.star} ${i < props.valor ? styles.starOn : styles.starOff}`} viewBox="0 0 24 24" aria-hidden="true">
-        <path d={TRAZOS.estrella} />
-      </svg>,
-    );
-  }
-  return (
-    <span className={styles.stars} role="img" aria-label={`Dificultad ${props.valor} de ${maximo}`}>
-      {items}
-    </span>
   );
 }

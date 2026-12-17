@@ -1,4 +1,4 @@
-import type { RegistroJugador, ResultadoPartida } from './types';
+import type { AciertosPorCategoria, RegistroJugador, RespuestaRegistrada, ResultadoPartida } from './types';
 
 export interface Jugador {
   readonly login: string;
@@ -23,7 +23,30 @@ export function registroVacio(j: Jugador): RegistroJugador {
     mejorRacha: 0,
     intentosSupervivencia: 0,
     fechaMejorRacha: null,
+    categoriasPartida: {},
+    categoriasSupervivencia: {},
   };
+}
+
+/** Aciertos por categoria de una partida. */
+export function aciertosPorCategoria(respuestas: readonly RespuestaRegistrada[]): AciertosPorCategoria {
+  const r: Record<string, { bien: number; total: number }> = {};
+  for (const x of respuestas) {
+    const c = r[x.categoria] ?? { bien: 0, total: 0 };
+    r[x.categoria] = { bien: c.bien + (x.correcta ? 1 : 0), total: c.total + 1 };
+  }
+  return r;
+}
+
+export function sumarCategorias(a: AciertosPorCategoria, b: AciertosPorCategoria | undefined): AciertosPorCategoria {
+  if (!b) return a;
+  const r: Record<string, { bien: number; total: number }> = { ...a };
+  for (const cat of Object.keys(b)) {
+    const v = b[cat];
+    const c = r[cat] ?? { bien: 0, total: 0 };
+    r[cat] = { bien: c.bien + v.bien, total: c.total + v.total };
+  }
+  return r;
 }
 
 /**
@@ -41,6 +64,7 @@ export function actualizarRegistro(previo: RegistroJugador | null, jugador: Juga
         intentosSupervivencia: base.intentosSupervivencia + 1,
         mejorRacha: supera ? r.racha : base.mejorRacha,
         fechaMejorRacha: supera ? r.fecha : base.fechaMejorRacha,
+        categoriasSupervivencia: sumarCategorias(base.categoriasSupervivencia, r.porCategoria),
       },
       nuevoRecord: supera,
       mejorAnterior: primero ? null : base.mejorRacha,
@@ -54,6 +78,7 @@ export function actualizarRegistro(previo: RegistroJugador | null, jugador: Juga
       intentosPartida: base.intentosPartida + 1,
       mejorPuntaje: supera ? r.puntaje : base.mejorPuntaje,
       fechaMejorPuntaje: supera ? r.fecha : base.fechaMejorPuntaje,
+      categoriasPartida: sumarCategorias(base.categoriasPartida, r.porCategoria),
     },
     nuevoRecord: supera,
     mejorAnterior: primero ? null : base.mejorPuntaje,

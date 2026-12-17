@@ -32,7 +32,8 @@ for (const cat of categorias) {
     if (p.categoria !== cat.id) errores.push(`${donde}: categoria "${p.categoria}" no coincide con el archivo`);
     if (ids.has(p.id)) errores.push(`${donde}: id duplicado`);
     ids.add(p.id);
-    if (![1, 2, 3].includes(p.dificultad)) errores.push(`${donde}: dificultad ${p.dificultad}; tiene que ser 1, 2 o 3`);
+    // Decision: todo el banco es de dificultad media.
+    if (p.dificultad !== 2) errores.push(`${donde}: dificultad ${p.dificultad}; todas las preguntas deben ser de dificultad media (2)`);
     if (p.soloOpciones !== undefined && typeof p.soloOpciones !== 'boolean') errores.push(`${donde}: soloOpciones tiene que ser true o false`);
     if (!Array.isArray(p.aceptadas) || p.aceptadas.length === 0) errores.push(`${donde}: sin aceptadas`);
     else if (!p.aceptadas.some((a) => norm(a) === norm(p.respuesta))) errores.push(`${donde}: aceptadas no incluye la respuesta`);

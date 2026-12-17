@@ -6,12 +6,18 @@ import { RankingEnMemoria } from '../src/infra/ranking-repo';
 const reg = (extra: Partial<RegistroJugador> = {}): RegistroJugador => ({
   login: 'ana', nombre: 'Ana',
   mejorPuntaje: 40, intentosPartida: 3, fechaMejorPuntaje: '2026-12-16T10:00:00Z',
-  mejorRacha: 7, intentosSupervivencia: 2, fechaMejorRacha: '2026-12-16T11:00:00Z', ...extra,
+  mejorRacha: 7, intentosSupervivencia: 2, fechaMejorRacha: '2026-12-16T11:00:00Z',
+  categoriasPartida: { historia: { bien: 3, total: 4 } }, categoriasSupervivencia: { deportes: { bien: 5, total: 6 } }, ...extra,
 });
 
 describe('reinicio del ranking', () => {
   it('reiniciar la partida conserva la supervivencia', () => {
     expect(reiniciarRegistro(reg(), 'partida')).toMatchObject({ mejorPuntaje: 0, intentosPartida: 0, fechaMejorPuntaje: null, mejorRacha: 7, intentosSupervivencia: 2 });
+  });
+
+  it('reiniciar un modo borra sus aciertos por categoria y conserva los del otro', () => {
+    expect(reiniciarRegistro(reg(), 'partida')).toMatchObject({ categoriasPartida: {}, categoriasSupervivencia: { deportes: { bien: 5, total: 6 } } });
+    expect(reiniciarRegistro(reg(), 'supervivencia')).toMatchObject({ categoriasSupervivencia: {}, categoriasPartida: { historia: { bien: 3, total: 4 } } });
   });
 
   it('reiniciar supervivencia conserva la partida', () => {

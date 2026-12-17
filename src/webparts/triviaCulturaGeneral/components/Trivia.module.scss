@@ -105,24 +105,6 @@
   width: 24px;
   height: 24px;
 }
-.trivia .star {
-  width: 18px;
-  height: 18px;
-  stroke-width: 1.6;
-  stroke-linejoin: round;
-}
-.trivia .starOn {
-  fill: var(--g600);
-  stroke: var(--g600);
-}
-.trivia .starOff {
-  fill: none;
-  stroke: #b6bcc6;
-}
-.trivia .stars {
-  display: inline-flex;
-  gap: 2px;
-}
 
 /* botones y links */
 .trivia .btn {
@@ -1258,6 +1240,214 @@
 }
 
 /* adaptable: reacciona al ancho de la columna del web part, no de la ventana */
+/* detalle de una persona del top (popup) */
+.trivia .playerButton {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 32px;
+  margin: -4px -8px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.trivia .playerButton:hover .playerName > span:first-child {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.trivia .playerButton:focus-visible {
+  outline: 2px solid var(--g700);
+  outline-offset: 2px;
+}
+.trivia.modalLayer {
+  padding: 0;
+  container-type: normal;
+  background: transparent;
+}
+.trivia .modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(17, 24, 39, 0.45);
+}
+.trivia .modal {
+  width: min(520px, 100%);
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: 0 20px 40px rgba(16, 24, 40, 0.18);
+}
+.trivia .modalConfirm {
+  width: min(420px, 100%);
+}
+.trivia .modalText {
+  margin: 8px 0 0;
+  font-size: 15px;
+  color: var(--muted-strong);
+}
+.trivia .modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.trivia .backButton {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  margin-left: -4px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.trivia .backButton:hover {
+  background: #f3f4f6;
+}
+.trivia .backButton:focus-visible {
+  outline: 2px solid var(--g700);
+  outline-offset: 2px;
+}
+.trivia .modalHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.trivia .modalEyebrow {
+  margin: 0 0 2px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--g800);
+}
+.trivia .modalTitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.trivia .modalClose {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted-strong);
+  cursor: pointer;
+}
+.trivia .modalClose:hover {
+  background: #f3f4f6;
+}
+.trivia .modalClose:focus-visible {
+  outline: 2px solid var(--g700);
+  outline-offset: 2px;
+}
+.trivia .modalStats {
+  display: flex;
+  gap: 32px;
+  margin: 16px 0 24px;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  background: var(--soft);
+}
+.trivia .modalStats dt {
+  font-size: 12px;
+  color: var(--muted);
+}
+.trivia .modalStats dd {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.trivia .detailList {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.trivia .detailRow {
+  display: grid;
+  grid-template-columns: 28px 132px minmax(0, 1fr) 76px;
+  align-items: center;
+  gap: 12px;
+}
+.trivia .detailName {
+  font-size: 14px;
+}
+.trivia .detailTrack {
+  display: block;
+  height: 12px;
+  border-radius: 4px;
+  background: var(--track);
+  overflow: hidden;
+}
+.trivia .detailFill {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--g500);
+}
+.trivia .detailValue {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.trivia .detailPct {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.trivia .detailCount {
+  font-size: 12px;
+  color: var(--muted);
+}
+.trivia .modalNote {
+  margin: 16px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.trivia .modalEmpty {
+  margin: 0;
+  padding: 16px;
+  border-radius: var(--radius);
+  background: var(--soft);
+  font-size: 14px;
+  color: var(--muted-strong);
+}
+@media (max-width: 480px) {
+  .trivia .detailRow {
+    grid-template-columns: 28px minmax(0, 1fr) 76px;
+  }
+  .trivia .detailTrack {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
 @container trivia (max-width: 640px) {
   .trivia .heroTitle {
     font-size: 32px;

@@ -634,5 +634,195 @@
       "Los estuarios"
     ],
     "dificultad": 2
+  },
+  {
+    "id": "CGX-124",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país fue sede de los Juegos Olímpicos de invierno de 2026?",
+    "respuesta": "Italia",
+    "aceptadas": [
+      "Italia"
+    ],
+    "distractores": [
+      "Francia",
+      "Suiza",
+      "Austria"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-125",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país se incorporó a la OTAN en marzo de 2024?",
+    "respuesta": "Suecia",
+    "aceptadas": [
+      "Suecia"
+    ],
+    "distractores": [
+      "Finlandia",
+      "Ucrania",
+      "Austria"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-126",
+    "categoria": "actualidad",
+    "pregunta": "¿Cuántos países integran la Unión Europea desde la salida del Reino Unido?",
+    "respuesta": "27",
+    "aceptadas": [
+      "27",
+      "Veintisiete"
+    ],
+    "distractores": [
+      "25",
+      "28",
+      "30"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-127",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país logró en 2023 el primer alunizaje cerca del polo sur de la Luna?",
+    "respuesta": "India",
+    "aceptadas": [
+      "India"
+    ],
+    "distractores": [
+      "China",
+      "Japón",
+      "Rusia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-128",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué fabricante de chips superó en 2024 los 3 billones de dólares de capitalización, impulsado por la inteligencia artificial?",
+    "respuesta": "Nvidia",
+    "aceptadas": [
+      "Nvidia"
+    ],
+    "distractores": [
+      "Intel",
+      "AMD",
+      "Qualcomm"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-129",
+    "categoria": "actualidad",
+    "pregunta": "¿En qué ciudad se entrega el Premio Nobel de la Paz?",
+    "respuesta": "Oslo",
+    "aceptadas": [
+      "Oslo"
+    ],
+    "distractores": [
+      "Estocolmo",
+      "Ginebra",
+      "Copenhague"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-130",
+    "categoria": "actualidad",
+    "pregunta": "¿Cómo se llamaba el cardenal argentino elegido papa en 2013?",
+    "respuesta": "Jorge Mario Bergoglio",
+    "aceptadas": [
+      "Jorge Mario Bergoglio",
+      "Bergoglio",
+      "Jorge Bergoglio",
+      "Francisco",
+      "Papa Francisco"
+    ],
+    "distractores": [
+      "Leonardo Sandri",
+      "Eduardo Pironio",
+      "Estanislao Karlic"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-131",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué nombre eligió Robert Prevost al ser elegido papa en mayo de 2025?",
+    "respuesta": "León XIV",
+    "aceptadas": [
+      "León XIV",
+      "León 14",
+      "Leon XIV"
+    ],
+    "distractores": [
+      "Francisco II",
+      "Juan Pablo III",
+      "Pío XIII"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-132",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país anunció en 2017 su salida del Acuerdo de París y volvió a sumarse en 2021?",
+    "respuesta": "Estados Unidos",
+    "aceptadas": [
+      "Estados Unidos",
+      "EEUU",
+      "EE. UU."
+    ],
+    "distractores": [
+      "Brasil",
+      "China",
+      "Rusia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-133",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué criptomoneda adoptó El Salvador como moneda de curso legal en 2021?",
+    "respuesta": "Bitcoin",
+    "aceptadas": [
+      "Bitcoin",
+      "BTC"
+    ],
+    "distractores": [
+      "Ethereum",
+      "Dogecoin",
+      "Tether"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-134",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país organizará el Mundial de fútbol 2030 junto con España y Portugal?",
+    "respuesta": "Marruecos",
+    "aceptadas": [
+      "Marruecos"
+    ],
+    "distractores": [
+      "Argelia",
+      "Egipto",
+      "Túnez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-135",
+    "categoria": "actualidad",
+    "pregunta": "¿Qué país fue sede de la cumbre de líderes del G20 de 2024?",
+    "respuesta": "Brasil",
+    "aceptadas": [
+      "Brasil"
+    ],
+    "distractores": [
+      "Argentina",
+      "India",
+      "Indonesia"
+    ],
+    "dificultad": 2
   }
 ]

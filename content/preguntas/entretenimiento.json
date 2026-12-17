@@ -1,113 +1,5 @@
 [
   {
-    "id": "CG-013",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Cómo se llama el café donde se reúnen los protagonistas de Friends?",
-    "respuesta": "Central Perk",
-    "aceptadas": [
-      "Central Perk"
-    ],
-    "distractores": [
-      "The Bronze",
-      "Café Nervosa",
-      "The Peach Pit"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-014",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Qué banda británica publicó el álbum Abbey Road?",
-    "respuesta": "The Beatles",
-    "aceptadas": [
-      "The Beatles",
-      "Beatles"
-    ],
-    "distractores": [
-      "Led Zeppelin",
-      "Pink Floyd",
-      "Soda Stereo"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-016",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Qué película argentina ganó el Oscar a mejor película extranjera en 1986?",
-    "respuesta": "La historia oficial",
-    "aceptadas": [
-      "La historia oficial"
-    ],
-    "distractores": [
-      "Emilia Pérez",
-      "El hijo de la novia",
-      "El padrino"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-017",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Quién creó a Mickey Mouse junto con Ub Iwerks?",
-    "respuesta": "Walt Disney",
-    "aceptadas": [
-      "Walt Disney"
-    ],
-    "distractores": [
-      "Ub Iwerks",
-      "Max Fleischer",
-      "Roy O. Disney"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-018",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Qué cantante es conocido como el Rey del Pop?",
-    "respuesta": "Michael Jackson",
-    "aceptadas": [
-      "Michael Jackson",
-      "Jackson"
-    ],
-    "distractores": [
-      "Beyoncé",
-      "Rihanna",
-      "Amy Winehouse"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-019",
-    "categoria": "entretenimiento",
-    "pregunta": "¿En qué saga cinematográfica aparece el personaje Darth Vader?",
-    "respuesta": "Star Wars",
-    "aceptadas": [
-      "Star Wars",
-      "La guerra de las galaxias"
-    ],
-    "distractores": [
-      "Indiana Jones",
-      "El Señor de los Anillos",
-      "Star Trek"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-020",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Qué película de 2023 se convirtió en un fenómeno mundial junto con Oppenheimer?",
-    "respuesta": "Barbie",
-    "aceptadas": [
-      "Barbie"
-    ],
-    "distractores": [
-      "Nueve reinas",
-      "Argentina, 1985",
-      "Titanic"
-    ],
-    "dificultad": 1
-  },
-  {
     "id": "CG-073",
     "categoria": "entretenimiento",
     "pregunta": "¿Qué banda publicó el álbum The Dark Side of the Moon?",
@@ -467,6 +359,297 @@
       "Robert De Niro",
       "Al Pacino",
       "David Schwimmer"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-026",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué película argentina ganó el Oscar a mejor película extranjera en 2010?",
+    "respuesta": "El secreto de sus ojos",
+    "aceptadas": [
+      "El secreto de sus ojos"
+    ],
+    "distractores": [
+      "Relatos salvajes",
+      "Nueve reinas",
+      "Argentina, 1985"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-027",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué película argentina de 2014, dirigida por Damián Szifron, reúne seis historias independientes?",
+    "respuesta": "Relatos salvajes",
+    "aceptadas": [
+      "Relatos salvajes"
+    ],
+    "distractores": [
+      "El secreto de sus ojos",
+      "Nueve reinas",
+      "El ciudadano ilustre"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-028",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó al fiscal Julio Strassera en la película \"Argentina, 1985\"?",
+    "respuesta": "Ricardo Darín",
+    "aceptadas": [
+      "Ricardo Darín",
+      "Darín"
+    ],
+    "distractores": [
+      "Guillermo Francella",
+      "Peter Lanzani",
+      "Oscar Martínez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-029",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda de rock argentina tuvo como cantante al Indio Solari?",
+    "respuesta": "Patricio Rey y sus Redonditos de Ricota",
+    "aceptadas": [
+      "Patricio Rey y sus Redonditos de Ricota",
+      "Los Redondos",
+      "Redondos",
+      "Los Redonditos de Ricota",
+      "Redonditos de Ricota"
+    ],
+    "distractores": [
+      "Los Fabulosos Cadillacs",
+      "Sumo",
+      "Los Piojos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-030",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué serie de HBO está basada en los libros de \"Canción de hielo y fuego\"?",
+    "respuesta": "Game of Thrones",
+    "aceptadas": [
+      "Game of Thrones",
+      "Juego de tronos"
+    ],
+    "distractores": [
+      "The Witcher",
+      "Vikingos",
+      "The Last Kingdom"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-031",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda británica grabó la canción \"Wonderwall\"?",
+    "respuesta": "Oasis",
+    "aceptadas": [
+      "Oasis"
+    ],
+    "distractores": [
+      "Blur",
+      "Radiohead",
+      "Coldplay"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-032",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué serie española sigue a una banda que asalta la Fábrica Nacional de Moneda y Timbre?",
+    "respuesta": "La casa de papel",
+    "aceptadas": [
+      "La casa de papel",
+      "Casa de papel",
+      "Money Heist"
+    ],
+    "distractores": [
+      "Élite",
+      "Narcos",
+      "Vis a vis"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-033",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico argentino formó parte de Sui Generis y de Serú Girán?",
+    "respuesta": "Charly García",
+    "aceptadas": [
+      "Charly García",
+      "Charly"
+    ],
+    "distractores": [
+      "Luis Alberto Spinetta",
+      "Fito Páez",
+      "León Gieco"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-034",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué productor argentino grabó en 2023 una \"Music Session\" con Shakira que batió récords de reproducciones?",
+    "respuesta": "Bizarrap",
+    "aceptadas": [
+      "Bizarrap",
+      "Bzrp"
+    ],
+    "distractores": [
+      "Duki",
+      "Tiago PZK",
+      "Paulo Londra"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-035",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué artista española publicó el álbum \"Motomami\" en 2022?",
+    "respuesta": "Rosalía",
+    "aceptadas": [
+      "Rosalía"
+    ],
+    "distractores": [
+      "Shakira",
+      "Karol G",
+      "Aitana"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-036",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué personaje interpretó Heath Ledger en \"Batman: el caballero de la noche\" (2008)?",
+    "respuesta": "El Guasón",
+    "aceptadas": [
+      "El Guasón",
+      "Guasón",
+      "Joker",
+      "El Joker"
+    ],
+    "distractores": [
+      "Dos Caras",
+      "El Pingüino",
+      "El Espantapájaros"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-147",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Quién dirigió \"El padrino\" (1972)?",
+    "respuesta": "Francis Ford Coppola",
+    "aceptadas": [
+      "Francis Ford Coppola",
+      "Coppola"
+    ],
+    "distractores": [
+      "Martin Scorsese",
+      "Brian De Palma",
+      "Sergio Leone"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-148",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué banda irlandesa tiene a Bono como cantante?",
+    "respuesta": "U2",
+    "aceptadas": [
+      "U2"
+    ],
+    "distractores": [
+      "The Cranberries",
+      "Coldplay",
+      "Oasis"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-149",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué músico rosarino publicó el disco \"El amor después del amor\" (1992)?",
+    "respuesta": "Fito Páez",
+    "aceptadas": [
+      "Fito Páez",
+      "Fito",
+      "Páez"
+    ],
+    "distractores": [
+      "Charly García",
+      "Andrés Calamaro",
+      "Gustavo Cerati"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-150",
+    "categoria": "entretenimiento",
+    "pregunta": "¿En qué ciudad ficticia vive Batman?",
+    "respuesta": "Ciudad Gótica",
+    "aceptadas": [
+      "Ciudad Gótica",
+      "Gotham",
+      "Gotham City"
+    ],
+    "distractores": [
+      "Metrópolis",
+      "Star City",
+      "Central City"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-151",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué estudio de animación produjo \"Shrek\" (2001)?",
+    "respuesta": "DreamWorks",
+    "aceptadas": [
+      "DreamWorks",
+      "DreamWorks Animation"
+    ],
+    "distractores": [
+      "Pixar",
+      "Disney",
+      "Illumination"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-152",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué compositor escribió \"Las cuatro estaciones\"?",
+    "respuesta": "Antonio Vivaldi",
+    "aceptadas": [
+      "Antonio Vivaldi",
+      "Vivaldi"
+    ],
+    "distractores": [
+      "Johann Sebastian Bach",
+      "Wolfgang Amadeus Mozart",
+      "Georg Friedrich Händel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-153",
+    "categoria": "entretenimiento",
+    "pregunta": "¿Qué actor interpretó a Mamá Cora en \"Esperando la carroza\" (1985)?",
+    "respuesta": "Antonio Gasalla",
+    "aceptadas": [
+      "Antonio Gasalla",
+      "Gasalla"
+    ],
+    "distractores": [
+      "Luis Brandoni",
+      "Julio De Grazia",
+      "Juan Manuel Tenuta"
     ],
     "dificultad": 2
   }

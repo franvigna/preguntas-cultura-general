@@ -1,80 +1,5 @@
 [
   {
-    "id": "CG-041",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el símbolo químico del oro?",
-    "respuesta": "Au",
-    "aceptadas": [
-      "Au"
-    ],
-    "distractores": [
-      "Cu",
-      "Fe",
-      "Ag"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-042",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
-    "respuesta": "Marte",
-    "aceptadas": [
-      "Marte"
-    ],
-    "distractores": [
-      "Neptuno",
-      "Venus",
-      "Saturno"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-043",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuántos huesos tiene aproximadamente un adulto?",
-    "respuesta": "206",
-    "aceptadas": [
-      "206"
-    ],
-    "distractores": [
-      "212",
-      "196",
-      "208"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-046",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
-    "respuesta": "La piel",
-    "aceptadas": [
-      "La piel"
-    ],
-    "distractores": [
-      "El hígado",
-      "El cerebro",
-      "El corazón"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-049",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué significa ADN?",
-    "respuesta": "Ácido desoxirribonucleico",
-    "aceptadas": [
-      "Ácido desoxirribonucleico"
-    ],
-    "distractores": [
-      "Ácido ribonucleico",
-      "Adenosín trifosfato",
-      "Ácido aminoacético"
-    ],
-    "dificultad": 1
-  },
-  {
     "id": "CG-124",
     "categoria": "ciencia-y-tecnologia",
     "pregunta": "¿Qué gas absorben las plantas durante la fotosíntesis?",
@@ -185,6 +110,561 @@
       "El pascal",
       "El amperio",
       "El voltio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-095",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el elemento químico más abundante del universo?",
+    "respuesta": "El hidrógeno",
+    "aceptadas": [
+      "El hidrógeno",
+      "Hidrógeno"
+    ],
+    "distractores": [
+      "El helio",
+      "El oxígeno",
+      "El carbono"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-096",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿En qué planeta del sistema solar un día dura más que un año?",
+    "respuesta": "Venus",
+    "aceptadas": [
+      "Venus"
+    ],
+    "distractores": [
+      "Mercurio",
+      "Marte",
+      "Neptuno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-097",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuántos planetas tiene el sistema solar?",
+    "respuesta": "8",
+    "aceptadas": [
+      "8",
+      "Ocho"
+    ],
+    "distractores": [
+      "7",
+      "9",
+      "10"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-098",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué sabio griego enunció el principio sobre el empuje que recibe un cuerpo sumergido en un fluido?",
+    "respuesta": "Arquímedes",
+    "aceptadas": [
+      "Arquímedes"
+    ],
+    "distractores": [
+      "Pitágoras",
+      "Euclides",
+      "Tales de Mileto"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-099",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científica fue la primera persona en ganar dos premios Nobel?",
+    "respuesta": "Marie Curie",
+    "aceptadas": [
+      "Marie Curie",
+      "Curie",
+      "Madame Curie",
+      "María Curie"
+    ],
+    "distractores": [
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Ada Lovelace"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-100",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿A qué velocidad viaja aproximadamente la luz en el vacío?",
+    "respuesta": "300.000 km/s",
+    "aceptadas": [
+      "300.000 km/s",
+      "300000",
+      "300.000",
+      "300000 km/s"
+    ],
+    "distractores": [
+      "30.000 km/s",
+      "3.000.000 km/s",
+      "150.000 km/s"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-101",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
+    "respuesta": "El nitrógeno",
+    "aceptadas": [
+      "El nitrógeno",
+      "Nitrógeno"
+    ],
+    "distractores": [
+      "El oxígeno",
+      "El dióxido de carbono",
+      "El argón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-102",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico argentino ganó el premio Nobel de Medicina en 1947?",
+    "respuesta": "Bernardo Houssay",
+    "aceptadas": [
+      "Bernardo Houssay",
+      "Houssay"
+    ],
+    "distractores": [
+      "Luis F. Leloir",
+      "César Milstein",
+      "René Favaloro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-103",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es la glándula más grande del cuerpo humano?",
+    "respuesta": "El hígado",
+    "aceptadas": [
+      "El hígado",
+      "Hígado"
+    ],
+    "distractores": [
+      "El páncreas",
+      "La tiroides",
+      "El bazo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-104",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuántos cromosomas tiene normalmente una célula humana?",
+    "respuesta": "46",
+    "aceptadas": [
+      "46",
+      "46 cromosomas",
+      "Cuarenta y seis"
+    ],
+    "distractores": [
+      "42",
+      "44",
+      "48"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-105",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué grupo sanguíneo se considera donante universal de glóbulos rojos?",
+    "respuesta": "0 negativo",
+    "aceptadas": [
+      "0 negativo",
+      "O negativo",
+      "Cero negativo"
+    ],
+    "distractores": [
+      "AB positivo",
+      "B negativo",
+      "0 positivo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-106",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué unidad se usa para medir la potencia eléctrica?",
+    "respuesta": "El vatio",
+    "aceptadas": [
+      "El vatio",
+      "Vatio",
+      "Watt",
+      "Watts"
+    ],
+    "distractores": [
+      "El voltio",
+      "El amperio",
+      "El ohmio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-107",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuántas cavidades (aurículas y ventrículos) tiene el corazón humano?",
+    "respuesta": "4",
+    "aceptadas": [
+      "4",
+      "Cuatro"
+    ],
+    "distractores": [
+      "2",
+      "3",
+      "6"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-108",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico argentino ganó el premio Nobel de Química en 1970?",
+    "respuesta": "Luis Federico Leloir",
+    "aceptadas": [
+      "Luis Federico Leloir",
+      "Leloir",
+      "Luis F. Leloir"
+    ],
+    "distractores": [
+      "Bernardo Houssay",
+      "César Milstein",
+      "René Favaloro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-109",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué astrónomo propuso en el siglo XVI que la Tierra gira alrededor del Sol?",
+    "respuesta": "Nicolás Copérnico",
+    "aceptadas": [
+      "Nicolás Copérnico",
+      "Copérnico"
+    ],
+    "distractores": [
+      "Claudio Ptolomeo",
+      "Tycho Brahe",
+      "Aristóteles"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-110",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es la estrella más cercana a la Tierra?",
+    "respuesta": "El Sol",
+    "aceptadas": [
+      "El Sol",
+      "Sol"
+    ],
+    "distractores": [
+      "Próxima Centauri",
+      "Sirio",
+      "Betelgeuse"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-111",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico argentino ganó el Nobel de Medicina en 1984 por sus trabajos sobre anticuerpos monoclonales?",
+    "respuesta": "César Milstein",
+    "aceptadas": [
+      "César Milstein",
+      "Milstein"
+    ],
+    "distractores": [
+      "Bernardo Houssay",
+      "Luis F. Leloir",
+      "Ramón Carrillo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-112",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Quién creó la World Wide Web?",
+    "respuesta": "Tim Berners-Lee",
+    "aceptadas": [
+      "Tim Berners-Lee",
+      "Berners-Lee",
+      "Tim Berners Lee"
+    ],
+    "distractores": [
+      "Vint Cerf",
+      "Bill Gates",
+      "Linus Torvalds"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-113",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué metal es líquido a temperatura ambiente?",
+    "respuesta": "El mercurio",
+    "aceptadas": [
+      "El mercurio",
+      "Mercurio"
+    ],
+    "distractores": [
+      "El plomo",
+      "El aluminio",
+      "El estaño"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-114",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué unidad se usa para medir la frecuencia?",
+    "respuesta": "El hercio",
+    "aceptadas": [
+      "El hercio",
+      "Hercio",
+      "Hertz",
+      "Hz"
+    ],
+    "distractores": [
+      "El julio",
+      "El newton",
+      "El pascal"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-115",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el pH del agua pura a 25 °C?",
+    "respuesta": "7",
+    "aceptadas": [
+      "7",
+      "Siete"
+    ],
+    "distractores": [
+      "0",
+      "5",
+      "14"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-116",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿En qué año presentó Apple el primer iPhone?",
+    "respuesta": "2007",
+    "aceptadas": [
+      "2007"
+    ],
+    "distractores": [
+      "2004",
+      "2010",
+      "2012"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-117",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué órgano del cuerpo humano produce la insulina?",
+    "respuesta": "El páncreas",
+    "aceptadas": [
+      "El páncreas",
+      "Páncreas"
+    ],
+    "distractores": [
+      "El hígado",
+      "Los riñones",
+      "El estómago"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-118",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué físico británico, autor de \"Breve historia del tiempo\", es famoso por sus estudios sobre los agujeros negros?",
+    "respuesta": "Stephen Hawking",
+    "aceptadas": [
+      "Stephen Hawking",
+      "Hawking"
+    ],
+    "distractores": [
+      "Carl Sagan",
+      "Richard Feynman",
+      "Neil deGrasse Tyson"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-119",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué gas forma en la estratosfera la capa que nos protege de la radiación ultravioleta?",
+    "respuesta": "El ozono",
+    "aceptadas": [
+      "El ozono",
+      "Ozono",
+      "O3"
+    ],
+    "distractores": [
+      "El nitrógeno",
+      "El metano",
+      "El argón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-120",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿En qué parte de la célula eucariota se encuentra el ADN cromosómico?",
+    "respuesta": "El núcleo",
+    "aceptadas": [
+      "El núcleo",
+      "Núcleo"
+    ],
+    "distractores": [
+      "La mitocondria",
+      "El ribosoma",
+      "La membrana plasmática"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-121",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué químico ruso presentó la tabla periódica de los elementos en 1869?",
+    "respuesta": "Dmitri Mendeléyev",
+    "aceptadas": [
+      "Dmitri Mendeléyev",
+      "Mendeléyev",
+      "Mendeleiev",
+      "Mendeleev"
+    ],
+    "distractores": [
+      "Antoine Lavoisier",
+      "John Dalton",
+      "Niels Bohr"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-122",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué significa la sigla CPU?",
+    "respuesta": "Unidad central de procesamiento",
+    "aceptadas": [
+      "Unidad central de procesamiento",
+      "Central Processing Unit",
+      "Procesador"
+    ],
+    "distractores": [
+      "Unidad de control periférico",
+      "Computadora personal unificada",
+      "Centro de programas utilitarios"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-123",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué lenguaje se usa para definir la estructura de las páginas web?",
+    "respuesta": "HTML",
+    "aceptadas": [
+      "HTML"
+    ],
+    "distractores": [
+      "CSS",
+      "Python",
+      "SQL"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-136",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico italiano descubrió en 1610 las cuatro lunas mayores de Júpiter?",
+    "respuesta": "Galileo Galilei",
+    "aceptadas": [
+      "Galileo Galilei",
+      "Galileo"
+    ],
+    "distractores": [
+      "Johannes Kepler",
+      "Giordano Bruno",
+      "Tycho Brahe"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-137",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Contra qué enfermedad desarrolló Edward Jenner la primera vacuna, a fines del siglo XVIII?",
+    "respuesta": "La viruela",
+    "aceptadas": [
+      "La viruela",
+      "Viruela"
+    ],
+    "distractores": [
+      "La rabia",
+      "La poliomielitis",
+      "El sarampión"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-138",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el satélite natural más grande del sistema solar?",
+    "respuesta": "Ganímedes",
+    "aceptadas": [
+      "Ganímedes",
+      "Ganimedes"
+    ],
+    "distractores": [
+      "Titán",
+      "Ío",
+      "La Luna"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-139",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico describió en 1953 la estructura de doble hélice del ADN junto con Francis Crick?",
+    "respuesta": "James Watson",
+    "aceptadas": [
+      "James Watson",
+      "Watson"
+    ],
+    "distractores": [
+      "Linus Pauling",
+      "Gregor Mendel",
+      "Louis Pasteur"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-140",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿En qué año se lanzó ChatGPT al público?",
+    "respuesta": "2022",
+    "aceptadas": [
+      "2022"
+    ],
+    "distractores": [
+      "2019",
+      "2020",
+      "2023"
     ],
     "dificultad": 2
   }

@@ -13,7 +13,8 @@ import { PREGUNTAS_POR_PARTIDA, PUNTOS_ESCRITA, PUNTOS_OPCIONES, resumir } from 
 import { elegir } from '../../../domain/random';
 import { planificarGiro, type PlanGiro } from '../../../domain/ruleta-math';
 import type { Categoria, ModoJuego, ModoRespuesta, Pregunta } from '../../../domain/types';
-import { Estrellas, Icono, IconoCategoria } from './Iconos';
+import { Icono, IconoCategoria } from './Iconos';
+import { Modal } from './Modal';
 import { Ruleta } from './Ruleta';
 import styles from './Trivia.module.scss';
 
@@ -63,6 +64,10 @@ export function Juego(props: JuegoProps): JSX.Element {
   const ids = React.useMemo(() => categorias.map((c) => c.id), [categorias]);
   const [estado, setEstado] = React.useState<EstadoPartida>(() => nuevaPartida(modo));
   const [fase, setFase] = React.useState<Fase>('ruleta');
+  /** Popup de "¿Querés volver?": mientras está abierto, los atajos del juego no responden. */
+  const [confirmandoSalida, setConfirmandoSalida] = React.useState(false);
+  const cancelarSalida = React.useCallback(() => setConfirmandoSalida(false), []);
+  const refCancelar = React.useRef<HTMLButtonElement>(null);
   const [rot, setRot] = React.useState(0);
   const [giro, setGiro] = React.useState<PlanGiro | null>(null);
   const [ganador, setGanador] = React.useState<number | null>(null);
@@ -144,6 +149,7 @@ export function Juego(props: JuegoProps): JSX.Element {
 
   React.useEffect(() => {
     const alTecla = (e: KeyboardEvent): void => {
+      if (confirmandoSalida) return;
       const enInput = (e.target as HTMLElement | null)?.tagName === 'INPUT';
       if (fase === 'ruleta' && (e.key === 'Enter' || e.key === ' ') && !enInput) {
         e.preventDefault();
@@ -168,6 +174,9 @@ export function Juego(props: JuegoProps): JSX.Element {
   const barra = (
     <div>
       <div className={styles.gameBar}>
+        <button type="button" className={styles.backButton} aria-label="Volver al inicio" title="Volver al inicio" onClick={() => setConfirmandoSalida(true)}>
+          <Icono nombre="atras" />
+        </button>
         <span className={styles.modeChip}>
           <Icono nombre={sup ? 'olas' : 'diana'} />
           {sup ? 'Supervivencia' : `Partida de ${PREGUNTAS_POR_PARTIDA}`}
@@ -186,9 +195,6 @@ export function Juego(props: JuegoProps): JSX.Element {
             </span>
           </>
         )}
-        <button type="button" className={`${styles.linkButton} ${styles.linkButtonMuted} ${styles.gameBarEnd}`} onClick={alSalir}>
-          Abandonar
-        </button>
       </div>
       {sup ? null : (
         <div
@@ -202,6 +208,22 @@ export function Juego(props: JuegoProps): JSX.Element {
           <div className={styles.progressFill} style={{ width: `${(estado.respuestas.length / total) * 100}%` }} />
         </div>
       )}
+      {confirmandoSalida ? (
+        <Modal tituloId="trivia-volver-titulo" foco={refCancelar} alCerrar={cancelarSalida} confirmacion>
+          <h2 id="trivia-volver-titulo" className={styles.modalTitle}>
+            ¿Querés volver al inicio?
+          </h2>
+          <p className={styles.modalText}>Vas a perder el progreso de esta partida. No se guarda en el ranking.</p>
+          <div className={styles.modalActions}>
+            <button ref={refCancelar} type="button" className={`${styles.btn} ${styles.btnSecondary}`} onClick={cancelarSalida}>
+              Seguir jugando
+            </button>
+            <button type="button" className={`${styles.btn} ${styles.btnDanger}`} onClick={alSalir}>
+              Volver y perder el progreso
+            </button>
+          </div>
+        </Modal>
+      ) : null}
     </div>
   );
 
@@ -260,7 +282,6 @@ export function Juego(props: JuegoProps): JSX.Element {
             <IconoCategoria id={pregunta.categoria} />
             {categoria?.nombre}
           </span>
-          <Estrellas valor={pregunta.dificultad} />
         </div>
         <h2 className={styles.questionText}>{pregunta.pregunta}</h2>
 

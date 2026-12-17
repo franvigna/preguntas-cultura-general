@@ -1,50 +1,5 @@
 [
   {
-    "id": "CG-021",
-    "categoria": "historia",
-    "pregunta": "¿En qué año declaró Argentina su independencia?",
-    "respuesta": "1816",
-    "aceptadas": [
-      "1816"
-    ],
-    "distractores": [
-      "1918",
-      "1879",
-      "1789"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-023",
-    "categoria": "historia",
-    "pregunta": "¿En qué año comenzó la Segunda Guerra Mundial?",
-    "respuesta": "1939",
-    "aceptadas": [
-      "1939"
-    ],
-    "distractores": [
-      "1914",
-      "1789",
-      "1991"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "CG-026",
-    "categoria": "historia",
-    "pregunta": "¿En qué año cayó el Muro de Berlín?",
-    "respuesta": "1989",
-    "aceptadas": [
-      "1989"
-    ],
-    "distractores": [
-      "1939",
-      "1810",
-      "1816"
-    ],
-    "dificultad": 1
-  },
-  {
     "id": "CG-098",
     "categoria": "historia",
     "pregunta": "¿Quién lideró el cruce de los Andes para liberar Chile y contribuir a la independencia del Perú?",
@@ -189,6 +144,534 @@
       "La caída del Imperio romano de Occidente",
       "La Revolución industrial",
       "La Revolución rusa"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-037",
+    "categoria": "historia",
+    "pregunta": "¿Quién fue el primer presidente de la Argentina elegido bajo la Constitución de 1853?",
+    "respuesta": "Justo José de Urquiza",
+    "aceptadas": [
+      "Justo José de Urquiza",
+      "Urquiza"
+    ],
+    "distractores": [
+      "Bernardino Rivadavia",
+      "Bartolomé Mitre",
+      "Domingo F. Sarmiento"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-038",
+    "categoria": "historia",
+    "pregunta": "¿Qué virrey del Río de la Plata fue desplazado por la Revolución de Mayo de 1810?",
+    "respuesta": "Baltasar Hidalgo de Cisneros",
+    "aceptadas": [
+      "Baltasar Hidalgo de Cisneros",
+      "Cisneros",
+      "Hidalgo de Cisneros"
+    ],
+    "distractores": [
+      "Santiago de Liniers",
+      "Rafael de Sobremonte",
+      "Juan José de Vértiz"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-039",
+    "categoria": "historia",
+    "pregunta": "¿En qué año terminó la Guerra Civil Española?",
+    "respuesta": "1939",
+    "aceptadas": [
+      "1939"
+    ],
+    "distractores": [
+      "1936",
+      "1945",
+      "1931"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-040",
+    "categoria": "historia",
+    "pregunta": "¿Quién fue el último zar de Rusia?",
+    "respuesta": "Nicolás II",
+    "aceptadas": [
+      "Nicolás II",
+      "Nicolás 2",
+      "Nicolás Romanov"
+    ],
+    "distractores": [
+      "Alejandro III",
+      "Pedro el Grande",
+      "Iván el Terrible"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-041",
+    "categoria": "historia",
+    "pregunta": "¿Qué general dirigió la llamada \"Conquista del Desierto\" de 1879?",
+    "respuesta": "Julio Argentino Roca",
+    "aceptadas": [
+      "Julio Argentino Roca",
+      "Roca",
+      "Julio A. Roca"
+    ],
+    "distractores": [
+      "Juan Manuel de Rosas",
+      "Bartolomé Mitre",
+      "Lucio V. Mansilla"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-042",
+    "categoria": "historia",
+    "pregunta": "¿Qué gobernador de Buenos Aires recibió la \"suma del poder público\" en 1835?",
+    "respuesta": "Juan Manuel de Rosas",
+    "aceptadas": [
+      "Juan Manuel de Rosas",
+      "Rosas"
+    ],
+    "distractores": [
+      "Bernardino Rivadavia",
+      "Juan Lavalle",
+      "Manuel Dorrego"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-043",
+    "categoria": "historia",
+    "pregunta": "¿En qué año asumió Juan Domingo Perón su primera presidencia?",
+    "respuesta": "1946",
+    "aceptadas": [
+      "1946"
+    ],
+    "distractores": [
+      "1943",
+      "1951",
+      "1955"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-044",
+    "categoria": "historia",
+    "pregunta": "¿Qué pueblo fundó la ciudad de Cartago, en el norte de África?",
+    "respuesta": "Los fenicios",
+    "aceptadas": [
+      "Los fenicios",
+      "Fenicios",
+      "Fenicia"
+    ],
+    "distractores": [
+      "Los romanos",
+      "Los griegos",
+      "Los egipcios"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-045",
+    "categoria": "historia",
+    "pregunta": "¿Quién fue el primer emperador romano?",
+    "respuesta": "Augusto",
+    "aceptadas": [
+      "Augusto",
+      "César Augusto",
+      "Octavio",
+      "Octavio Augusto"
+    ],
+    "distractores": [
+      "Julio César",
+      "Nerón",
+      "Calígula"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-046",
+    "categoria": "historia",
+    "pregunta": "¿Qué faraón se hizo famoso por el hallazgo casi intacto de su tumba en 1922?",
+    "respuesta": "Tutankamón",
+    "aceptadas": [
+      "Tutankamón",
+      "Tutankamon",
+      "Tutankhamon"
+    ],
+    "distractores": [
+      "Ramsés II",
+      "Keops",
+      "Akenatón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-047",
+    "categoria": "historia",
+    "pregunta": "¿Qué rey de Macedonia conquistó el Imperio persa en el siglo IV a. C.?",
+    "respuesta": "Alejandro Magno",
+    "aceptadas": [
+      "Alejandro Magno",
+      "Alejandro"
+    ],
+    "distractores": [
+      "Filipo II",
+      "Darío III",
+      "Ptolomeo I"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-048",
+    "categoria": "historia",
+    "pregunta": "¿En qué año se produjo la Revolución rusa que llevó a los bolcheviques al poder?",
+    "respuesta": "1917",
+    "aceptadas": [
+      "1917"
+    ],
+    "distractores": [
+      "1910",
+      "1921",
+      "1929"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-049",
+    "categoria": "historia",
+    "pregunta": "¿Qué acontecimiento de 1453 se toma a menudo como el fin de la Edad Media?",
+    "respuesta": "La caída de Constantinopla",
+    "aceptadas": [
+      "La caída de Constantinopla",
+      "Caída de Constantinopla",
+      "Toma de Constantinopla"
+    ],
+    "distractores": [
+      "La llegada de Colón a América",
+      "La Revolución francesa",
+      "La caída de Roma"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-050",
+    "categoria": "historia",
+    "pregunta": "¿Cuál era la capital del Imperio azteca?",
+    "respuesta": "Tenochtitlan",
+    "aceptadas": [
+      "Tenochtitlan",
+      "Tenochtitlán"
+    ],
+    "distractores": [
+      "Cuzco",
+      "Teotihuacan",
+      "Chichén Itzá"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-051",
+    "categoria": "historia",
+    "pregunta": "¿Quién escribió el \"Manifiesto comunista\" junto con Friedrich Engels?",
+    "respuesta": "Karl Marx",
+    "aceptadas": [
+      "Karl Marx",
+      "Marx"
+    ],
+    "distractores": [
+      "Vladimir Lenin",
+      "León Trotski",
+      "Adam Smith"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-052",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente argentino fue derrocado por el golpe de Estado de 1930?",
+    "respuesta": "Hipólito Yrigoyen",
+    "aceptadas": [
+      "Hipólito Yrigoyen",
+      "Yrigoyen",
+      "Irigoyen"
+    ],
+    "distractores": [
+      "Marcelo T. de Alvear",
+      "Roque Sáenz Peña",
+      "Juan Domingo Perón"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-053",
+    "categoria": "historia",
+    "pregunta": "¿Qué ley de 1912 estableció en la Argentina el voto secreto y obligatorio para los varones?",
+    "respuesta": "La Ley Sáenz Peña",
+    "aceptadas": [
+      "La Ley Sáenz Peña",
+      "Sáenz Peña",
+      "Ley Sáenz Peña"
+    ],
+    "distractores": [
+      "La Ley Avellaneda",
+      "La Ley 1420",
+      "La Ley Láinez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-054",
+    "categoria": "historia",
+    "pregunta": "¿En qué año se sancionó la ley del voto femenino en la Argentina?",
+    "respuesta": "1947",
+    "aceptadas": [
+      "1947"
+    ],
+    "distractores": [
+      "1912",
+      "1930",
+      "1960"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-055",
+    "categoria": "historia",
+    "pregunta": "¿Qué país europeo gobernó Hong Kong hasta 1997?",
+    "respuesta": "Reino Unido",
+    "aceptadas": [
+      "Reino Unido",
+      "Gran Bretaña",
+      "Inglaterra"
+    ],
+    "distractores": [
+      "Portugal",
+      "Francia",
+      "Países Bajos"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-056",
+    "categoria": "historia",
+    "pregunta": "¿Qué navegante portugués encabezó la expedición que inició la primera vuelta al mundo, en 1519?",
+    "respuesta": "Fernando de Magallanes",
+    "aceptadas": [
+      "Fernando de Magallanes",
+      "Magallanes"
+    ],
+    "distractores": [
+      "Vasco da Gama",
+      "Bartolomé Díaz",
+      "Américo Vespucio"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-057",
+    "categoria": "historia",
+    "pregunta": "¿Qué imperio fundó Gengis Kan?",
+    "respuesta": "El Imperio mongol",
+    "aceptadas": [
+      "El Imperio mongol",
+      "Mongol",
+      "Mongoles",
+      "Imperio mongol"
+    ],
+    "distractores": [
+      "El Imperio otomano",
+      "El Imperio persa",
+      "El Imperio bizantino"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-058",
+    "categoria": "historia",
+    "pregunta": "¿Qué documento firmó el rey Juan sin Tierra de Inglaterra en 1215?",
+    "respuesta": "La Carta Magna",
+    "aceptadas": [
+      "La Carta Magna",
+      "Carta Magna",
+      "Magna Carta"
+    ],
+    "distractores": [
+      "La Declaración de Derechos",
+      "La Paz de Westfalia",
+      "La Constitución de Cádiz"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-059",
+    "categoria": "historia",
+    "pregunta": "¿Qué tratado de 1919 fijó la paz entre los aliados y Alemania tras la Primera Guerra Mundial?",
+    "respuesta": "El Tratado de Versalles",
+    "aceptadas": [
+      "El Tratado de Versalles",
+      "Versalles",
+      "Tratado de Versalles"
+    ],
+    "distractores": [
+      "El Tratado de Tordesillas",
+      "El Tratado de París",
+      "El Tratado de Utrecht"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-060",
+    "categoria": "historia",
+    "pregunta": "¿En qué año declararon su independencia los Estados Unidos?",
+    "respuesta": "1776",
+    "aceptadas": [
+      "1776"
+    ],
+    "distractores": [
+      "1789",
+      "1812",
+      "1765"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-061",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente argentino fundó el diario La Nación?",
+    "respuesta": "Bartolomé Mitre",
+    "aceptadas": [
+      "Bartolomé Mitre",
+      "Mitre"
+    ],
+    "distractores": [
+      "Domingo F. Sarmiento",
+      "Nicolás Avellaneda",
+      "Julio A. Roca"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-062",
+    "categoria": "historia",
+    "pregunta": "¿En qué ciudad alemana se juzgó a los jerarcas nazis después de la Segunda Guerra Mundial?",
+    "respuesta": "Núremberg",
+    "aceptadas": [
+      "Núremberg",
+      "Nuremberg",
+      "Nürnberg"
+    ],
+    "distractores": [
+      "Berlín",
+      "Múnich",
+      "Fráncfort"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-063",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente de Estados Unidos fue asesinado en Dallas en 1963?",
+    "respuesta": "John F. Kennedy",
+    "aceptadas": [
+      "John F. Kennedy",
+      "Kennedy",
+      "JFK",
+      "John Kennedy"
+    ],
+    "distractores": [
+      "Lyndon B. Johnson",
+      "Richard Nixon",
+      "Dwight Eisenhower"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-064",
+    "categoria": "historia",
+    "pregunta": "¿Cómo se conoce el enfrentamiento de octubre de 1962 entre Estados Unidos y la URSS por armas soviéticas instaladas en Cuba?",
+    "respuesta": "La crisis de los misiles",
+    "aceptadas": [
+      "La crisis de los misiles",
+      "Crisis de los misiles",
+      "Crisis de octubre"
+    ],
+    "distractores": [
+      "El bloqueo de Berlín",
+      "La invasión de Bahía de Cochinos",
+      "La crisis de Suez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-065",
+    "categoria": "historia",
+    "pregunta": "¿Qué ciudad fundó por segunda vez Juan de Garay en 1580?",
+    "respuesta": "Buenos Aires",
+    "aceptadas": [
+      "Buenos Aires"
+    ],
+    "distractores": [
+      "Montevideo",
+      "Asunción",
+      "Córdoba"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-158",
+    "categoria": "historia",
+    "pregunta": "¿En qué década se libró la guerra de la Triple Alianza contra Paraguay?",
+    "respuesta": "Década de 1860",
+    "aceptadas": [
+      "Década de 1860",
+      "1860",
+      "1860s"
+    ],
+    "distractores": [
+      "Década de 1820",
+      "Década de 1880",
+      "Década de 1900"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-159",
+    "categoria": "historia",
+    "pregunta": "¿Qué presidente fue derrocado por el golpe de Estado de 1955, llamado \"Revolución Libertadora\"?",
+    "respuesta": "Juan Domingo Perón",
+    "aceptadas": [
+      "Juan Domingo Perón",
+      "Perón"
+    ],
+    "distractores": [
+      "Arturo Frondizi",
+      "Arturo Illia",
+      "Hipólito Yrigoyen"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CGX-160",
+    "categoria": "historia",
+    "pregunta": "¿Qué civilización desarrolló una escritura jeroglífica y un calendario propio en la península de Yucatán?",
+    "respuesta": "Los mayas",
+    "aceptadas": [
+      "Los mayas",
+      "Mayas",
+      "Maya",
+      "Cultura maya"
+    ],
+    "distractores": [
+      "Los incas",
+      "Los aztecas",
+      "Los olmecas"
     ],
     "dificultad": 2
   }

@@ -54,6 +54,42 @@ describe('reiniciar ranking', () => {
   });
 });
 
+describe('detalle por categoría en el top', () => {
+  it('al tocar una persona se abre el popup con el porcentaje de cada categoría', async () => {
+    const repo = new RankingEnMemoria();
+    await repo.registrarResultado(
+      { login: 'beto', nombre: 'Beto' },
+      {
+        modo: 'Supervivencia', puntaje: 4, racha: 4, fecha: '2026-12-16T10:00:00Z',
+        porCategoria: { historia: { bien: 3, total: 4 }, deportes: { bien: 1, total: 1 } },
+      },
+    );
+    montar(repo);
+    const tabla = await screen.findByRole('table');
+    fireEvent.click(within(tabla).getByRole('button', { name: /Beto/ }));
+    const dialogo = await screen.findByRole('dialog', { name: 'Beto' });
+    expect(within(dialogo).getByText('Top supervivencia')).toBeTruthy();
+    const historia = within(dialogo).getByTitle('Historia: 3 de 4 correctas (75%)');
+    expect(historia.textContent).toContain('75%');
+    expect(historia.textContent).toContain('3/4');
+    expect(within(dialogo).getByTitle('Deportes: 1 de 1 correctas (100%)')).toBeTruthy();
+    expect(within(dialogo).getByTitle('Geografía: sin preguntas respondidas').textContent).toContain('Sin datos');
+    fireEvent.keyDown(document, { key: 'Escape' });
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+  });
+
+  it('una persona sin datos por categoría ve el aviso en lugar del gráfico', async () => {
+    const repo = new RankingEnMemoria();
+    await repo.registrarResultado({ login: 'beto', nombre: 'Beto' }, { modo: 'Supervivencia', puntaje: 2, racha: 2, fecha: '2026-12-16T10:00:00Z' });
+    montar(repo);
+    fireEvent.click(within(await screen.findByRole('table')).getByRole('button', { name: /Beto/ }));
+    const dialogo = await screen.findByRole('dialog');
+    expect(within(dialogo).getByText(/Todavía no hay datos por categoría/)).toBeTruthy();
+    fireEvent.click(within(dialogo).getByRole('button', { name: 'Cerrar detalle' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+  });
+});
+
 describe('flujo completo de la UI', () => {
   it('supervivencia: va directo a las opciones y una mal termina la partida', async () => {
     const repo = montar();
@@ -71,6 +107,10 @@ describe('flujo completo de la UI', () => {
     await screen.findByText('Resultado guardado');
     const [registro] = await repo.listar();
     expect(registro).toMatchObject({ mejorRacha: 0, intentosSupervivencia: 1, nombre: 'Ana' });
+    // La pregunta errada queda en el acumulado de su categoría.
+    const respondidas = Object.keys(registro.categoriasSupervivencia).map((c) => registro.categoriasSupervivencia[c]);
+    expect(respondidas).toEqual([{ bien: 0, total: 1 }]);
+    expect(registro.categoriasPartida).toEqual({});
   });
 
   it('partida de 20: después de elegir escribir se puede pasar a ver las opciones', async () => {
@@ -102,6 +142,8 @@ describe('flujo completo de la UI', () => {
     const [registro] = await repo.listar();
     expect(registro.intentosPartida).toBe(1);
     expect(registro.mejorPuntaje).toBeLessThanOrEqual(20);
+    const totales = Object.keys(registro.categoriasPartida).reduce((n, c) => n + registro.categoriasPartida[c].total, 0);
+    expect(totales).toBe(20);
     expect(screen.getByText(/Primera marca registrada/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Ver ranking' }));
     await screen.findByRole('tab', { name: /Top 20 preguntas/ });
@@ -109,6 +151,40 @@ describe('flujo completo de la UI', () => {
     expect(within(await screen.findByRole('table')).getByText('Ana')).toBeTruthy();
   }, 120000);
 
+
+  it('la flecha de volver pide confirmación y, si se confirma, se pierde el progreso', async () => {
+    const repo = montar();
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 20/ }));
+    await girarHastaPregunta();
+    fireEvent.click(screen.getByRole('button', { name: /Ver opciones/ }));
+    fireEvent.click(opcionesVisibles()[0]);
+    await screen.findByRole('button', { name: 'Siguiente' });
+    expect(screen.queryByRole('button', { name: /Abandonar/ })).toBeNull();
+
+    // Cancelar: sigue en la partida.
+    fireEvent.click(screen.getByRole('button', { name: 'Volver al inicio' }));
+    const aviso = await screen.findByRole('alertdialog', { name: '¿Querés volver al inicio?' });
+    expect(within(aviso).getByText(/Vas a perder el progreso/)).toBeTruthy();
+    fireEvent.click(within(aviso).getByRole('button', { name: 'Seguir jugando' }));
+    await waitFor(() => expect(screen.queryByRole('alertdialog')).toBeNull());
+    expect(screen.getByRole('button', { name: 'Siguiente' })).toBeTruthy();
+
+    // Confirmar: vuelve al inicio sin guardar.
+    fireEvent.click(screen.getByRole('button', { name: 'Volver al inicio' }));
+    fireEvent.click(within(await screen.findByRole('alertdialog')).getByRole('button', { name: 'Volver y perder el progreso' }));
+    await screen.findByRole('button', { name: /Modo supervivencia/ });
+    expect(screen.queryByRole('alertdialog')).toBeNull();
+    expect(await repo.listar()).toEqual([]);
+  });
+
+  it('en supervivencia también está la flecha de volver', async () => {
+    montar();
+    fireEvent.click(await screen.findByRole('button', { name: /Modo supervivencia/ }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Volver al inicio' }));
+    fireEvent.keyDown(document, { key: 'Escape' });
+    await waitFor(() => expect(screen.queryByRole('alertdialog')).toBeNull());
+    expect(screen.getByRole('button', { name: 'Girar la ruleta' })).toBeTruthy();
+  });
 
   it('si no supera su mejor puntaje, el ranking conserva el anterior', async () => {
     const repo = new RankingEnMemoria();

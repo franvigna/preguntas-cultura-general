@@ -2,7 +2,7 @@ import * as React from 'react';
 import type { EstadoPartida } from '../../../domain/partida';
 import { resumir } from '../../../domain/puntaje';
 import { rankingPuntaje, rankingSupervivencia } from '../../../domain/ranking';
-import { actualizarRegistro, type Actualizacion, type Jugador } from '../../../domain/registro';
+import { aciertosPorCategoria, actualizarRegistro, type Actualizacion, type Jugador } from '../../../domain/registro';
 import type { Categoria, ModoJuego, Pregunta, RegistroJugador, RespuestaRegistrada, ResultadoPartida } from '../../../domain/types';
 import { agregarVistas, leerVistas, reiniciarVistas } from '../../../infra/almacen-local';
 import type { AlcanceReinicio } from '../../../domain/reinicio';
@@ -65,7 +65,13 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
   const terminar = (estado: EstadoPartida): void => {
     const r = resumir(estado.respuestas);
     const jugador: Jugador = { login: usuario.login, nombre: usuario.nombre };
-    const resultado: ResultadoPartida = { modo: estado.modo, puntaje: r.puntaje, racha: r.racha, fecha: new Date().toISOString() };
+    const resultado: ResultadoPartida = {
+      modo: estado.modo,
+      puntaje: r.puntaje,
+      racha: r.racha,
+      fecha: new Date().toISOString(),
+      porCategoria: aciertosPorCategoria(estado.respuestas),
+    };
     // Recordar las vistas; si ya vio casi todo el banco, se reinicia.
     agregarVistas(usuario.login, estado.usadas);
     if (leerVistas(usuario.login).size >= preguntas.length - 20) reiniciarVistas(usuario.login);
@@ -131,6 +137,7 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
       <Inicio
         usuario={usuario}
         registros={registros}
+        categorias={categorias}
         cargando={cargando}
         error={error}
         totalPreguntas={preguntas.length}

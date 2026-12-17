@@ -14,7 +14,7 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - En **supervivencia**: **Decidido: supervivencia es siempre con opciones.** Después de girar la ruleta aparecen directo las 4 opciones (teclas 1–4).
 - **Ranking de la home**: un registro por persona con su mejor resultado. Los intentos son ilimitados, y el mejor puntaje (o la mejor racha) se reescribe solo si se supera. Desempate: quien logró la marca primero. Muestra el top 10 y tu posición si quedaste más abajo.
 - Al terminar, la pantalla de resultado avisa si fue **récord personal** o cuál sigue siendo tu mejor marca.
-- **"Abandonar" una partida no la guarda**, para que no ensucie el ranking. ¿Querés que en supervivencia cuente como caída?
+- **No hay botón "Abandonar"** (desde la v1.0.0.11). Para salir de una partida está la **flecha de volver**, arriba a la izquierda, en los dos modos. Pide confirmación ("¿Querés volver al inicio? Vas a perder el progreso…") y la partida no se guarda en el ranking.
 - **Preguntas no vistas primero**: se recuerdan por navegador (localStorage). Cuando viste casi todo el banco, se reinicia.
 - La **ruleta** gira en ~3,2 s (la de ruleta-estudio tarda 5,2 s) para que la partida no se haga eterna. Con *reduced motion* gira en 0,7 s.
 - Atajos: Enter/espacio gira la ruleta, **E** = escribir, **O** = opciones, **1–4** elige opción, Enter responde y pasa a la siguiente.
@@ -113,8 +113,43 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
   - Quedan por categoría: Deportes 15, Entretenimiento 30, Historia 12, Geografía 12, Ciencia y tecnología 12, Actualidad 39. La ruleta elige categorías al azar, así que en una partida de 20 una categoría chica se puede agotar: aparece gris y se sigue con las demás. Si querés equilibrar, habría que sumar preguntas a Historia, Geografía y Ciencia y tecnología.
   - Algunas respuestas se repiten con preguntas distintas (Michael Jackson: el Rey del Pop y *Thriller*; Soda Stereo: integrantes y *Canción animal*). Las dejé.
 - **Modo "Escribir"**: armé a mano las variantes aceptadas (por ejemplo "Messi", "Fangio", "5", "FMI", "EEUU"). Hay 10 preguntas de Actualidad que son definiciones largas (inflación, economía circular, biodiversidad, huella de carbono…) y no se pueden escribir. Las marqué `soloOpciones`: **salen solo en supervivencia**, que siempre es con opciones. En la partida de 20 quedan 110.
-- **Dificultad**: "básica" → 1 estrella, "intermedia" → 2 estrellas. Se deja de exigir que todas sean de 2 (decisión de la v1.0.0.6), porque el banco nuevo trae las dos.
+- **Dificultad**: en la v1.0.0.9, "básica" pasaba a 1 estrella e "intermedia" a 2. **Desde la v1.0.0.11 todas son de dificultad media y no se muestran estrellas** (ver abajo).
 - El campo `explicacion` del banco no se muestra: casi siempre repite la respuesta ("La respuesta correcta es: X"). El campo `vigencia` tampoco.
 - Duda de contenido: CG-143 (inflación) tiene la definición como respuesta y términos sueltos como distractores ("Recesión", "Devaluación"). Con opciones es muy fácil. La dejé como venía.
 - La ruleta ahora tiene 6 porciones. "Ciencia y tecnología" entra en la porción con el tamaño de letra actual. **No lo vi renderizado en SharePoint.**
 - Las preguntas "ya vistas" que guardó el navegador tienen ids viejos. No pasa nada: simplemente no coinciden con las nuevas.
+
+## Detalle por categoría en el top (v1.0.0.11)
+
+- Al tocar el nombre de una persona en cualquiera de los dos tops se abre un popup. Muestra su mejor marca, la cantidad de partidas y un **gráfico de barras con el porcentaje de aciertos en cada categoría** (por ejemplo "75% · 3/4"). Se cierra con Esc, con la cruz o haciendo clic afuera.
+- **Decisión: el porcentaje suma todas las partidas de ese modo, no solo la de la mejor marca.** En supervivencia la mejor partida termina con un error y tiene pocas preguntas, así que mostraría casi siempre 100% o 0%. El top de supervivencia muestra lo jugado en supervivencia y el de 20 preguntas, lo jugado en partidas de 20.
+- Se guarda en dos columnas nuevas de `TriviaRanking`: `CategoriasPartida` y `CategoriasSupervivencia`, de texto con JSON.
+- **Importante para la lista que ya existe:** las columnas las agrega el web part la primera vez que lo abre **alguien con permiso para crear columnas (propietario)**. Hasta que eso pase, el ranking funciona igual pero no guarda el detalle. **Después de instalar el paquete, abrí la página vos primero.**
+- Las partidas jugadas antes de esta versión no tienen detalle. En el popup aparece "Todavía no hay datos por categoría" hasta que esa persona juegue de nuevo en ese modo.
+- Reiniciar un top también borra el detalle por categoría de ese modo.
+- Las barras usan un solo tono (el verde de Circo), porque es una sola serie. Cada barra lleva el porcentaje y el "bien/total" escritos al lado, para que no dependa del color. Las categorías sin preguntas respondidas dicen "Sin datos".
+- El popup se monta en `document.body`: la raíz de la app usa container queries, y eso deja a un `position: fixed` encerrado dentro del web part. **No lo vi renderizado en SharePoint real**: conviene verificar que tape bien la barra superior del sitio.
+
+## Flecha de volver en lugar de "Abandonar" (v1.0.0.11)
+
+- Pedido: sacar el botón "Abandonar" y dejar solo una flecha de volver, arriba a la izquierda, en los dos modos, con un popup de confirmación.
+- El popup dice "¿Querés volver al inicio? Vas a perder el progreso de esta partida. No se guarda en el ranking.". Tiene dos botones: **Seguir jugando** (con el foco, para que un Enter de más no te saque) y **Volver y perder el progreso**. Esc o un clic afuera equivalen a seguir jugando.
+- Mientras el popup está abierto, los atajos del juego (Enter, E, O, 1 a 4) no hacen nada.
+- Se llegó a probar que "Abandonar" guardara lo respondido hasta ese momento, pero lo descartaste: una partida a medias no se guarda.
+- El popup de volver y el del detalle por categoría usan el mismo componente (`Modal.tsx`).
+
+## Más preguntas, todas de dificultad media (v1.0.0.11)
+
+- Pedido: más preguntas en todas las categorías, **todas de dificultad media** ("no pongas preguntas básicas"). Como todas tienen la misma dificultad, **se sacaron las estrellas** de la pantalla de la pregunta.
+- **160 preguntas nuevas** en `data/preguntas_adicionales.json` (ids `CGX-001` a `CGX-160`), escritas por Claude con el criterio de la v1.0.0.6: un adulto informado las acierta más o menos la mitad de las veces, sin datos escolares obvios ni trivia de especialista. Una primera tanda traía 76 demasiado fáciles (por ejemplo, cuántos jugadores tiene un equipo de fútbol) y se reemplazaron antes de publicar.
+- **Las 25 preguntas "básica" del banco original quedan afuera** (Marte, el planeta rojo; Darth Vader; Italia con forma de bota…). El importador descarta todo lo que el archivo original marca como "básica". Las reemplazan 25 nuevas de dificultad media en las mismas categorías, así que los tamaños de las categorías no cambiaron. **Duda**: si alguna de esas 25 te parece de dificultad media (por ejemplo, los 24 Grand Slam de Djokovic o *La historia oficial*), cambiale la dificultad a "intermedia" en el archivo original y volvé a importar.
+- Banco final: **255 preguntas**: Deportes 40, Entretenimiento 41, Historia 41, Geografía 41, Ciencia y tecnología 41, Actualidad 51.
+- Se evitaron datos que pueden cambiar (campeones vigentes, récords, cargos actuales). Las de Actualidad son hechos ya ocurridos entre 2017 y febrero de 2026: el papa León XIV, Suecia en la OTAN, los Juegos Olímpicos de invierno de 2026, etc. **Conviene que alguien revise las nuevas**, sobre todo las de Actualidad.
+- `content-check` vuelve a rechazar cualquier pregunta que no sea de dificultad media.
+- El test del corrector detectó un caso: en el grupo sanguíneo, el distractor "A negativo" hacía que "0 negativo" escrito no contara como correcto, porque el corrector toma la "A" como artículo en inglés. Se cambió por "B negativo".
+
+## Textos de las tarjetas de inicio (v1.0.0.11)
+
+- Supervivencia: "¿Cuántas seguidas aguantás?" va en un renglón aparte.
+- Partida de 20: se sacó "Máximo 60." del texto de la tarjeta. El máximo sigue apareciendo en el top y en el resultado.
+

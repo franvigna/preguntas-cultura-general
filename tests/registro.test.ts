@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { actualizarRegistro } from '../src/domain/registro';
+import { aciertosPorCategoria, actualizarRegistro } from '../src/domain/registro';
+import { leerCategorias } from '../src/infra/ranking-categorias';
 import type { RegistroJugador, ResultadoPartida } from '../src/domain/types';
 import { RankingEnMemoria } from '../src/infra/ranking-repo';
 
@@ -54,5 +55,34 @@ describe('registro por persona', () => {
     const todos = await repo.listar();
     expect(todos).toHaveLength(1);
     expect(todos[0].mejorPuntaje).toBe(15);
+  });
+});
+
+describe('aciertos por categoria', () => {
+  const resp = (categoria: string, correcta: boolean) => ({ id: 'x', categoria, modo: 'opciones' as const, correcta, puntos: correcta ? 1 : 0 });
+
+  it('cuenta las correctas y las respondidas de una partida', () => {
+    expect(aciertosPorCategoria([resp('historia', true), resp('historia', false), resp('deportes', true)])).toEqual({
+      historia: { bien: 1, total: 2 },
+      deportes: { bien: 1, total: 1 },
+    });
+  });
+
+  it('se acumulan por modo en todas las partidas, no solo en la mejor', () => {
+    const p1 = { ...sup(3, '2026-12-16T10:00:00Z'), porCategoria: { historia: { bien: 3, total: 4 } } };
+    const p2 = { ...sup(1, '2026-12-16T11:00:00Z'), porCategoria: { historia: { bien: 1, total: 2 }, deportes: { bien: 0, total: 1 } } };
+    const p3 = { ...partida(30, '2026-12-16T12:00:00Z'), porCategoria: { geografia: { bien: 5, total: 5 } } };
+    let r = actualizarRegistro(null, ana, p1).registro;
+    r = actualizarRegistro(r, ana, p2).registro;
+    r = actualizarRegistro(r, ana, p3).registro;
+    expect(r.categoriasSupervivencia).toEqual({ historia: { bien: 4, total: 6 }, deportes: { bien: 0, total: 1 } });
+    expect(r.categoriasPartida).toEqual({ geografia: { bien: 5, total: 5 } });
+  });
+
+  it('el JSON guardado en la lista se lee con tolerancia a basura', () => {
+    expect(leerCategorias('{"historia":{"bien":2,"total":3}}')).toEqual({ historia: { bien: 2, total: 3 } });
+    expect(leerCategorias(null)).toEqual({});
+    expect(leerCategorias('no es json')).toEqual({});
+    expect(leerCategorias('{"historia":{"bien":"x","total":0}}')).toEqual({});
   });
 });
