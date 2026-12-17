@@ -2,218 +2,218 @@
   {
     "id": "art-001",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué artista del Renacimiento pintó la Mona Lisa, también llamada La Gioconda?",
-    "respuesta": "Leonardo da Vinci",
-    "aceptadas": ["Leonardo da Vinci", "Leonardo", "Da Vinci"],
-    "distractores": ["Miguel Ángel", "Rafael", "Sandro Botticelli"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor ruso escribió la novela \"Guerra y paz\"?",
+    "respuesta": "León Tolstói",
+    "aceptadas": ["León Tolstói", "Tolstói", "Tolstoi", "Lev Tolstói", "León Tolstoi"],
+    "distractores": ["Antón Chéjov", "Iván Turguénev", "Nikolái Gógol"],
+    "dificultad": 2
   },
   {
     "id": "art-002",
     "categoria": "arte-literatura",
-    "pregunta": "¿Quién escribió \"El ingenioso hidalgo Don Quijote de la Mancha\"?",
-    "respuesta": "Miguel de Cervantes",
-    "aceptadas": ["Miguel de Cervantes", "Cervantes", "Miguel de Cervantes Saavedra"],
-    "distractores": ["Lope de Vega", "Francisco de Quevedo", "Calderón de la Barca"],
-    "dificultad": 1
+    "pregunta": "¿Qué pintor expresionista pintó \"El grito\" (1893)?",
+    "respuesta": "Edvard Munch",
+    "aceptadas": ["Edvard Munch", "Munch"],
+    "distractores": ["Egon Schiele", "Ernst Ludwig Kirchner", "Emil Nolde"],
+    "dificultad": 2
   },
   {
     "id": "art-003",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué pintor neerlandés postimpresionista se cortó parte de una oreja en 1888?",
-    "respuesta": "Vincent van Gogh",
-    "aceptadas": ["Vincent van Gogh", "Van Gogh"],
-    "distractores": ["Paul Gauguin", "Rembrandt", "Johannes Vermeer"],
-    "dificultad": 1
+    "pregunta": "¿Qué pintor austríaco pintó \"El beso\", obra cubierta de pan de oro?",
+    "respuesta": "Gustav Klimt",
+    "aceptadas": ["Gustav Klimt", "Klimt"],
+    "distractores": ["Egon Schiele", "Oskar Kokoschka", "Alfons Mucha"],
+    "dificultad": 2
   },
   {
     "id": "art-004",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué dramaturgo inglés escribió \"Romeo y Julieta\"?",
-    "respuesta": "William Shakespeare",
-    "aceptadas": ["William Shakespeare", "Shakespeare"],
-    "distractores": ["Christopher Marlowe", "Charles Dickens", "Oscar Wilde"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor estadounidense escribió \"El viejo y el mar\"?",
+    "respuesta": "Ernest Hemingway",
+    "aceptadas": ["Ernest Hemingway", "Hemingway"],
+    "distractores": ["John Steinbeck", "William Faulkner", "Mark Twain"],
+    "dificultad": 2
   },
   {
     "id": "art-005",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué escritor colombiano escribió \"Cien años de soledad\"?",
-    "respuesta": "Gabriel García Márquez",
-    "aceptadas": ["Gabriel García Márquez", "García Márquez", "Gabo"],
-    "distractores": ["Mario Vargas Llosa", "Julio Cortázar", "Carlos Fuentes"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor estadounidense escribió \"El gran Gatsby\" (1925)?",
+    "respuesta": "F. Scott Fitzgerald",
+    "aceptadas": ["F. Scott Fitzgerald", "Scott Fitzgerald", "Fitzgerald", "Francis Scott Fitzgerald"],
+    "distractores": ["John Dos Passos", "Sinclair Lewis", "William Faulkner"],
+    "dificultad": 2
   },
   {
     "id": "art-006",
     "categoria": "arte-literatura",
-    "pregunta": "¿Quién escribió el poema gauchesco \"El gaucho Martín Fierro\"?",
-    "respuesta": "José Hernández",
-    "aceptadas": ["José Hernández", "Hernández"],
-    "distractores": ["Domingo F. Sarmiento", "Esteban Echeverría", "Leopoldo Lugones"],
-    "dificultad": 1
+    "pregunta": "¿Qué pintor neerlandés del siglo XVII pintó \"La joven de la perla\"?",
+    "respuesta": "Johannes Vermeer",
+    "aceptadas": ["Johannes Vermeer", "Vermeer", "Jan Vermeer"],
+    "distractores": ["Pieter de Hooch", "Frans Hals", "Jan Steen"],
+    "dificultad": 2
   },
   {
     "id": "art-007",
     "categoria": "arte-literatura",
-    "pregunta": "¿En qué ciudad se encuentra el Museo del Louvre?",
-    "respuesta": "París",
-    "aceptadas": ["París"],
-    "distractores": ["Londres", "Roma", "Madrid"],
-    "dificultad": 1
+    "pregunta": "¿Qué pintor neerlandés pintó \"La ronda de noche\" (1642)?",
+    "respuesta": "Rembrandt",
+    "aceptadas": ["Rembrandt", "Rembrandt van Rijn"],
+    "distractores": ["Frans Hals", "Peter Paul Rubens", "Jan Steen"],
+    "dificultad": 2
   },
   {
     "id": "art-008",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué compositor alemán escribió la Quinta Sinfonía que arranca con el famoso \"ta-ta-ta-taaan\"?",
-    "respuesta": "Beethoven",
-    "aceptadas": ["Beethoven", "Ludwig van Beethoven"],
-    "distractores": ["Mozart", "Bach", "Brahms"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor portugués, autor de \"Ensayo sobre la ceguera\", ganó el Premio Nobel de Literatura en 1998?",
+    "respuesta": "José Saramago",
+    "aceptadas": ["José Saramago", "Saramago"],
+    "distractores": ["Fernando Pessoa", "António Lobo Antunes", "Eça de Queirós"],
+    "dificultad": 2
   },
   {
     "id": "art-009",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué artista pintó los frescos de la bóveda de la Capilla Sixtina?",
-    "respuesta": "Miguel Ángel",
-    "aceptadas": ["Miguel Ángel", "Michelangelo", "Miguel Ángel Buonarroti", "Buonarroti"],
-    "distractores": ["Leonardo da Vinci", "Rafael", "Donatello"],
-    "dificultad": 1
+    "pregunta": "¿Qué poeta argentina escribió \"Tú me quieres blanca\" y murió en Mar del Plata en 1938?",
+    "respuesta": "Alfonsina Storni",
+    "aceptadas": ["Alfonsina Storni", "Storni", "Alfonsina"],
+    "distractores": ["Alejandra Pizarnik", "Olga Orozco", "Juana de Ibarbourou"],
+    "dificultad": 2
   },
   {
     "id": "art-010",
     "categoria": "arte-literatura",
-    "pregunta": "En la mitología griega, ¿quién es el rey de los dioses del Olimpo?",
-    "respuesta": "Zeus",
-    "aceptadas": ["Zeus"],
-    "distractores": ["Poseidón", "Hades", "Apolo"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor uruguayo, que vivió en la selva misionera, escribió \"Cuentos de la selva\"?",
+    "respuesta": "Horacio Quiroga",
+    "aceptadas": ["Horacio Quiroga", "Quiroga"],
+    "distractores": ["Mario Benedetti", "Juan Carlos Onetti", "Felisberto Hernández"],
+    "dificultad": 2
   },
   {
     "id": "art-011",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué escritor argentino es autor del libro de cuentos \"El Aleph\"?",
-    "respuesta": "Jorge Luis Borges",
-    "aceptadas": ["Jorge Luis Borges", "Borges"],
-    "distractores": ["Julio Cortázar", "Ernesto Sabato", "Adolfo Bioy Casares"],
-    "dificultad": 1
+    "pregunta": "¿Qué poeta nicaragüense, autor de \"Azul...\", es considerado el padre del modernismo literario?",
+    "respuesta": "Rubén Darío",
+    "aceptadas": ["Rubén Darío", "Darío"],
+    "distractores": ["Amado Nervo", "Leopoldo Lugones", "José Asunción Silva"],
+    "dificultad": 2
   },
   {
     "id": "art-012",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué escritor argentino escribió la novela \"Rayuela\"?",
-    "respuesta": "Julio Cortázar",
-    "aceptadas": ["Julio Cortázar", "Cortázar"],
-    "distractores": ["Jorge Luis Borges", "Ernesto Sabato", "Manuel Puig"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor y prócer de la independencia cubana escribió los \"Versos sencillos\"?",
+    "respuesta": "José Martí",
+    "aceptadas": ["José Martí", "Martí"],
+    "distractores": ["Nicolás Guillén", "Alejo Carpentier", "José Lezama Lima"],
+    "dificultad": 2
   },
   {
     "id": "art-013",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué escritor y aviador francés escribió \"El Principito\"?",
-    "respuesta": "Antoine de Saint-Exupéry",
-    "aceptadas": ["Antoine de Saint-Exupéry", "Saint-Exupéry", "Saint Exupéry", "Exupéry"],
-    "distractores": ["Julio Verne", "Victor Hugo", "Albert Camus"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor mexicano, autor de \"El laberinto de la soledad\", ganó el Premio Nobel de Literatura en 1990?",
+    "respuesta": "Octavio Paz",
+    "aceptadas": ["Octavio Paz", "Paz"],
+    "distractores": ["Carlos Fuentes", "Juan Rulfo", "Alfonso Reyes"],
+    "dificultad": 2
   },
   {
     "id": "art-014",
     "categoria": "arte-literatura",
-    "pregunta": "¿En qué país se encuentra el mausoleo del Taj Mahal?",
-    "respuesta": "India",
-    "aceptadas": ["India"],
-    "distractores": ["Pakistán", "Irán", "Bangladés"],
-    "dificultad": 1
+    "pregunta": "¿Qué muralista mexicano estuvo casado con la pintora Frida Kahlo?",
+    "respuesta": "Diego Rivera",
+    "aceptadas": ["Diego Rivera", "Rivera"],
+    "distractores": ["David Alfaro Siqueiros", "José Clemente Orozco", "Rufino Tamayo"],
+    "dificultad": 2
   },
   {
     "id": "art-015",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué compositor austríaco, famoso niño prodigio, compuso la ópera \"La flauta mágica\"?",
-    "respuesta": "Mozart",
-    "aceptadas": ["Mozart", "Wolfgang Amadeus Mozart"],
-    "distractores": ["Joseph Haydn", "Franz Schubert", "Johann Strauss"],
-    "dificultad": 1
+    "pregunta": "¿Qué artista colombiano es famoso por sus pinturas y esculturas de figuras voluminosas?",
+    "respuesta": "Fernando Botero",
+    "aceptadas": ["Fernando Botero", "Botero"],
+    "distractores": ["Oswaldo Guayasamín", "Roberto Matta", "Wifredo Lam"],
+    "dificultad": 2
   },
   {
     "id": "art-016",
     "categoria": "arte-literatura",
-    "pregunta": "¿A qué poeta griego se le atribuyen \"La Ilíada\" y \"La Odisea\"?",
-    "respuesta": "Homero",
-    "aceptadas": ["Homero", "Homer"],
-    "distractores": ["Virgilio", "Sófocles", "Hesíodo"],
-    "dificultad": 1
+    "pregunta": "¿Qué arquitecto brasileño diseñó los principales edificios de Brasilia, como el Congreso y la Catedral?",
+    "respuesta": "Oscar Niemeyer",
+    "aceptadas": ["Oscar Niemeyer", "Niemeyer"],
+    "distractores": ["Clorindo Testa", "Luis Barragán", "Le Corbusier"],
+    "dificultad": 2
   },
   {
     "id": "art-017",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué famoso detective creó el escritor Arthur Conan Doyle?",
-    "respuesta": "Sherlock Holmes",
-    "aceptadas": ["Sherlock Holmes", "Sherlock", "Holmes"],
-    "distractores": ["Hercule Poirot", "Auguste Dupin", "Philip Marlowe"],
-    "dificultad": 1
+    "pregunta": "¿Qué arquitecto estadounidense diseñó la Casa de la Cascada (Fallingwater), construida sobre un arroyo?",
+    "respuesta": "Frank Lloyd Wright",
+    "aceptadas": ["Frank Lloyd Wright", "Lloyd Wright"],
+    "distractores": ["Louis Kahn", "Philip Johnson", "Ludwig Mies van der Rohe"],
+    "dificultad": 2
   },
   {
     "id": "art-018",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué pintor español pintó el \"Guernica\" en 1937?",
-    "respuesta": "Pablo Picasso",
-    "aceptadas": ["Pablo Picasso", "Picasso"],
-    "distractores": ["Salvador Dalí", "Joan Miró", "Diego Velázquez"],
-    "dificultad": 1
+    "pregunta": "¿En qué museo de Madrid se exhibe el \"Guernica\" de Picasso desde 1992?",
+    "respuesta": "Museo Reina Sofía",
+    "aceptadas": ["Museo Reina Sofía", "Reina Sofía", "Museo Nacional Centro de Arte Reina Sofía"],
+    "distractores": ["Museo del Prado", "Museo Thyssen-Bornemisza", "Museo Sorolla"],
+    "dificultad": 2
   },
   {
     "id": "art-019",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué héroe griego de la guerra de Troya tenía su único punto vulnerable en el talón?",
-    "respuesta": "Aquiles",
-    "aceptadas": ["Aquiles", "Achilles"],
-    "distractores": ["Héctor", "Ulises", "Hércules"],
-    "dificultad": 1
+    "pregunta": "¿Qué compositor italiano escribió las óperas \"La traviata\" y \"Aida\"?",
+    "respuesta": "Giuseppe Verdi",
+    "aceptadas": ["Giuseppe Verdi", "Verdi"],
+    "distractores": ["Giacomo Puccini", "Gioachino Rossini", "Gaetano Donizetti"],
+    "dificultad": 2
   },
   {
     "id": "art-020",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué pintor surrealista pintó los relojes derretidos de \"La persistencia de la memoria\"?",
-    "respuesta": "Salvador Dalí",
-    "aceptadas": ["Salvador Dalí", "Dalí"],
-    "distractores": ["René Magritte", "Joan Miró", "Max Ernst"],
-    "dificultad": 1
+    "pregunta": "¿Qué compositor francés escribió el \"Bolero\" (1928)?",
+    "respuesta": "Maurice Ravel",
+    "aceptadas": ["Maurice Ravel", "Ravel"],
+    "distractores": ["Claude Debussy", "Erik Satie", "Gabriel Fauré"],
+    "dificultad": 2
   },
   {
     "id": "art-021",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué personaje bíblico representa la famosa estatua de mármol de Miguel Ángel que se exhibe en la Galería de la Academia de Florencia?",
-    "respuesta": "David",
-    "aceptadas": ["David", "El David"],
-    "distractores": ["Moisés", "Goliat", "Sansón"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor británico escribió la novela distópica \"Un mundo feliz\" (1932)?",
+    "respuesta": "Aldous Huxley",
+    "aceptadas": ["Aldous Huxley", "Huxley"],
+    "distractores": ["H. G. Wells", "Arthur C. Clarke", "Anthony Burgess"],
+    "dificultad": 2
   },
   {
     "id": "art-022",
     "categoria": "arte-literatura",
-    "pregunta": "¿En qué ciudad italiana está la famosa torre inclinada que funciona como campanario de su catedral?",
-    "respuesta": "Pisa",
-    "aceptadas": ["Pisa"],
-    "distractores": ["Florencia", "Siena", "Bolonia"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor estadounidense escribió \"Fahrenheit 451\", donde los bomberos queman libros?",
+    "respuesta": "Ray Bradbury",
+    "aceptadas": ["Ray Bradbury", "Bradbury"],
+    "distractores": ["Isaac Asimov", "Philip K. Dick", "Kurt Vonnegut"],
+    "dificultad": 2
   },
   {
     "id": "art-023",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué poeta chileno escribió \"Veinte poemas de amor y una canción desesperada\"?",
-    "respuesta": "Pablo Neruda",
-    "aceptadas": ["Pablo Neruda", "Neruda"],
-    "distractores": ["Gabriela Mistral", "Vicente Huidobro", "Nicanor Parra"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor francés escribió el ciclo de novelas \"En busca del tiempo perdido\"?",
+    "respuesta": "Marcel Proust",
+    "aceptadas": ["Marcel Proust", "Proust"],
+    "distractores": ["Honoré de Balzac", "Émile Zola", "André Gide"],
+    "dificultad": 2
   },
   {
     "id": "art-024",
     "categoria": "arte-literatura",
-    "pregunta": "¿Cómo se llama el gran templo dórico de la Acrópolis de Atenas dedicado a la diosa Atenea?",
-    "respuesta": "Partenón",
-    "aceptadas": ["Partenón", "Parthenon"],
-    "distractores": ["Templo de Hefesto", "Templo de Zeus Olímpico", "Templo de Apolo"],
-    "dificultad": 1
+    "pregunta": "¿Qué escritor francés escribió \"El extranjero\", protagonizada por Meursault?",
+    "respuesta": "Albert Camus",
+    "aceptadas": ["Albert Camus", "Camus"],
+    "distractores": ["Jean-Paul Sartre", "André Malraux", "Boris Vian"],
+    "dificultad": 2
   },
   {
     "id": "art-025",
@@ -362,11 +362,11 @@
   {
     "id": "art-041",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué escritor mexicano escribió la novela \"Pedro Páramo\", ambientada en el pueblo de Comala?",
-    "respuesta": "Juan Rulfo",
-    "aceptadas": ["Juan Rulfo", "Rulfo"],
-    "distractores": ["Carlos Fuentes", "Octavio Paz", "Juan José Arreola"],
-    "dificultad": 3
+    "pregunta": "¿Qué escritor italiano escribió la novela \"El nombre de la rosa\" (1980)?",
+    "respuesta": "Umberto Eco",
+    "aceptadas": ["Umberto Eco", "Eco"],
+    "distractores": ["Italo Calvino", "Alberto Moravia", "Dino Buzzati"],
+    "dificultad": 2
   },
   {
     "id": "art-042",
@@ -434,20 +434,20 @@
   {
     "id": "art-049",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué pintor argentino pintó \"La vuelta del malón\" (1892)?",
-    "respuesta": "Ángel Della Valle",
-    "aceptadas": ["Ángel Della Valle", "Della Valle"],
-    "distractores": ["Eduardo Sívori", "Prilidiano Pueyrredón", "Cándido López"],
-    "dificultad": 3
+    "pregunta": "¿Qué escritor irlandés escribió \"El retrato de Dorian Gray\"?",
+    "respuesta": "Oscar Wilde",
+    "aceptadas": ["Oscar Wilde", "Wilde"],
+    "distractores": ["Robert Louis Stevenson", "Thomas Hardy", "Rudyard Kipling"],
+    "dificultad": 2
   },
   {
     "id": "art-050",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué escritor argentino es autor de la novela \"Adán Buenosayres\" (1948)?",
-    "respuesta": "Leopoldo Marechal",
-    "aceptadas": ["Leopoldo Marechal", "Marechal"],
-    "distractores": ["Roberto Arlt", "Macedonio Fernández", "Oliverio Girondo"],
-    "dificultad": 3
+    "pregunta": "¿Qué escritor japonés escribió \"Tokio blues (Norwegian Wood)\" y \"Kafka en la orilla\"?",
+    "respuesta": "Haruki Murakami",
+    "aceptadas": ["Haruki Murakami", "Murakami"],
+    "distractores": ["Yukio Mishima", "Kenzaburo Oe", "Kazuo Ishiguro"],
+    "dificultad": 2
   },
   {
     "id": "art-051",
@@ -461,82 +461,82 @@
   {
     "id": "art-052",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué arquitecto italiano diseñó el Palacio Barolo de la Avenida de Mayo, inspirado en la Divina Comedia?",
-    "respuesta": "Mario Palanti",
-    "aceptadas": ["Mario Palanti", "Palanti"],
-    "distractores": ["Francesco Tamburini", "Vittorio Meano", "Alejandro Bustillo"],
-    "dificultad": 3
+    "pregunta": "En la mitología griega, ¿qué héroe le cortó la cabeza a la gorgona Medusa?",
+    "respuesta": "Perseo",
+    "aceptadas": ["Perseo"],
+    "distractores": ["Heracles", "Jasón", "Belerofonte"],
+    "dificultad": 2
   },
   {
     "id": "art-053",
     "categoria": "arte-literatura",
-    "pregunta": "En \"La Divina Comedia\", ¿qué poeta latino guía a Dante por el Infierno y el Purgatorio?",
-    "respuesta": "Virgilio",
-    "aceptadas": ["Virgilio", "Virgil"],
-    "distractores": ["Homero", "Ovidio", "Horacio"],
-    "dificultad": 3
+    "pregunta": "¿Qué pintor español pintó \"Los fusilamientos del 3 de mayo\" (1814)?",
+    "respuesta": "Francisco de Goya",
+    "aceptadas": ["Francisco de Goya", "Goya", "Francisco Goya"],
+    "distractores": ["El Greco", "Bartolomé Esteban Murillo", "Francisco de Zurbarán"],
+    "dificultad": 2
   },
   {
     "id": "art-054",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué pintor neerlandés pintó el tríptico \"El jardín de las delicias\", que está en el Museo del Prado?",
-    "respuesta": "El Bosco",
-    "aceptadas": ["El Bosco", "Bosco", "Hieronymus Bosch", "Bosch"],
-    "distractores": ["Pieter Brueghel el Viejo", "Alberto Durero", "Hans Memling"],
-    "dificultad": 3
+    "pregunta": "¿Qué artista del pop art estadounidense pintó las famosas latas de sopa Campbell?",
+    "respuesta": "Andy Warhol",
+    "aceptadas": ["Andy Warhol", "Warhol"],
+    "distractores": ["Roy Lichtenstein", "Jackson Pollock", "Keith Haring"],
+    "dificultad": 2
   },
   {
     "id": "art-055",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué poeta chilena fue, en 1945, la primera persona latinoamericana en ganar el Premio Nobel de Literatura?",
-    "respuesta": "Gabriela Mistral",
-    "aceptadas": ["Gabriela Mistral", "Mistral"],
-    "distractores": ["Alfonsina Storni", "Juana de Ibarbourou", "María Luisa Bombal"],
-    "dificultad": 3
+    "pregunta": "¿Qué escultor y arquitecto barroco diseñó la columnata de la Plaza de San Pedro, en el Vaticano?",
+    "respuesta": "Gian Lorenzo Bernini",
+    "aceptadas": ["Gian Lorenzo Bernini", "Bernini", "Lorenzo Bernini"],
+    "distractores": ["Antonio Canova", "Donatello", "Giambologna"],
+    "dificultad": 2
   },
   {
     "id": "art-056",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué compositor argentino escribió el ballet \"Estancia\", que incluye el célebre \"Malambo\"?",
-    "respuesta": "Alberto Ginastera",
-    "aceptadas": ["Alberto Ginastera", "Ginastera"],
-    "distractores": ["Astor Piazzolla", "Carlos Guastavino", "Juan José Castro"],
-    "dificultad": 3
+    "pregunta": "¿Qué compositor argentino creó la \"Misa Criolla\" (1964)?",
+    "respuesta": "Ariel Ramírez",
+    "aceptadas": ["Ariel Ramírez", "Ramírez"],
+    "distractores": ["Atahualpa Yupanqui", "Carlos Guastavino", "Alberto Ginastera"],
+    "dificultad": 2
   },
   {
     "id": "art-057",
     "categoria": "arte-literatura",
-    "pregunta": "En la mitología griega, ¿cuál de las nueve musas es la musa de la historia?",
-    "respuesta": "Clío",
-    "aceptadas": ["Clío"],
-    "distractores": ["Calíope", "Talía", "Urania"],
-    "dificultad": 3
+    "pregunta": "¿Qué escritor argentino escribió las novelas \"El juguete rabioso\" y \"Los siete locos\"?",
+    "respuesta": "Roberto Arlt",
+    "aceptadas": ["Roberto Arlt", "Arlt"],
+    "distractores": ["Leopoldo Marechal", "Manuel Mujica Lainez", "Adolfo Bioy Casares"],
+    "dificultad": 2
   },
   {
     "id": "art-058",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué pintor flamenco pintó \"El matrimonio Arnolfini\" en 1434?",
-    "respuesta": "Jan van Eyck",
-    "aceptadas": ["Jan van Eyck", "Van Eyck"],
-    "distractores": ["Rogier van der Weyden", "Pieter Brueghel el Viejo", "Pedro Pablo Rubens"],
-    "dificultad": 3
+    "pregunta": "¿Qué pintor argentino creó las series de \"Juanito Laguna\" y \"Ramona Montiel\"?",
+    "respuesta": "Antonio Berni",
+    "aceptadas": ["Antonio Berni", "Berni"],
+    "distractores": ["Raquel Forner", "Xul Solar", "Lino Enea Spilimbergo"],
+    "dificultad": 2
   },
   {
     "id": "art-059",
     "categoria": "arte-literatura",
-    "pregunta": "¿Qué escritor irlandés escribió \"Ulises\" (1922), novela que transcurre en un solo día en Dublín?",
-    "respuesta": "James Joyce",
-    "aceptadas": ["James Joyce", "Joyce"],
-    "distractores": ["Samuel Beckett", "Oscar Wilde", "Virginia Woolf"],
-    "dificultad": 3
+    "pregunta": "¿Qué poeta español escribió los versos \"Caminante, no hay camino, se hace camino al andar\"?",
+    "respuesta": "Antonio Machado",
+    "aceptadas": ["Antonio Machado", "Machado"],
+    "distractores": ["Miguel de Unamuno", "Rafael Alberti", "Gustavo Adolfo Bécquer"],
+    "dificultad": 2
   },
   {
     "id": "art-060",
     "categoria": "arte-literatura",
-    "pregunta": "¿En qué ciudad española está el Museo Guggenheim diseñado por Frank Gehry e inaugurado en 1997?",
-    "respuesta": "Bilbao",
-    "aceptadas": ["Bilbao"],
-    "distractores": ["Barcelona", "Valencia", "San Sebastián"],
-    "dificultad": 3
+    "pregunta": "¿En qué ciudad italiana transcurre \"Romeo y Julieta\" de Shakespeare?",
+    "respuesta": "Verona",
+    "aceptadas": ["Verona"],
+    "distractores": ["Venecia", "Padua", "Florencia"],
+    "dificultad": 2
   }
 ]

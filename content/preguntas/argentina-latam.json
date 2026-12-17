@@ -2,176 +2,177 @@
   {
     "id": "arg-001",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué año se declaró la Independencia argentina?",
-    "respuesta": "1816",
+    "pregunta": "¿Cuál es la capital de la provincia de Santa Cruz?",
+    "respuesta": "Río Gallegos",
     "aceptadas": [
-      "1816"
+      "Río Gallegos"
     ],
     "distractores": [
-      "1810",
-      "1820",
-      "1853"
+      "Puerto Deseado",
+      "Caleta Olivia",
+      "El Calafate"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-002",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué ciudad se declaró la Independencia argentina?",
-    "respuesta": "San Miguel de Tucumán",
+    "pregunta": "¿De qué provincia argentina es capital la ciudad de San Fernando del Valle?",
+    "respuesta": "Catamarca",
     "aceptadas": [
-      "San Miguel de Tucumán",
-      "Tucumán"
+      "Catamarca"
     ],
     "distractores": [
-      "Buenos Aires",
-      "Córdoba",
-      "Salta"
+      "La Rioja",
+      "Santiago del Estero",
+      "Tucumán"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-003",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué prócer creó la bandera argentina?",
-    "respuesta": "Manuel Belgrano",
+    "pregunta": "¿Qué papa medió en el conflicto por el canal de Beagle entre Argentina y Chile?",
+    "respuesta": "Juan Pablo II",
     "aceptadas": [
-      "Manuel Belgrano",
-      "Belgrano"
+      "Juan Pablo II",
+      "Juan Pablo Segundo",
+      "Karol Wojtyla"
     ],
     "distractores": [
-      "José de San Martín",
-      "Mariano Moreno",
-      "Cornelio Saavedra"
+      "Pablo VI",
+      "Juan XXIII",
+      "Benedicto XVI"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-004",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué prócer cruzó la cordillera de los Andes en 1817 al mando del Ejército de los Andes?",
-    "respuesta": "José de San Martín",
+    "pregunta": "¿En qué año asumió Raúl Alfonsín la presidencia, con el regreso de la democracia?",
+    "respuesta": "1983",
     "aceptadas": [
-      "José de San Martín",
-      "San Martín",
-      "General San Martín"
+      "1983"
     ],
     "distractores": [
-      "Manuel Belgrano",
-      "Martín Miguel de Güemes",
-      "Juan Martín de Pueyrredón"
+      "1982",
+      "1984",
+      "1985"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-005",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué presidente argentino es conocido como \"el Padre del Aula\"?",
-    "respuesta": "Domingo Faustino Sarmiento",
+    "pregunta": "¿Quién ejercía la presidencia argentina cuando se produjo el golpe militar del 24 de marzo de 1976?",
+    "respuesta": "Isabel Perón",
     "aceptadas": [
-      "Domingo Faustino Sarmiento",
-      "Sarmiento",
-      "Domingo Sarmiento"
+      "Isabel Perón",
+      "María Estela Martínez de Perón",
+      "Isabel Martínez de Perón",
+      "Isabelita"
     ],
     "distractores": [
-      "Nicolás Avellaneda",
-      "Bartolomé Mitre",
-      "Julio A. Roca"
+      "Héctor Cámpora",
+      "Raúl Lastiri",
+      "Juan Domingo Perón"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-006",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué ciudad se encuentra el Monumento Nacional a la Bandera?",
-    "respuesta": "Rosario",
+    "pregunta": "¿Qué presidente argentino fue derrocado en 1966 por el golpe que llevó al poder a Juan Carlos Onganía?",
+    "respuesta": "Arturo Illia",
     "aceptadas": [
-      "Rosario"
+      "Arturo Illia",
+      "Illia",
+      "Arturo Umberto Illia"
     ],
     "distractores": [
-      "Buenos Aires",
-      "Santa Fe",
-      "Paraná"
+      "Arturo Frondizi",
+      "Roberto Ortiz",
+      "Ramón Castillo"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-007",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cuál es la capital de la provincia de Buenos Aires?",
-    "respuesta": "La Plata",
+    "pregunta": "¿Qué comida es tradición comer el día 29 de cada mes, con un billete debajo del plato?",
+    "respuesta": "Ñoquis",
     "aceptadas": [
-      "La Plata"
+      "Ñoquis",
+      "Noquis",
+      "Gnocchi"
     ],
     "distractores": [
-      "Mar del Plata",
-      "Bahía Blanca",
-      "Tandil"
+      "Ravioles",
+      "Tallarines",
+      "Canelones"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-008",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cuántas provincias tiene la República Argentina?",
-    "respuesta": "23",
+    "pregunta": "¿Qué aguardiente de uva se disputan Perú y Chile como bebida nacional?",
+    "respuesta": "Pisco",
     "aceptadas": [
-      "23",
-      "Veintitrés"
+      "Pisco"
     ],
     "distractores": [
-      "24",
-      "22",
-      "25"
+      "Singani",
+      "Tequila",
+      "Cachaça"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-009",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cuál es la montaña más alta de América?",
-    "respuesta": "Aconcagua",
+    "pregunta": "¿Cuál es la moneda oficial de Paraguay?",
+    "respuesta": "Guaraní",
     "aceptadas": [
-      "Aconcagua",
-      "Cerro Aconcagua"
+      "Guaraní",
+      "Guaraníes"
     ],
     "distractores": [
-      "Ojos del Salado",
-      "Huascarán",
-      "Mercedario"
+      "Boliviano",
+      "Sol",
+      "Peso"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-010",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué provincia argentina se encuentran las Cataratas del Iguazú?",
-    "respuesta": "Misiones",
+    "pregunta": "¿Qué país centroamericano, que tiene como moneda el colón, abolió su ejército en 1948?",
+    "respuesta": "Costa Rica",
     "aceptadas": [
-      "Misiones"
+      "Costa Rica"
     ],
     "distractores": [
-      "Corrientes",
-      "Entre Ríos",
-      "Chaco"
+      "Nicaragua",
+      "Honduras",
+      "Guatemala"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-011",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cómo se llama el famoso glaciar de Santa Cruz conocido por los desprendimientos de hielo sobre el lago Argentino?",
-    "respuesta": "Perito Moreno",
+    "pregunta": "¿Cuál es la capital constitucional de Bolivia?",
+    "respuesta": "Sucre",
     "aceptadas": [
-      "Perito Moreno",
-      "Glaciar Perito Moreno"
+      "Sucre"
     ],
     "distractores": [
-      "Upsala",
-      "Spegazzini",
-      "Onelli"
+      "La Paz",
+      "Cochabamba",
+      "Santa Cruz de la Sierra"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-012",
@@ -207,17 +208,17 @@
   {
     "id": "arg-014",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cuál es la provincia más austral de la Argentina?",
-    "respuesta": "Tierra del Fuego",
+    "pregunta": "¿Qué ciudad argentina es conocida como \"Madre de Ciudades\" por ser la más antigua del país?",
+    "respuesta": "Santiago del Estero",
     "aceptadas": [
-      "Tierra del Fuego"
+      "Santiago del Estero"
     ],
     "distractores": [
-      "Santa Cruz",
-      "Chubut",
-      "Río Negro"
+      "Córdoba",
+      "San Miguel de Tucumán",
+      "Mendoza"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-015",
@@ -239,145 +240,146 @@
   {
     "id": "arg-016",
     "categoria": "argentina-latam",
-    "pregunta": "¿De qué país sudamericano es capital la ciudad de Asunción?",
-    "respuesta": "Paraguay",
+    "pregunta": "¿Qué ciudad peruana fue la capital del Imperio inca?",
+    "respuesta": "Cusco",
     "aceptadas": [
-      "Paraguay"
+      "Cusco",
+      "Cuzco",
+      "Qosqo"
     ],
     "distractores": [
-      "Uruguay",
-      "Bolivia",
-      "Ecuador"
+      "Lima",
+      "Arequipa",
+      "Trujillo"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-017",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué compositor y bandoneonista argentino creó \"Adiós Nonino\" y \"Libertango\"?",
-    "respuesta": "Astor Piazzolla",
+    "pregunta": "¿A qué país pertenecen las islas Galápagos?",
+    "respuesta": "Ecuador",
     "aceptadas": [
-      "Astor Piazzolla",
-      "Piazzolla",
-      "Piazzola"
+      "Ecuador"
     ],
     "distractores": [
-      "Aníbal Troilo",
-      "Osvaldo Pugliese",
-      "Horacio Salgán"
+      "Perú",
+      "Colombia",
+      "Chile"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-018",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué guiso de maíz blanco, porotos y zapallo es típico de las fiestas patrias argentinas?",
-    "respuesta": "Locro",
+    "pregunta": "¿En qué país fue capturado y ejecutado Ernesto \"Che\" Guevara en 1967?",
+    "respuesta": "Bolivia",
     "aceptadas": [
-      "Locro"
+      "Bolivia"
     ],
     "distractores": [
-      "Carbonada",
-      "Humita",
-      "Mazamorra"
+      "Perú",
+      "Colombia",
+      "Venezuela"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-019",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué año se libró la Guerra de Malvinas?",
-    "respuesta": "1982",
+    "pregunta": "¿Qué presidente chileno fue derrocado por el golpe militar del 11 de septiembre de 1973?",
+    "respuesta": "Salvador Allende",
     "aceptadas": [
-      "1982"
+      "Salvador Allende",
+      "Allende"
     ],
     "distractores": [
-      "1978",
-      "1986",
-      "1976"
+      "Eduardo Frei Montalva",
+      "Jorge Alessandri",
+      "Ricardo Lagos"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-020",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué ciudad rionegrina se encuentra el Cerro Catedral?",
-    "respuesta": "San Carlos de Bariloche",
+    "pregunta": "¿Qué cura mexicano dio el \"Grito de Dolores\" en 1810, que inició la independencia de México?",
+    "respuesta": "Miguel Hidalgo",
     "aceptadas": [
-      "San Carlos de Bariloche",
-      "Bariloche"
+      "Miguel Hidalgo",
+      "Hidalgo",
+      "Miguel Hidalgo y Costilla"
     ],
     "distractores": [
-      "San Martín de los Andes",
-      "Villa La Angostura",
-      "Esquel"
+      "José María Morelos",
+      "Benito Juárez",
+      "Agustín de Iturbide"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-021",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cuál es la capital de Brasil?",
-    "respuesta": "Brasilia",
+    "pregunta": "¿En qué año triunfó la Revolución cubana con la entrada de los rebeldes en La Habana?",
+    "respuesta": "1959",
     "aceptadas": [
-      "Brasilia"
+      "1959"
     ],
     "distractores": [
-      "Río de Janeiro",
-      "São Paulo",
-      "Salvador"
+      "1953",
+      "1956",
+      "1962"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-022",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué libertador venezolano le dio su nombre a Bolivia?",
-    "respuesta": "Simón Bolívar",
+    "pregunta": "¿Con qué país comparte Haití la isla La Española?",
+    "respuesta": "República Dominicana",
     "aceptadas": [
-      "Simón Bolívar",
-      "Bolívar",
-      "Bolivar"
+      "República Dominicana",
+      "Dominicana"
     ],
     "distractores": [
-      "Antonio José de Sucre",
-      "Francisco de Miranda",
-      "José de San Martín"
+      "Cuba",
+      "Puerto Rico",
+      "Jamaica"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-023",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cuál es la capital de la provincia de Jujuy?",
-    "respuesta": "San Salvador de Jujuy",
+    "pregunta": "¿Qué militar encabezó en 1879 la campaña conocida como Conquista del Desierto?",
+    "respuesta": "Julio Argentino Roca",
     "aceptadas": [
-      "San Salvador de Jujuy",
-      "San Salvador",
-      "Jujuy"
+      "Julio Argentino Roca",
+      "Julio A. Roca",
+      "Roca"
     ],
     "distractores": [
-      "Salta",
-      "Humahuaca",
-      "Tilcara"
+      "Bartolomé Mitre",
+      "Nicolás Avellaneda",
+      "Lucio V. Mansilla"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-024",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué gran lago andino comparten Perú y Bolivia?",
-    "respuesta": "Titicaca",
+    "pregunta": "¿Qué gobernador bonaerense fundó la ciudad de La Plata en 1882?",
+    "respuesta": "Dardo Rocha",
     "aceptadas": [
-      "Titicaca",
-      "Lago Titicaca"
+      "Dardo Rocha",
+      "Rocha"
     ],
     "distractores": [
-      "Poopó",
-      "Nahuel Huapi",
-      "General Carrera"
+      "Carlos Pellegrini",
+      "Marcelo T. de Alvear",
+      "Adolfo Alsina"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "arg-025",
@@ -766,133 +768,130 @@
   {
     "id": "arg-049",
     "categoria": "argentina-latam",
-    "pregunta": "¿Quién compuso el tango \"La cumparsita\"?",
-    "respuesta": "Gerardo Matos Rodríguez",
+    "pregunta": "¿Qué potencia europea invadió Buenos Aires en 1806 y 1807?",
+    "respuesta": "Gran Bretaña",
     "aceptadas": [
-      "Gerardo Matos Rodríguez",
-      "Matos Rodríguez",
-      "Matos Rodriguez"
+      "Gran Bretaña",
+      "Inglaterra",
+      "Reino Unido"
     ],
     "distractores": [
-      "Ángel Villoldo",
-      "Enrique Santos Discépolo",
-      "Francisco Canaro"
+      "Francia",
+      "Portugal",
+      "Países Bajos"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-050",
     "categoria": "argentina-latam",
-    "pregunta": "¿Quién compuso la música del Himno Nacional Argentino?",
-    "respuesta": "Blas Parera",
+    "pregunta": "¿Qué secretario de la Primera Junta fundó el periódico \"Gazeta de Buenos Ayres\"?",
+    "respuesta": "Mariano Moreno",
     "aceptadas": [
-      "Blas Parera",
-      "Parera"
+      "Mariano Moreno",
+      "Moreno"
     ],
     "distractores": [
-      "Alberto Williams",
-      "Amancio Alcorta",
-      "Carlos Guastavino"
+      "Juan José Castelli",
+      "Manuel Belgrano",
+      "Juan Larrea"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-051",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué año aprobó la Asamblea General Constituyente el Himno Nacional Argentino?",
-    "respuesta": "1813",
+    "pregunta": "¿En qué año se creó el Virreinato del Río de la Plata?",
+    "respuesta": "1776",
     "aceptadas": [
-      "1813"
+      "1776"
     ],
     "distractores": [
-      "1810",
-      "1816",
-      "1820"
+      "1767",
+      "1789",
+      "1806"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-052",
     "categoria": "argentina-latam",
-    "pregunta": "¿Quién fue el primer presidente de las Provincias Unidas del Río de la Plata, en 1826?",
-    "respuesta": "Bernardino Rivadavia",
+    "pregunta": "¿Qué provincia argentina es conocida como \"el Jardín de la República\"?",
+    "respuesta": "Tucumán",
     "aceptadas": [
-      "Bernardino Rivadavia",
-      "Rivadavia"
+      "Tucumán"
     ],
     "distractores": [
-      "Justo José de Urquiza",
-      "Bartolomé Mitre",
-      "Juan Martín de Pueyrredón"
+      "Mendoza",
+      "Salta",
+      "Corrientes"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-053",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué combate de 1845 se recuerda cada 20 de noviembre en el Día de la Soberanía Nacional?",
-    "respuesta": "Vuelta de Obligado",
+    "pregunta": "¿Qué número tiene la ruta nacional más larga de la Argentina, que recorre el oeste del país de norte a sur?",
+    "respuesta": "Ruta 40",
     "aceptadas": [
-      "Vuelta de Obligado",
-      "Obligado",
-      "Combate de la Vuelta de Obligado"
+      "Ruta 40",
+      "40",
+      "Ruta Nacional 40"
     ],
     "distractores": [
-      "San Lorenzo",
-      "Caseros",
-      "Pavón"
+      "Ruta 3",
+      "Ruta 7",
+      "Ruta 9"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-054",
     "categoria": "argentina-latam",
-    "pregunta": "¿En qué ciudad francesa murió José de San Martín?",
-    "respuesta": "Boulogne-sur-Mer",
+    "pregunta": "¿Qué país sudamericano tiene como idioma oficial el neerlandés?",
+    "respuesta": "Surinam",
     "aceptadas": [
-      "Boulogne-sur-Mer",
-      "Boulogne sur Mer",
-      "Boulogne"
+      "Surinam",
+      "Suriname"
     ],
     "distractores": [
-      "París",
-      "Marsella",
-      "Burdeos"
+      "Guyana",
+      "Belice",
+      "Trinidad y Tobago"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-055",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué país latinoamericano fue el primero en declarar su independencia, en 1804?",
-    "respuesta": "Haití",
+    "pregunta": "¿Cuál es la danza nacional de Chile?",
+    "respuesta": "Cueca",
     "aceptadas": [
-      "Haití",
-      "Haiti"
+      "Cueca",
+      "La cueca"
     ],
     "distractores": [
-      "México",
-      "Venezuela",
-      "Paraguay"
+      "Zamba",
+      "Chacarera",
+      "Marinera"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-056",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué argentino ganó el Premio Nobel de la Paz en 1980?",
-    "respuesta": "Adolfo Pérez Esquivel",
+    "pregunta": "¿A qué deidad andina de la tierra se le rinde homenaje cada 1 de agosto en el noroeste argentino?",
+    "respuesta": "Pachamama",
     "aceptadas": [
-      "Adolfo Pérez Esquivel",
-      "Pérez Esquivel",
-      "Perez Esquivel"
+      "Pachamama",
+      "Madre Tierra"
     ],
     "distractores": [
-      "Carlos Saavedra Lamas",
-      "Raúl Alfonsín",
-      "Bernardo Houssay"
+      "Inti",
+      "Viracocha",
+      "Ekeko"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-057",
@@ -913,50 +912,49 @@
   {
     "id": "arg-058",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué virrey fue desplazado por la Revolución de Mayo de 1810?",
-    "respuesta": "Baltasar Hidalgo de Cisneros",
+    "pregunta": "¿Qué colonos fundaron a fines del siglo XIX los pueblos chubutenses de Gaiman y Trelew?",
+    "respuesta": "Galeses",
     "aceptadas": [
-      "Baltasar Hidalgo de Cisneros",
-      "Hidalgo de Cisneros",
-      "Cisneros"
+      "Galeses",
+      "Colonos galeses"
     ],
     "distractores": [
-      "Santiago de Liniers",
-      "Rafael de Sobremonte",
-      "Pedro de Cevallos"
+      "Escoceses",
+      "Irlandeses",
+      "Alemanes"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-059",
     "categoria": "argentina-latam",
-    "pregunta": "¿Qué pensador tucumano escribió las \"Bases\" que inspiraron la Constitución de 1853?",
-    "respuesta": "Juan Bautista Alberdi",
+    "pregunta": "¿Qué ley de 1884 estableció en Argentina la educación primaria gratuita, obligatoria y gradual?",
+    "respuesta": "Ley 1420",
     "aceptadas": [
-      "Juan Bautista Alberdi",
-      "Alberdi"
+      "Ley 1420",
+      "1420"
     ],
     "distractores": [
-      "Domingo Faustino Sarmiento",
-      "Esteban Echeverría",
-      "Bartolomé Mitre"
+      "Ley Láinez",
+      "Ley Avellaneda",
+      "Ley Sáenz Peña"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "arg-060",
     "categoria": "argentina-latam",
-    "pregunta": "¿Cómo se llama la depresión de Santa Cruz que es el punto más bajo de la Argentina?",
-    "respuesta": "Laguna del Carbón",
+    "pregunta": "¿En qué batalla de 1818 San Martín aseguró la independencia de Chile?",
+    "respuesta": "Maipú",
     "aceptadas": [
-      "Laguna del Carbón",
-      "Laguna del Carbon"
+      "Maipú",
+      "Maipo"
     ],
     "distractores": [
-      "Bajo del Gualicho",
-      "Salinas Grandes",
-      "Laguna Mar Chiquita"
+      "Cancha Rayada",
+      "Rancagua",
+      "Pichincha"
     ],
-    "dificultad": 3
+    "dificultad": 2
   }
 ]

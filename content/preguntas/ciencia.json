@@ -2,37 +2,35 @@
   {
     "id": "cie-001",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el planeta más grande del sistema solar?",
-    "respuesta": "Júpiter",
+    "pregunta": "¿Qué elemento químico se representa con el símbolo Zn?",
+    "respuesta": "Zinc",
     "aceptadas": [
-      "Júpiter",
-      "Jupiter"
+      "Zinc",
+      "Cinc"
     ],
     "distractores": [
-      "Saturno",
-      "Neptuno",
-      "Urano"
+      "Circonio",
+      "Estaño",
+      "Níquel"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-002",
     "categoria": "ciencia",
-    "pregunta": "¿Qué gas toman las plantas del aire para realizar la fotosíntesis?",
-    "respuesta": "Dióxido de carbono",
+    "pregunta": "¿Qué glándula con forma de mariposa, ubicada en el cuello, regula el metabolismo?",
+    "respuesta": "Tiroides",
     "aceptadas": [
-      "Dióxido de carbono",
-      "Dioxido de carbono",
-      "CO2",
-      "Anhídrido carbónico",
-      "Gas carbónico"
+      "Tiroides",
+      "Glándula tiroides",
+      "Glandula tiroides"
     ],
     "distractores": [
-      "Oxígeno",
-      "Nitrógeno",
-      "Metano"
+      "Hipófisis",
+      "Suprarrenal",
+      "Timo"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-003",
@@ -53,32 +51,32 @@
   {
     "id": "cie-004",
     "categoria": "ciencia",
-    "pregunta": "¿Qué elemento químico se representa con el símbolo Fe?",
-    "respuesta": "Hierro",
+    "pregunta": "¿Qué enfermedad, provocada por la falta de vitamina C, sufrían los marineros en los viajes largos?",
+    "respuesta": "Escorbuto",
     "aceptadas": [
-      "Hierro"
+      "Escorbuto"
     ],
     "distractores": [
-      "Flúor",
-      "Fósforo",
-      "Francio"
+      "Raquitismo",
+      "Beriberi",
+      "Pelagra"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-005",
     "categoria": "ciencia",
-    "pregunta": "¿Qué elemento químico se representa con el símbolo Au?",
-    "respuesta": "Oro",
+    "pregunta": "¿Cómo se llama el músculo con forma de cúpula que separa el tórax del abdomen y es clave para respirar?",
+    "respuesta": "Diafragma",
     "aceptadas": [
-      "Oro"
+      "Diafragma"
     ],
     "distractores": [
-      "Plata",
-      "Aluminio",
-      "Argón"
+      "Intercostales",
+      "Pectoral mayor",
+      "Recto abdominal"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-006",
@@ -143,130 +141,142 @@
   {
     "id": "cie-010",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
-    "respuesta": "Piel",
+    "pregunta": "¿Qué proteína de los glóbulos rojos transporta el oxígeno por la sangre?",
+    "respuesta": "Hemoglobina",
     "aceptadas": [
-      "Piel",
-      "La piel"
+      "Hemoglobina"
     ],
     "distractores": [
-      "Hígado",
-      "Intestino delgado",
-      "Pulmón"
+      "Albúmina",
+      "Queratina",
+      "Melanina"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-011",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el planeta más cercano al Sol?",
-    "respuesta": "Mercurio",
+    "pregunta": "¿Cuántos dientes tiene la dentadura definitiva completa de un adulto, incluidas las muelas de juicio?",
+    "respuesta": "32",
     "aceptadas": [
-      "Mercurio",
-      "Mercury"
+      "32",
+      "Treinta y dos"
     ],
     "distractores": [
-      "Venus",
-      "Marte",
-      "Tierra"
+      "28",
+      "30",
+      "36"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-012",
     "categoria": "ciencia",
-    "pregunta": "¿Qué planeta es conocido como \"el planeta rojo\"?",
-    "respuesta": "Marte",
+    "pregunta": "¿Cuál es el músculo más grande del cuerpo humano por volumen?",
+    "respuesta": "Glúteo mayor",
     "aceptadas": [
-      "Marte",
-      "Mars"
+      "Glúteo mayor",
+      "Gluteo mayor",
+      "Glúteo máximo",
+      "Gluteo maximo",
+      "Glúteo",
+      "Gluteo"
     ],
     "distractores": [
-      "Júpiter",
-      "Venus",
-      "Mercurio"
+      "Cuádriceps",
+      "Dorsal ancho",
+      "Bíceps femoral"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-013",
     "categoria": "ciencia",
-    "pregunta": "¿Qué científico formuló la teoría de la relatividad?",
-    "respuesta": "Albert Einstein",
+    "pregunta": "¿En qué capa del ojo están los conos y los bastones, las células sensibles a la luz?",
+    "respuesta": "Retina",
     "aceptadas": [
-      "Albert Einstein",
-      "Einstein"
+      "Retina"
     ],
     "distractores": [
-      "Isaac Newton",
-      "Niels Bohr",
-      "Max Planck"
+      "Córnea",
+      "Iris",
+      "Cristalino"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-014",
     "categoria": "ciencia",
-    "pregunta": "¿Qué científico inglés formuló la ley de la gravitación universal en el siglo XVII?",
-    "respuesta": "Isaac Newton",
+    "pregunta": "¿Cómo se llama el proceso por el cual las plantas liberan vapor de agua a través de los estomas de sus hojas?",
+    "respuesta": "Transpiración",
     "aceptadas": [
-      "Isaac Newton",
-      "Newton"
+      "Transpiración",
+      "Transpiracion",
+      "Transpiración vegetal"
     ],
     "distractores": [
-      "Galileo Galilei",
-      "Johannes Kepler",
-      "Robert Hooke"
+      "Fotosíntesis",
+      "Ósmosis",
+      "Germinación"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-015",
     "categoria": "ciencia",
-    "pregunta": "¿Quién escribió \"El origen de las especies\", donde expuso la evolución por selección natural?",
-    "respuesta": "Charles Darwin",
+    "pregunta": "¿Qué naturalista sueco creó en el siglo XVIII la nomenclatura binomial (género y especie) para nombrar a los seres vivos?",
+    "respuesta": "Carlos Linneo",
     "aceptadas": [
-      "Charles Darwin",
-      "Darwin"
+      "Carlos Linneo",
+      "Linneo",
+      "Carl Linnaeus",
+      "Linnaeus",
+      "Carl von Linné",
+      "Linné",
+      "Carl Linneo"
     ],
     "distractores": [
-      "Gregor Mendel",
+      "Georges Cuvier",
       "Jean-Baptiste Lamarck",
-      "Alfred Wegener"
+      "Alexander von Humboldt"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-016",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el animal terrestre más rápido del mundo?",
-    "respuesta": "Guepardo",
+    "pregunta": "La orca, ¿es en realidad la especie más grande de qué familia de cetáceos?",
+    "respuesta": "Delfines",
     "aceptadas": [
-      "Guepardo",
-      "Chita",
-      "Cheetah"
+      "Delfines",
+      "Delfín",
+      "Delfin",
+      "Delfínidos",
+      "Delfinidos"
     ],
     "distractores": [
-      "León",
-      "Antílope",
-      "Galgo"
+      "Rorcuales",
+      "Cachalotes",
+      "Marsopas"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-017",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el animal más grande que existe en la Tierra?",
-    "respuesta": "Ballena azul",
+    "pregunta": "¿Qué científico estadounidense describió en 1953, junto a Francis Crick, la estructura en doble hélice del ADN?",
+    "respuesta": "James Watson",
     "aceptadas": [
-      "Ballena azul"
+      "James Watson",
+      "Watson",
+      "James D. Watson"
     ],
     "distractores": [
-      "Elefante africano",
-      "Cachalote",
-      "Tiburón ballena"
+      "Linus Pauling",
+      "Erwin Chargaff",
+      "Max Perutz"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-018",
@@ -325,53 +335,53 @@
   {
     "id": "cie-021",
     "categoria": "ciencia",
-    "pregunta": "¿Cómo se llama la estrella más cercana al Sol?",
-    "respuesta": "Próxima Centauri",
+    "pregunta": "¿Cómo se llamaba la oveja que en 1996 se convirtió en el primer mamífero clonado a partir de una célula adulta?",
+    "respuesta": "Dolly",
     "aceptadas": [
-      "Próxima Centauri",
-      "Proxima Centauri",
-      "Próxima",
-      "Alfa Centauri C"
+      "Dolly",
+      "Oveja Dolly"
     ],
     "distractores": [
-      "Sirio",
-      "Vega",
-      "Betelgeuse"
+      "Matilda",
+      "Bessie",
+      "Shaun"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-022",
     "categoria": "ciencia",
-    "pregunta": "¿Qué planeta es famoso por sus grandes y brillantes anillos, visibles con un telescopio pequeño?",
-    "respuesta": "Saturno",
+    "pregunta": "¿A qué clase de animales pertenece el ajolote, famoso por su capacidad de regenerar partes de su cuerpo?",
+    "respuesta": "Anfibios",
     "aceptadas": [
-      "Saturno",
-      "Saturn"
+      "Anfibios",
+      "Anfibio"
     ],
     "distractores": [
-      "Júpiter",
-      "Urano",
-      "Neptuno"
+      "Reptiles",
+      "Peces",
+      "Crustáceos"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-023",
     "categoria": "ciencia",
-    "pregunta": "¿Cómo se llama la galaxia en la que se encuentra el sistema solar?",
-    "respuesta": "Vía Láctea",
+    "pregunta": "¿Qué pequeña ave es la única capaz de volar hacia atrás de forma sostenida?",
+    "respuesta": "Colibrí",
     "aceptadas": [
-      "Vía Láctea",
-      "Via Lactea",
-      "Milky Way"
+      "Colibrí",
+      "Colibri",
+      "Colibríes",
+      "Picaflor",
+      "Picaflores"
     ],
     "distractores": [
-      "Andrómeda",
-      "Galaxia del Triángulo",
-      "Nube de Magallanes"
+      "Golondrina",
+      "Vencejo",
+      "Martín pescador"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-024",
@@ -445,50 +455,51 @@
   {
     "id": "cie-028",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el hueso más largo del cuerpo humano?",
-    "respuesta": "Fémur",
+    "pregunta": "¿Cómo se llaman los árboles que pierden todas sus hojas en otoño, como el álamo o el roble?",
+    "respuesta": "Caducifolios",
     "aceptadas": [
-      "Fémur",
-      "Femur"
+      "Caducifolios",
+      "Caducifolio",
+      "De hoja caduca",
+      "Hoja caduca"
     ],
     "distractores": [
-      "Tibia",
-      "Húmero",
-      "Peroné"
+      "Perennifolios",
+      "Coníferas",
+      "Suculentas"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-029",
     "categoria": "ciencia",
-    "pregunta": "¿Qué científico escocés descubrió la penicilina en 1928?",
-    "respuesta": "Alexander Fleming",
+    "pregunta": "¿Qué gas noble da su característico brillo rojo anaranjado a los carteles luminosos clásicos?",
+    "respuesta": "Neón",
     "aceptadas": [
-      "Alexander Fleming",
-      "Fleming"
+      "Neón",
+      "Neon"
     ],
     "distractores": [
-      "Louis Pasteur",
-      "Robert Koch",
-      "Edward Jenner"
+      "Argón",
+      "Kriptón",
+      "Helio"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-030",
     "categoria": "ciencia",
-    "pregunta": "¿Qué médico inglés desarrolló a fines del siglo XVIII la vacuna contra la viruela?",
-    "respuesta": "Edward Jenner",
+    "pregunta": "¿Cuál es el metal más abundante en la corteza terrestre?",
+    "respuesta": "Aluminio",
     "aceptadas": [
-      "Edward Jenner",
-      "Jenner"
+      "Aluminio"
     ],
     "distractores": [
-      "Louis Pasteur",
-      "Robert Koch",
-      "Joseph Lister"
+      "Hierro",
+      "Calcio",
+      "Cobre"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-031",
@@ -563,34 +574,34 @@
   {
     "id": "cie-035",
     "categoria": "ciencia",
-    "pregunta": "¿Qué elemento químico tiene el número atómico 1?",
-    "respuesta": "Hidrógeno",
+    "pregunta": "¿Qué aleación se obtiene principalmente combinando cobre y estaño?",
+    "respuesta": "Bronce",
     "aceptadas": [
-      "Hidrógeno",
-      "Hidrogeno"
+      "Bronce"
     ],
     "distractores": [
-      "Helio",
-      "Oxígeno",
-      "Carbono"
+      "Latón",
+      "Acero",
+      "Peltre"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-036",
     "categoria": "ciencia",
-    "pregunta": "¿Qué gas noble se usa para inflar globos que flotan en el aire?",
-    "respuesta": "Helio",
+    "pregunta": "¿Qué científico francés aplicó en 1885 la primera vacuna contra la rabia en un ser humano?",
+    "respuesta": "Louis Pasteur",
     "aceptadas": [
-      "Helio",
-      "Helium"
+      "Louis Pasteur",
+      "Pasteur",
+      "Luis Pasteur"
     ],
     "distractores": [
-      "Neón",
-      "Argón",
-      "Kriptón"
+      "Robert Koch",
+      "Edward Jenner",
+      "Claude Bernard"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-037",
@@ -611,49 +622,51 @@
   {
     "id": "cie-038",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el único mamífero capaz de volar activamente batiendo sus alas?",
-    "respuesta": "Murciélago",
+    "pregunta": "¿Qué elemento químico descubrió Marie Curie y bautizó en honor a su país natal?",
+    "respuesta": "Polonio",
     "aceptadas": [
-      "Murciélago",
-      "Murcielago",
-      "Murciélagos"
+      "Polonio"
     ],
     "distractores": [
-      "Ardilla voladora",
-      "Colugo",
-      "Petauro del azúcar"
+      "Radio",
+      "Francio",
+      "Germanio"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-039",
     "categoria": "ciencia",
-    "pregunta": "¿Cómo se llama el proceso por el cual una oruga se transforma en mariposa?",
-    "respuesta": "Metamorfosis",
+    "pregunta": "¿Cómo se llama el paso directo de una sustancia del estado sólido al gaseoso, como ocurre con el hielo seco?",
+    "respuesta": "Sublimación",
     "aceptadas": [
-      "Metamorfosis"
+      "Sublimación",
+      "Sublimacion"
     ],
     "distractores": [
-      "Mitosis",
-      "Fotosíntesis",
-      "Muda"
+      "Evaporación",
+      "Condensación",
+      "Fusión"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-040",
     "categoria": "ciencia",
-    "pregunta": "¿Qué pigmento les da el color verde a las plantas?",
-    "respuesta": "Clorofila",
+    "pregunta": "¿Cuál es la unidad de frecuencia en el Sistema Internacional?",
+    "respuesta": "Hercio",
     "aceptadas": [
-      "Clorofila"
+      "Hercio",
+      "Hertz",
+      "Hz",
+      "Hertzio"
     ],
     "distractores": [
-      "Caroteno",
-      "Melanina",
-      "Hemoglobina"
+      "Decibel",
+      "Julio",
+      "Pascal"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-041",
@@ -673,18 +686,17 @@
   {
     "id": "cie-042",
     "categoria": "ciencia",
-    "pregunta": "¿Quién fue el primer ser humano en pisar la Luna?",
-    "respuesta": "Neil Armstrong",
+    "pregunta": "¿Cómo se llama la temperatura más baja posible, equivalente a 0 kelvin (−273,15 °C)?",
+    "respuesta": "Cero absoluto",
     "aceptadas": [
-      "Neil Armstrong",
-      "Armstrong"
+      "Cero absoluto"
     ],
     "distractores": [
-      "Buzz Aldrin",
-      "Yuri Gagarin",
-      "Michael Collins"
+      "Punto triple",
+      "Punto de congelación",
+      "Punto de rocío"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-043",
@@ -708,17 +720,18 @@
   {
     "id": "cie-044",
     "categoria": "ciencia",
-    "pregunta": "¿En qué año llegó el ser humano por primera vez a la Luna?",
-    "respuesta": "1969",
+    "pregunta": "¿Qué físico danés propuso en 1913 un modelo atómico con los electrones girando en órbitas fijas alrededor del núcleo?",
+    "respuesta": "Niels Bohr",
     "aceptadas": [
-      "1969"
+      "Niels Bohr",
+      "Bohr"
     ],
     "distractores": [
-      "1957",
-      "1972",
-      "1981"
+      "Ernest Rutherford",
+      "Max Planck",
+      "Werner Heisenberg"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-045",
@@ -760,68 +773,72 @@
   {
     "id": "cie-047",
     "categoria": "ciencia",
-    "pregunta": "¿Cuál es el ave más grande del mundo?",
-    "respuesta": "Avestruz",
+    "pregunta": "¿Qué partícula del núcleo atómico no tiene carga eléctrica?",
+    "respuesta": "Neutrón",
     "aceptadas": [
-      "Avestruz",
-      "Avestruces"
+      "Neutrón",
+      "Neutron",
+      "Neutrones"
     ],
     "distractores": [
-      "Emú",
-      "Cóndor andino",
-      "Casuario"
+      "Protón",
+      "Electrón",
+      "Positrón"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "cie-048",
     "categoria": "ciencia",
-    "pregunta": "¿Cuántos corazones tiene un pulpo?",
-    "respuesta": "3",
+    "pregunta": "¿Qué físico alemán descubrió los rayos X en 1895?",
+    "respuesta": "Wilhelm Röntgen",
     "aceptadas": [
-      "3",
-      "Tres"
+      "Wilhelm Röntgen",
+      "Röntgen",
+      "Roentgen",
+      "Rontgen",
+      "Wilhelm Conrad Röntgen",
+      "Wilhelm Roentgen"
     ],
     "distractores": [
-      "1",
-      "2",
-      "8"
+      "Heinrich Hertz",
+      "Max Born",
+      "Henri Becquerel"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-049",
     "categoria": "ciencia",
-    "pregunta": "¿Qué científico argentino ganó el Premio Nobel de Medicina en 1947?",
-    "respuesta": "Bernardo Houssay",
+    "pregunta": "¿Cómo se llama el fenómeno por el cual la sirena de una ambulancia suena más aguda al acercarse y más grave al alejarse?",
+    "respuesta": "Efecto Doppler",
     "aceptadas": [
-      "Bernardo Houssay",
-      "Houssay",
-      "Bernardo Alberto Houssay"
+      "Efecto Doppler",
+      "Doppler"
     ],
     "distractores": [
-      "Luis Federico Leloir",
-      "César Milstein",
-      "René Favaloro"
+      "Efecto Joule",
+      "Efecto Coriolis",
+      "Efecto Tyndall"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-050",
     "categoria": "ciencia",
-    "pregunta": "¿Qué científico argentino ganó el Premio Nobel de Química en 1970?",
-    "respuesta": "Luis Federico Leloir",
+    "pregunta": "¿Qué sabio griego habría gritado \"¡Eureka!\" al descubrir, en la bañera, el principio de flotación de los cuerpos?",
+    "respuesta": "Arquímedes",
     "aceptadas": [
-      "Luis Federico Leloir",
-      "Leloir",
-      "Luis Leloir"
+      "Arquímedes",
+      "Arquimedes",
+      "Arquímedes de Siracusa"
     ],
     "distractores": [
-      "Bernardo Houssay",
-      "César Milstein",
-      "René Favaloro"
+      "Pitágoras",
+      "Euclides",
+      "Tales de Mileto"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-051",
@@ -879,117 +896,115 @@
   {
     "id": "cie-054",
     "categoria": "ciencia",
-    "pregunta": "¿Qué planeta gira prácticamente \"acostado\", con su eje inclinado unos 98 grados?",
-    "respuesta": "Urano",
+    "pregunta": "¿Cómo se llama la luna más grande de Saturno, la única del sistema solar con una atmósfera densa?",
+    "respuesta": "Titán",
     "aceptadas": [
-      "Urano",
-      "Uranus"
+      "Titán",
+      "Titan"
     ],
     "distractores": [
-      "Neptuno",
-      "Saturno",
-      "Venus"
+      "Europa",
+      "Ganimedes",
+      "Encélado"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-055",
     "categoria": "ciencia",
-    "pregunta": "¿Qué astrónomo alemán formuló las tres leyes del movimiento de los planetas en órbitas elípticas?",
-    "respuesta": "Johannes Kepler",
+    "pregunta": "¿Cómo se llama el cometa que se acerca a la Tierra cada 75 o 76 años y fue visible por última vez en 1986?",
+    "respuesta": "Halley",
     "aceptadas": [
-      "Johannes Kepler",
-      "Kepler",
-      "Juan Kepler"
+      "Halley",
+      "Cometa Halley",
+      "Cometa de Halley"
     ],
     "distractores": [
-      "Galileo Galilei",
-      "Tycho Brahe",
-      "Nicolás Copérnico"
+      "Hale-Bopp",
+      "Encke",
+      "Shoemaker-Levy"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-056",
     "categoria": "ciencia",
-    "pregunta": "¿Cómo se llama el grupo de mamíferos que ponen huevos, como el ornitorrinco?",
-    "respuesta": "Monotremas",
+    "pregunta": "¿Qué telescopio espacial, lanzado en 1990, lleva el nombre de un astrónomo estadounidense?",
+    "respuesta": "Hubble",
     "aceptadas": [
-      "Monotremas",
-      "Monotrema",
-      "Monotremata"
+      "Hubble",
+      "Telescopio Hubble",
+      "Telescopio espacial Hubble"
     ],
     "distractores": [
-      "Marsupiales",
-      "Placentarios",
-      "Cetáceos"
+      "Spitzer",
+      "Kepler",
+      "James Webb"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-057",
     "categoria": "ciencia",
-    "pregunta": "¿Qué elemento químico se representa con el símbolo Sn?",
-    "respuesta": "Estaño",
+    "pregunta": "¿Cómo se llamaba la perra soviética que en 1957 se convirtió en el primer animal en orbitar la Tierra?",
+    "respuesta": "Laika",
     "aceptadas": [
-      "Estaño",
-      "Estano"
+      "Laika"
     ],
     "distractores": [
-      "Azufre",
-      "Estroncio",
-      "Silicio"
+      "Strelka",
+      "Zvezdochka",
+      "Chernushka"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-058",
     "categoria": "ciencia",
-    "pregunta": "¿Qué elemento químico se representa con el símbolo W?",
-    "respuesta": "Tungsteno",
+    "pregunta": "¿Qué apellido lleva la escala de magnitud de los terremotos creada en 1935 por un sismólogo estadounidense?",
+    "respuesta": "Richter",
     "aceptadas": [
-      "Tungsteno",
-      "Wolframio",
-      "Wolfram"
+      "Richter",
+      "Escala de Richter",
+      "Escala Richter"
     ],
     "distractores": [
-      "Vanadio",
-      "Titanio",
-      "Xenón"
+      "Mercalli",
+      "Beaufort",
+      "Saffir-Simpson"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-059",
     "categoria": "ciencia",
-    "pregunta": "¿Qué escala, que va del 1 al 10, mide la dureza de los minerales?",
-    "respuesta": "Mohs",
+    "pregunta": "¿Cómo se llama el supercontinente que reunía casi todas las tierras emergidas hace unos 300 millones de años?",
+    "respuesta": "Pangea",
     "aceptadas": [
-      "Mohs",
-      "Escala de Mohs"
+      "Pangea",
+      "Pangaea"
     ],
     "distractores": [
-      "Richter",
-      "Beaufort",
-      "Kelvin"
+      "Gondwana",
+      "Laurasia",
+      "Rodinia"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "cie-060",
     "categoria": "ciencia",
-    "pregunta": "¿Qué químico francés, considerado padre de la química moderna, enunció la ley de conservación de la masa?",
-    "respuesta": "Antoine Lavoisier",
+    "pregunta": "¿Cómo se llama la capa de la Tierra ubicada entre la corteza y el núcleo?",
+    "respuesta": "Manto",
     "aceptadas": [
-      "Antoine Lavoisier",
-      "Lavoisier",
-      "Antoine-Laurent Lavoisier"
+      "Manto",
+      "Manto terrestre"
     ],
     "distractores": [
-      "Robert Boyle",
-      "John Dalton",
-      "Louis Pasteur"
+      "Hidrosfera",
+      "Ionosfera",
+      "Magnetosfera"
     ],
-    "dificultad": 3
+    "dificultad": 2
   }
 ]

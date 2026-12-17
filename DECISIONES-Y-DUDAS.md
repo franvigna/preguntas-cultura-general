@@ -77,3 +77,11 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 
 - En la partida de 10, después de elegir "Escribir respuesta" aparece el botón "Mejor ver opciones · +1 pt" para pasar a las 4 opciones.
 - El camino inverso (de opciones a escribir) **no** existe: después de ver las opciones, escribir por 3 pts sería trampa.
+
+## Todas las preguntas de dificultad media (v1.0.0.6)
+
+- Pedido: todas las preguntas con 2 estrellas. Había 190 de nivel 1 y 95 de nivel 3. **No les cambié solo la etiqueta**: las reemplacé por preguntas nuevas de dificultad media, con el mismo id y la misma categoría. Las 195 que ya eran medias quedaron igual.
+- Criterio de "media": un adulto informado la acierta más o menos la mitad de las veces. Sin datos escolares obvios (Colón 1492, la capital de Francia) ni trivia de especialista. Sin datos que puedan cambiar antes de diciembre de 2026 (cargos actuales, récords vigentes, cantidad de títulos de jugadores en actividad).
+- `scripts/content-check.mjs` ahora **rechaza cualquier pregunta que no sea de dificultad 2**.
+- Verificado: no hay preguntas duplicadas. Todas las variantes aceptadas pasan el corrector y ningún distractor pasa. Algunas respuestas se repiten entre categorías (Suecia, Francia, 2007…), pero preguntan cosas distintas.
+- Al cambiar el banco, las preguntas "ya vistas" guardadas en el navegador quedan con ids que ahora apuntan a otras preguntas. No pasa nada grave: solo afecta qué preguntas se priorizan como no vistas.

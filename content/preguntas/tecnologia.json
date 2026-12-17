@@ -2,19 +2,17 @@
   {
     "id": "tec-001",
     "categoria": "tecnologia",
-    "pregunta": "¿A quién se le otorgó en 1876, en Estados Unidos, la patente del teléfono?",
-    "respuesta": "Alexander Graham Bell",
+    "pregunta": "¿Qué lenguaje de programación creó el neerlandés Guido van Rossum?",
+    "respuesta": "Python",
     "aceptadas": [
-      "Alexander Graham Bell",
-      "Graham Bell",
-      "Bell"
+      "Python"
     ],
     "distractores": [
-      "Thomas Edison",
-      "Samuel Morse",
-      "Nikola Tesla"
+      "Ruby",
+      "Perl",
+      "PHP"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-002",
@@ -36,19 +34,19 @@
   {
     "id": "tec-003",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué orfebre alemán desarrolló la imprenta de tipos móviles en Europa hacia 1440?",
-    "respuesta": "Johannes Gutenberg",
+    "pregunta": "En las direcciones web que empiezan con HTTPS, ¿qué significa la \"S\" final?",
+    "respuesta": "Secure",
     "aceptadas": [
-      "Johannes Gutenberg",
-      "Gutenberg",
-      "Juan Gutenberg"
+      "Secure",
+      "Seguro",
+      "Segura"
     ],
     "distractores": [
-      "William Caxton",
-      "Aldo Manuzio",
-      "Leonardo da Vinci"
+      "Server",
+      "System",
+      "Session"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-004",
@@ -154,130 +152,127 @@
   {
     "id": "tec-010",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué significa la sigla PDF?",
-    "respuesta": "Portable Document Format",
+    "pregunta": "¿Qué tecnología inalámbrica de corto alcance lleva el nombre de un rey vikingo danés del siglo X?",
+    "respuesta": "Bluetooth",
     "aceptadas": [
-      "Portable Document Format",
-      "Formato de documento portátil"
+      "Bluetooth"
     ],
     "distractores": [
-      "Printable Document File",
-      "Public Data Format",
-      "Personal Document Folder"
+      "Wi-Fi",
+      "NFC",
+      "Zigbee"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-011",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué significa la sigla IA, tan mencionada en tecnología?",
-    "respuesta": "Inteligencia artificial",
+    "pregunta": "¿Qué significa la sigla VPN?",
+    "respuesta": "Virtual Private Network",
     "aceptadas": [
-      "Inteligencia artificial",
-      "Artificial Intelligence"
+      "Virtual Private Network",
+      "Red privada virtual"
     ],
     "distractores": [
-      "Interfaz automática",
-      "Información avanzada",
-      "Integración algorítmica"
+      "Variable Protocol Network",
+      "Virtual Port Navigator",
+      "Verified Public Node"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-012",
     "categoria": "tecnologia",
-    "pregunta": "¿Quién fundó Microsoft junto a Paul Allen en 1975?",
-    "respuesta": "Bill Gates",
+    "pregunta": "¿Qué significa la sigla IoT, usada para los dispositivos conectados a la red?",
+    "respuesta": "Internet of Things",
     "aceptadas": [
-      "Bill Gates",
-      "Gates",
-      "William Gates"
+      "Internet of Things",
+      "Internet de las cosas"
     ],
     "distractores": [
-      "Steve Jobs",
-      "Steve Wozniak",
-      "Larry Ellison"
+      "Input Output Terminal",
+      "Integration of Technology",
+      "Internal Operating Tool"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-013",
     "categoria": "tecnologia",
-    "pregunta": "¿Quién fundó Apple en 1976 junto a Steve Wozniak y Ronald Wayne?",
-    "respuesta": "Steve Jobs",
-    "aceptadas": [
-      "Steve Jobs",
-      "Jobs",
-      "Steven Jobs"
-    ],
-    "distractores": [
-      "Bill Gates",
-      "Paul Allen",
-      "Tim Cook"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "tec-014",
-    "categoria": "tecnologia",
-    "pregunta": "¿Qué estudiante de Harvard lanzó Facebook en 2004 junto a algunos compañeros?",
-    "respuesta": "Mark Zuckerberg",
-    "aceptadas": [
-      "Mark Zuckerberg",
-      "Zuckerberg"
-    ],
-    "distractores": [
-      "Jack Dorsey",
-      "Larry Page",
-      "Kevin Systrom"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "tec-015",
-    "categoria": "tecnologia",
-    "pregunta": "¿Cómo se llamaba originalmente el proyecto de buscador de Larry Page y Sergey Brin que luego se convirtió en Google?",
-    "respuesta": "BackRub",
-    "aceptadas": [
-      "BackRub",
-      "Back Rub"
-    ],
-    "distractores": [
-      "PageRank",
-      "Googol",
-      "AltaVista"
-    ],
-    "dificultad": 3
-  },
-  {
-    "id": "tec-016",
-    "categoria": "tecnologia",
-    "pregunta": "¿Qué empresa desarrolla el sistema operativo Windows?",
-    "respuesta": "Microsoft",
-    "aceptadas": [
-      "Microsoft"
-    ],
-    "distractores": [
-      "Apple",
-      "IBM",
-      "Intel"
-    ],
-    "dificultad": 1
-  },
-  {
-    "id": "tec-017",
-    "categoria": "tecnologia",
-    "pregunta": "¿Qué empresa fundaron Larry Page y Sergey Brin en 1998?",
+    "pregunta": "¿Qué empresa compró en 2005 la compañía que desarrollaba el sistema operativo Android?",
     "respuesta": "Google",
     "aceptadas": [
       "Google"
     ],
     "distractores": [
-      "Yahoo",
-      "Amazon",
-      "Netscape"
+      "Samsung",
+      "Motorola",
+      "Microsoft"
     ],
-    "dificultad": 1
+    "dificultad": 2
+  },
+  {
+    "id": "tec-014",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué red social para compartir fotos compró Facebook en 2012 por unos mil millones de dólares?",
+    "respuesta": "Instagram",
+    "aceptadas": [
+      "Instagram"
+    ],
+    "distractores": [
+      "Snapchat",
+      "Pinterest",
+      "Flickr"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-015",
+    "categoria": "tecnologia",
+    "pregunta": "¿Cómo se llama el rey tortuga que es el gran archienemigo de Mario en los videojuegos de Nintendo?",
+    "respuesta": "Bowser",
+    "aceptadas": [
+      "Bowser"
+    ],
+    "distractores": [
+      "Wario",
+      "Ganondorf",
+      "Dr. Robotnik"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-016",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué videojuego de 1993, de id Software, popularizó los juegos de disparos en primera persona?",
+    "respuesta": "Doom",
+    "aceptadas": [
+      "Doom"
+    ],
+    "distractores": [
+      "Quake",
+      "Half-Life",
+      "Duke Nukem 3D"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "tec-017",
+    "categoria": "tecnologia",
+    "pregunta": "¿Qué significa la sigla SSD, usada para un tipo de disco de almacenamiento?",
+    "respuesta": "Solid State Drive",
+    "aceptadas": [
+      "Solid State Drive",
+      "Solid-State Drive",
+      "Unidad de estado sólido",
+      "Unidad de estado solido"
+    ],
+    "distractores": [
+      "Super Speed Disk",
+      "Serial Storage Device",
+      "Secure System Drive"
+    ],
+    "dificultad": 2
   },
   {
     "id": "tec-018",
@@ -313,33 +308,36 @@
   {
     "id": "tec-020",
     "categoria": "tecnologia",
-    "pregunta": "¿Cómo se llamaba la computadora electrónica de propósito general presentada en 1946 en la Universidad de Pensilvania?",
-    "respuesta": "ENIAC",
+    "pregunta": "¿Qué significa la sigla QR de los códigos QR?",
+    "respuesta": "Quick Response",
     "aceptadas": [
-      "ENIAC"
+      "Quick Response",
+      "Respuesta rápida",
+      "Respuesta rapida"
     ],
     "distractores": [
-      "Z3",
-      "Colossus",
-      "Mark I"
+      "Quality Recognition",
+      "Query Result",
+      "Quick Reference"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-021",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué matemático británico, clave para descifrar la máquina Enigma, es considerado padre de la informática teórica?",
-    "respuesta": "Alan Turing",
+    "pregunta": "¿Qué dispositivo presentó Douglas Engelbart en 1968, en la famosa demostración conocida como \"la madre de todas las demos\"?",
+    "respuesta": "Mouse",
     "aceptadas": [
-      "Alan Turing",
-      "Turing"
+      "Mouse",
+      "Ratón",
+      "Raton"
     ],
     "distractores": [
-      "John von Neumann",
-      "Charles Babbage",
-      "Claude Shannon"
+      "Joystick",
+      "Lápiz óptico",
+      "Trackball"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-022",
@@ -362,129 +360,127 @@
   {
     "id": "tec-023",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué matemático inglés diseñó en el siglo XIX la \"máquina analítica\", precursora de la computadora?",
-    "respuesta": "Charles Babbage",
+    "pregunta": "¿Qué empresa lanzó en 1981 la PC modelo 5150, que se convirtió en el estándar de las computadoras personales?",
+    "respuesta": "IBM",
     "aceptadas": [
-      "Charles Babbage",
-      "Babbage"
+      "IBM"
     ],
     "distractores": [
-      "Alan Turing",
-      "Blaise Pascal",
-      "Gottfried Leibniz"
+      "Apple",
+      "Hewlett-Packard",
+      "Compaq"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-024",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué actriz de Hollywood patentó en 1942, junto a George Antheil, un sistema de salto de frecuencia, precursor de tecnologías inalámbricas?",
-    "respuesta": "Hedy Lamarr",
+    "pregunta": "¿Qué sistema operativo de Microsoft, manejado con comandos de texto, precedió a Windows en las PC?",
+    "respuesta": "MS-DOS",
     "aceptadas": [
-      "Hedy Lamarr",
-      "Lamarr"
+      "MS-DOS",
+      "MSDOS",
+      "DOS"
     ],
     "distractores": [
-      "Marilyn Monroe",
-      "Grace Kelly",
-      "Audrey Hepburn"
+      "Unix",
+      "CP/M",
+      "Solaris"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-025",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué pionera de la informática y oficial de la Marina de EE.UU. creó uno de los primeros compiladores e impulsó el lenguaje COBOL?",
-    "respuesta": "Grace Hopper",
+    "pregunta": "¿Qué empresa creó en 1971 el 4004, el primer microprocesador comercial?",
+    "respuesta": "Intel",
     "aceptadas": [
-      "Grace Hopper",
-      "Hopper"
+      "Intel"
     ],
     "distractores": [
-      "Ada Lovelace",
-      "Hedy Lamarr",
-      "Margaret Hamilton"
+      "Texas Instruments",
+      "Motorola",
+      "AMD"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-026",
     "categoria": "tecnologia",
-    "pregunta": "¿Cómo se llama el plomero bigotudo que es la mascota de Nintendo?",
-    "respuesta": "Mario",
+    "pregunta": "¿Cómo se llamaba la computadora de Apple con interfaz gráfica y mouse lanzada en 1984 con un famoso aviso inspirado en \"1984\"?",
+    "respuesta": "Macintosh",
     "aceptadas": [
-      "Mario",
-      "Super Mario",
-      "Mario Bros"
+      "Macintosh",
+      "Mac",
+      "Apple Macintosh"
     ],
     "distractores": [
-      "Luigi",
-      "Sonic",
-      "Link"
+      "Lisa",
+      "Apple II",
+      "Newton"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-027",
     "categoria": "tecnologia",
-    "pregunta": "¿Cómo se llama el erizo azul que es la mascota de Sega?",
-    "respuesta": "Sonic",
+    "pregunta": "¿Qué reproductor portátil de casetes lanzó Sony en 1979?",
+    "respuesta": "Walkman",
     "aceptadas": [
-      "Sonic"
+      "Walkman"
     ],
     "distractores": [
-      "Knuckles",
-      "Tails",
-      "Crash"
+      "Discman",
+      "iPod",
+      "MiniDisc"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-028",
     "categoria": "tecnologia",
-    "pregunta": "¿En qué videojuego de 1980 un personaje amarillo come puntos en un laberinto mientras huye de fantasmas?",
-    "respuesta": "Pac-Man",
+    "pregunta": "¿Cómo se llama el asistente de voz que Apple presentó en 2011 con el iPhone 4S?",
+    "respuesta": "Siri",
     "aceptadas": [
-      "Pac-Man",
-      "Pacman",
-      "Pac Man"
+      "Siri"
     ],
     "distractores": [
-      "Galaga",
-      "Space Invaders",
-      "Donkey Kong"
+      "Alexa",
+      "Cortana",
+      "Bixby"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-029",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué videojuego soviético de 1984 consiste en encajar piezas geométricas que caen?",
-    "respuesta": "Tetris",
+    "pregunta": "¿Qué enciclopedia libre en línea lanzaron Jimmy Wales y Larry Sanger en 2001?",
+    "respuesta": "Wikipedia",
     "aceptadas": [
-      "Tetris"
+      "Wikipedia"
     ],
     "distractores": [
-      "Columns",
-      "Arkanoid",
-      "Dr. Mario"
+      "Encarta",
+      "Britannica",
+      "Wikileaks"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-030",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué empresa japonesa creó la consola PlayStation?",
-    "respuesta": "Sony",
+    "pregunta": "¿Qué clásico juego incluido en Windows consiste en descubrir las casillas de un tablero evitando las minas ocultas?",
+    "respuesta": "Buscaminas",
     "aceptadas": [
-      "Sony"
+      "Buscaminas",
+      "Minesweeper"
     ],
     "distractores": [
-      "Nintendo",
-      "Sega",
-      "Panasonic"
+      "Solitario",
+      "FreeCell",
+      "Corazones"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-031",
@@ -519,18 +515,17 @@
   {
     "id": "tec-033",
     "categoria": "tecnologia",
-    "pregunta": "¿Cómo se llamaba la consola portátil que Nintendo lanzó en 1989?",
-    "respuesta": "Game Boy",
+    "pregunta": "¿Qué videojuego de construcción con bloques creó el programador sueco Markus \"Notch\" Persson?",
+    "respuesta": "Minecraft",
     "aceptadas": [
-      "Game Boy",
-      "Gameboy"
+      "Minecraft"
     ],
     "distractores": [
-      "Game Gear",
-      "Nintendo DS",
-      "PSP"
+      "Roblox",
+      "Terraria",
+      "Fortnite"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-034",
@@ -613,18 +608,17 @@
   {
     "id": "tec-039",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué inventor estadounidense desarrolló el telégrafo eléctrico y un famoso código de puntos y rayas?",
-    "respuesta": "Samuel Morse",
+    "pregunta": "¿Qué formato de videocasete de JVC le ganó la \"guerra de formatos\" al Betamax de Sony?",
+    "respuesta": "VHS",
     "aceptadas": [
-      "Samuel Morse",
-      "Morse"
+      "VHS"
     ],
     "distractores": [
-      "Thomas Edison",
-      "Alexander Graham Bell",
-      "Benjamin Franklin"
+      "Video 8",
+      "Video 2000",
+      "U-matic"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-040",
@@ -645,21 +639,17 @@
   {
     "id": "tec-041",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué hermanos estadounidenses realizaron en 1903, en Kitty Hawk, el primer vuelo controlado de un avión a motor?",
-    "respuesta": "Hermanos Wright",
+    "pregunta": "¿Qué empresa estadounidense fabricó el primer teléfono celular portátil, presentado por Martin Cooper en 1973?",
+    "respuesta": "Motorola",
     "aceptadas": [
-      "Hermanos Wright",
-      "Wright",
-      "Los hermanos Wright",
-      "Wilbur y Orville Wright",
-      "Orville y Wilbur Wright"
+      "Motorola"
     ],
     "distractores": [
-      "Hermanos Lumière",
-      "Hermanos Montgolfier",
-      "Hermanos Dodge"
+      "Nokia",
+      "Ericsson",
+      "AT&T"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-042",
@@ -683,22 +673,17 @@
   {
     "id": "tec-043",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué inventor húngaro-argentino creó el bolígrafo conocido como \"birome\"?",
-    "respuesta": "Ladislao Biro",
+    "pregunta": "¿Cómo se llama el software malicioso que cifra los archivos de una computadora y exige un pago para liberarlos?",
+    "respuesta": "Ransomware",
     "aceptadas": [
-      "Ladislao Biro",
-      "Biro",
-      "Bíró",
-      "László Bíró",
-      "Laszlo Biro",
-      "Ladislao José Biro"
+      "Ransomware"
     ],
     "distractores": [
-      "Quirino Cristiani",
-      "Juan Vucetich",
-      "Raúl Pateras Pescara"
+      "Spyware",
+      "Adware",
+      "Troyano"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-044",
@@ -719,34 +704,32 @@
   {
     "id": "tec-045",
     "categoria": "tecnologia",
-    "pregunta": "¿Quién dirigió en Argentina \"El Apóstol\" (1917), considerado el primer largometraje de animación de la historia?",
-    "respuesta": "Quirino Cristiani",
+    "pregunta": "¿Cómo se llama el fraude que usa correos o mensajes falsos, haciéndose pasar por un banco o una empresa, para robar contraseñas?",
+    "respuesta": "Phishing",
     "aceptadas": [
-      "Quirino Cristiani",
-      "Cristiani"
+      "Phishing"
     ],
     "distractores": [
-      "Walt Disney",
-      "Dante Quinterno",
-      "Ladislao Biro"
+      "Grooming",
+      "Sniffing",
+      "Spam"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-046",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué inventor nacido en el actual territorio de Croacia impulsó la corriente alterna y da nombre a una unidad de campo magnético?",
-    "respuesta": "Nikola Tesla",
+    "pregunta": "¿Qué criptomoneda creó en 2009 una persona o grupo bajo el seudónimo de Satoshi Nakamoto?",
+    "respuesta": "Bitcoin",
     "aceptadas": [
-      "Nikola Tesla",
-      "Tesla"
+      "Bitcoin"
     ],
     "distractores": [
-      "Thomas Edison",
-      "George Westinghouse",
-      "James Watt"
+      "Ethereum",
+      "Litecoin",
+      "Dogecoin"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-047",
@@ -784,19 +767,18 @@
   {
     "id": "tec-049",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué significa la sigla URL, usada para las direcciones web?",
-    "respuesta": "Uniform Resource Locator",
+    "pregunta": "¿Qué empresa lanzó en 1990 el programa de edición de imágenes Photoshop?",
+    "respuesta": "Adobe",
     "aceptadas": [
-      "Uniform Resource Locator",
-      "Localizador uniforme de recursos",
-      "Localizador de recursos uniforme"
+      "Adobe",
+      "Adobe Systems"
     ],
     "distractores": [
-      "Universal Resource Link",
-      "Unified Remote Location",
-      "User Reference Locator"
+      "Corel",
+      "Autodesk",
+      "Macromedia"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-050",
@@ -818,117 +800,113 @@
   {
     "id": "tec-051",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué significa la sigla DVD?",
-    "respuesta": "Digital Versatile Disc",
+    "pregunta": "¿Qué empresa japonesa, fundada en Kioto en 1889, empezó fabricando naipes antes de dedicarse a los videojuegos?",
+    "respuesta": "Nintendo",
     "aceptadas": [
-      "Digital Versatile Disc",
-      "Digital Versatile Disk",
-      "Digital Video Disc",
-      "Digital Video Disk",
-      "Disco versátil digital"
+      "Nintendo"
     ],
     "distractores": [
-      "Digital Visual Device",
-      "Data Volume Drive",
-      "Dual Vision Display"
+      "Sega",
+      "Konami",
+      "Capcom"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-052",
     "categoria": "tecnologia",
-    "pregunta": "¿Cuántos bits tiene un byte?",
-    "respuesta": "8",
+    "pregunta": "¿Cómo se llama la prueba propuesta en 1950 para evaluar si una máquina puede hacerse pasar por un humano en una conversación?",
+    "respuesta": "Test de Turing",
     "aceptadas": [
-      "8",
-      "Ocho"
+      "Test de Turing",
+      "Prueba de Turing",
+      "Turing",
+      "Turing test"
     ],
     "distractores": [
-      "4",
-      "10",
-      "16"
+      "Test de Voight-Kampff",
+      "Test de Rorschach",
+      "Prueba de Lovelace"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-053",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué sistema de numeración, base de la informática, usa solo ceros y unos?",
-    "respuesta": "Binario",
+    "pregunta": "¿Qué computadora de IBM le ganó un match de ajedrez al campeón mundial Garry Kasparov en 1997?",
+    "respuesta": "Deep Blue",
     "aceptadas": [
-      "Binario",
-      "Sistema binario",
-      "Binary"
+      "Deep Blue"
     ],
     "distractores": [
-      "Decimal",
-      "Hexadecimal",
-      "Octal"
+      "Deep Thought",
+      "AlphaGo",
+      "Watson"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-054",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué empresa creó el lenguaje de programación Java a mediados de los años 90?",
-    "respuesta": "Sun Microsystems",
+    "pregunta": "¿En qué país se fundó la plataforma de música Spotify, en 2006?",
+    "respuesta": "Suecia",
     "aceptadas": [
-      "Sun Microsystems",
-      "Sun"
+      "Suecia"
     ],
     "distractores": [
-      "Microsoft",
-      "IBM",
-      "Apple"
+      "Noruega",
+      "Dinamarca",
+      "Finlandia"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-055",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué empresa finlandesa dominó el mercado mundial de celulares a fines de los 90 y principios de los 2000?",
-    "respuesta": "Nokia",
+    "pregunta": "¿Qué empresa, famosa por sus rollos fotográficos, desarrolló en 1975 la primera cámara digital?",
+    "respuesta": "Kodak",
     "aceptadas": [
-      "Nokia"
+      "Kodak",
+      "Eastman Kodak"
     ],
     "distractores": [
-      "Motorola",
-      "Ericsson",
-      "Siemens"
+      "Fujifilm",
+      "Polaroid",
+      "Canon"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-056",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué empresa fundó Jeff Bezos en 1994, que empezó vendiendo libros por internet?",
-    "respuesta": "Amazon",
+    "pregunta": "En las redes móviles 4G y 5G, ¿qué significa la letra \"G\"?",
+    "respuesta": "Generación",
     "aceptadas": [
-      "Amazon",
-      "Amazon.com"
+      "Generación",
+      "Generacion",
+      "Generation"
     ],
     "distractores": [
-      "eBay",
-      "Alibaba",
-      "Barnes & Noble"
+      "Gigabit",
+      "Gigahercio",
+      "Global"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-057",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué empresa de comercio electrónico fundó Marcos Galperin en Argentina en 1999?",
-    "respuesta": "Mercado Libre",
+    "pregunta": "¿Qué empresa desarrolló junto a Sony el disco compacto (CD), lanzado comercialmente en 1982?",
+    "respuesta": "Philips",
     "aceptadas": [
-      "Mercado Libre",
-      "MercadoLibre"
+      "Philips"
     ],
     "distractores": [
-      "OLX",
-      "Despegar",
-      "Globant"
+      "Panasonic",
+      "Toshiba",
+      "Pioneer"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "tec-058",
@@ -950,33 +928,33 @@
   {
     "id": "tec-059",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué ingeniero estadounidense envió en 1971 el primer correo electrónico entre computadoras en red y eligió la arroba para las direcciones?",
-    "respuesta": "Ray Tomlinson",
+    "pregunta": "¿Qué portal de internet fundaron en 1994 los estudiantes de Stanford Jerry Yang y David Filo?",
+    "respuesta": "Yahoo",
     "aceptadas": [
-      "Ray Tomlinson",
-      "Tomlinson"
+      "Yahoo",
+      "Yahoo!"
     ],
     "distractores": [
-      "Vint Cerf",
-      "Tim Berners-Lee",
-      "Steve Wozniak"
+      "AltaVista",
+      "Lycos",
+      "Excite"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "tec-060",
     "categoria": "tecnologia",
-    "pregunta": "¿Qué significa la sigla SMS, usada para los mensajes de texto del celular?",
-    "respuesta": "Short Message Service",
+    "pregunta": "¿Qué palabra en inglés se usa para un error en un programa y, según una anécdota de 1947, se popularizó al hallar una polilla dentro de una computadora?",
+    "respuesta": "Bug",
     "aceptadas": [
-      "Short Message Service",
-      "Servicio de mensajes cortos"
+      "Bug",
+      "Bicho"
     ],
     "distractores": [
-      "Simple Mail System",
-      "Standard Mobile Signal",
-      "Secure Messaging Server"
+      "Glitch",
+      "Crash",
+      "Exploit"
     ],
-    "dificultad": 3
+    "dificultad": 2
   }
 ]

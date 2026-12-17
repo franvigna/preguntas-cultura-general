@@ -2,415 +2,411 @@
   {
     "id": "his-001",
     "categoria": "historia",
-    "pregunta": "¿En qué año llegó Cristóbal Colón por primera vez a América?",
-    "respuesta": "1492",
+    "pregunta": "¿Qué tratado de 1494 dividió entre España y Portugal las tierras descubiertas y por descubrir?",
+    "respuesta": "Tordesillas",
     "aceptadas": [
-      "1492"
+      "Tordesillas",
+      "Tratado de Tordesillas"
     ],
     "distractores": [
-      "1488",
-      "1506",
-      "1521"
+      "Utrecht",
+      "Zaragoza",
+      "Alcáçovas"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-002",
     "categoria": "historia",
-    "pregunta": "¿Qué emperador francés fue derrotado definitivamente en la batalla de Waterloo, en 1815?",
-    "respuesta": "Napoleón",
+    "pregunta": "¿Qué ciudad fue abastecida por un puente aéreo de los aliados occidentales durante el bloqueo soviético de 1948-1949?",
+    "respuesta": "Berlín",
     "aceptadas": [
-      "Napoleón",
-      "Napoleón Bonaparte",
-      "Bonaparte",
-      "Napoleón I"
+      "Berlín",
+      "Berlín Occidental",
+      "Berlín Oeste"
     ],
     "distractores": [
-      "Carlomagno",
-      "Luis XVIII",
-      "Carlos X"
+      "Viena",
+      "Varsovia",
+      "Praga"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-003",
     "categoria": "historia",
-    "pregunta": "¿En qué año cayó el Muro de Berlín?",
-    "respuesta": "1989",
+    "pregunta": "¿Qué nombre en clave recibió la invasión alemana de la Unión Soviética en junio de 1941?",
+    "respuesta": "Operación Barbarroja",
     "aceptadas": [
-      "1989"
+      "Operación Barbarroja",
+      "Barbarroja"
     ],
     "distractores": [
-      "1991",
-      "1975",
-      "1961"
+      "Operación Overlord",
+      "Operación León Marino",
+      "Operación Market Garden"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-004",
     "categoria": "historia",
-    "pregunta": "¿En qué año comenzó la Revolución Francesa?",
-    "respuesta": "1789",
+    "pregunta": "¿Qué pacto de no agresión firmaron la Alemania nazi y la Unión Soviética en agosto de 1939?",
+    "respuesta": "Pacto Molotov-Ribbentrop",
     "aceptadas": [
-      "1789"
+      "Pacto Molotov-Ribbentrop",
+      "Molotov-Ribbentrop",
+      "Pacto Ribbentrop-Mólotov",
+      "Ribbentrop-Mólotov"
     ],
     "distractores": [
-      "1776",
-      "1815",
-      "1804"
+      "Pacto de Acero",
+      "Pacto Tripartito",
+      "Pacto Antikomintern"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-005",
     "categoria": "historia",
-    "pregunta": "¿Qué civilización construyó las pirámides de Giza?",
-    "respuesta": "Egipcios",
+    "pregunta": "¿En qué ciudad de Crimea se reunieron Roosevelt, Churchill y Stalin en febrero de 1945 para definir la posguerra?",
+    "respuesta": "Yalta",
     "aceptadas": [
-      "Egipcios",
-      "Los egipcios",
-      "Egipcia",
-      "Antiguo Egipto",
-      "Egipto"
+      "Yalta"
     ],
     "distractores": [
-      "Mayas",
-      "Persas",
-      "Romanos"
+      "Potsdam",
+      "Teherán",
+      "Casablanca"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-006",
     "categoria": "historia",
-    "pregunta": "¿Cómo se llamaba el transatlántico que se hundió en 1912 tras chocar con un iceberg en su viaje inaugural?",
-    "respuesta": "Titanic",
+    "pregunta": "¿Qué dinastía gobernó Rusia desde 1613 hasta la Revolución de 1917?",
+    "respuesta": "Romanov",
     "aceptadas": [
-      "Titanic",
-      "RMS Titanic"
+      "Romanov",
+      "Románov",
+      "Los Romanov"
     ],
     "distractores": [
-      "Lusitania",
-      "Britannic",
-      "Queen Mary"
+      "Habsburgo",
+      "Hohenzollern",
+      "Borbón"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-007",
     "categoria": "historia",
-    "pregunta": "¿En qué año terminó la Segunda Guerra Mundial?",
-    "respuesta": "1945",
+    "pregunta": "¿Qué fortaleza-prisión de París fue tomada por el pueblo el 14 de julio de 1789?",
+    "respuesta": "Bastilla",
     "aceptadas": [
-      "1945"
+      "Bastilla",
+      "La Bastilla"
     ],
     "distractores": [
-      "1939",
-      "1950",
-      "1918"
+      "Conciergerie",
+      "Castillo de Vincennes",
+      "Torre del Temple"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-008",
     "categoria": "historia",
-    "pregunta": "¿En qué año comenzó la Primera Guerra Mundial?",
-    "respuesta": "1914",
+    "pregunta": "¿Qué líder jacobino encabezó el período del Terror durante la Revolución Francesa y fue guillotinado en 1794?",
+    "respuesta": "Robespierre",
     "aceptadas": [
-      "1914"
+      "Robespierre",
+      "Maximilien Robespierre",
+      "Maximilien de Robespierre"
     ],
     "distractores": [
-      "1905",
-      "1939",
-      "1898"
+      "Danton",
+      "Marat",
+      "Saint-Just"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-009",
     "categoria": "historia",
-    "pregunta": "¿De qué faraón es la tumba que Howard Carter descubrió casi intacta en 1922?",
-    "respuesta": "Tutankamón",
+    "pregunta": "¿Qué guerra enfrentó a Inglaterra y Francia entre 1337 y 1453?",
+    "respuesta": "Guerra de los Cien Años",
     "aceptadas": [
-      "Tutankamón",
-      "Tutankamon",
-      "Tutankhamon",
-      "Tutankamen"
+      "Guerra de los Cien Años",
+      "Cien Años"
     ],
     "distractores": [
-      "Ramsés II",
-      "Keops",
-      "Akenatón"
+      "Guerra de los Treinta Años",
+      "Guerra de Sucesión Española",
+      "Guerra de Crimea"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-010",
     "categoria": "historia",
-    "pregunta": "¿Qué dictador gobernó la Alemania nazi entre 1933 y 1945?",
-    "respuesta": "Adolf Hitler",
+    "pregunta": "¿Cómo se conoce la guerra civil inglesa del siglo XV que enfrentó a las casas de Lancaster y York?",
+    "respuesta": "Guerra de las Dos Rosas",
     "aceptadas": [
-      "Adolf Hitler",
-      "Hitler",
-      "Adolfo Hitler"
+      "Guerra de las Dos Rosas",
+      "Dos Rosas",
+      "Guerra de las Rosas"
     ],
     "distractores": [
-      "Otto von Bismarck",
-      "Paul von Hindenburg",
-      "Benito Mussolini"
+      "Guerra Civil Inglesa",
+      "Guerra de los Barones",
+      "Guerra de los Tres Reinos"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-011",
     "categoria": "historia",
-    "pregunta": "¿Sobre qué ciudad japonesa se lanzó la primera bomba atómica usada en una guerra, en agosto de 1945?",
-    "respuesta": "Hiroshima",
+    "pregunta": "¿Qué líder puritano gobernó Inglaterra como Lord Protector tras la ejecución del rey Carlos I?",
+    "respuesta": "Oliver Cromwell",
     "aceptadas": [
-      "Hiroshima"
+      "Oliver Cromwell",
+      "Cromwell"
     ],
     "distractores": [
-      "Nagasaki",
-      "Tokio",
-      "Osaka"
+      "Thomas Fairfax",
+      "John Locke",
+      "William Pitt"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-012",
     "categoria": "historia",
-    "pregunta": "¿Qué reina del antiguo Egipto fue amante de Julio César y luego de Marco Antonio?",
-    "respuesta": "Cleopatra",
+    "pregunta": "¿Qué reina de Inglaterra, hija de Enrique VIII, reinaba cuando fue derrotada la Armada Invencible en 1588?",
+    "respuesta": "Isabel I",
     "aceptadas": [
-      "Cleopatra",
-      "Cleopatra VII"
+      "Isabel I",
+      "Isabel Tudor",
+      "Elizabeth I"
     ],
     "distractores": [
-      "Nefertiti",
-      "Hatshepsut",
-      "Nefertari"
+      "María Tudor",
+      "María Estuardo",
+      "Ana Bolena"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-013",
     "categoria": "historia",
-    "pregunta": "¿En qué año declararon su independencia las trece colonias que formaron los Estados Unidos?",
-    "respuesta": "1776",
+    "pregunta": "¿Qué emperador romano mandó construir en el siglo II un muro defensivo en el norte de Britania?",
+    "respuesta": "Adriano",
     "aceptadas": [
-      "1776"
+      "Adriano"
     ],
     "distractores": [
-      "1789",
-      "1810",
-      "1750"
+      "Trajano",
+      "Nerón",
+      "Marco Aurelio"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-014",
     "categoria": "historia",
-    "pregunta": "¿Quién gobernó la Unión Soviética durante toda la Segunda Guerra Mundial?",
-    "respuesta": "Stalin",
+    "pregunta": "¿Qué río cruzó Julio César con sus tropas en el 49 a.C., desatando la guerra civil, al grito de \"alea iacta est\"?",
+    "respuesta": "Rubicón",
     "aceptadas": [
-      "Stalin",
-      "Iósif Stalin",
-      "Josef Stalin",
-      "Joseph Stalin"
+      "Rubicón"
     ],
     "distractores": [
-      "Lenin",
-      "Nikita Jruschov",
-      "Leonid Brézhnev"
+      "Tíber",
+      "Arno",
+      "Danubio"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-015",
     "categoria": "historia",
-    "pregunta": "¿Qué primer ministro británico lideró al Reino Unido durante la mayor parte de la Segunda Guerra Mundial?",
-    "respuesta": "Winston Churchill",
+    "pregunta": "¿Qué rey de Macedonia fue el padre de Alejandro Magno?",
+    "respuesta": "Filipo II",
     "aceptadas": [
-      "Winston Churchill",
-      "Churchill"
+      "Filipo II",
+      "Filipo",
+      "Filipo de Macedonia"
     ],
     "distractores": [
-      "Neville Chamberlain",
-      "Clement Attlee",
-      "Margaret Thatcher"
+      "Darío III",
+      "Leónidas",
+      "Ptolomeo I"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-016",
     "categoria": "historia",
-    "pregunta": "¿En qué año ocurrieron los atentados contra las Torres Gemelas de Nueva York?",
-    "respuesta": "2001",
+    "pregunta": "¿Qué líder mongol fundó en el siglo XIII el imperio de territorio continuo más grande de la historia?",
+    "respuesta": "Gengis Kan",
     "aceptadas": [
-      "2001"
+      "Gengis Kan",
+      "Gengis Khan",
+      "Genghis Khan",
+      "Temuyín"
     ],
     "distractores": [
-      "1999",
-      "2010",
-      "1993"
+      "Atila",
+      "Tamerlán",
+      "Solimán"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-017",
     "categoria": "historia",
-    "pregunta": "¿Qué líder sudafricano fue liberado en 1990 tras pasar 27 años en prisión y luego fue presidente de su país?",
-    "respuesta": "Nelson Mandela",
+    "pregunta": "¿Qué mercader veneciano del siglo XIII relató en un célebre libro sus viajes a la corte de Kublai Kan?",
+    "respuesta": "Marco Polo",
     "aceptadas": [
-      "Nelson Mandela",
-      "Mandela",
-      "Madiba"
+      "Marco Polo"
     ],
     "distractores": [
-      "Desmond Tutu",
-      "Frederik de Klerk",
-      "Steve Biko"
+      "Ibn Battuta",
+      "Américo Vespucio",
+      "Giovanni Caboto"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-018",
     "categoria": "historia",
-    "pregunta": "¿Qué líder indio encabezó la resistencia no violenta contra el dominio británico?",
-    "respuesta": "Gandhi",
+    "pregunta": "¿Qué sultán musulmán reconquistó Jerusalén a los cruzados en 1187?",
+    "respuesta": "Saladino",
     "aceptadas": [
-      "Gandhi",
-      "Mahatma Gandhi",
-      "Mohandas Gandhi",
-      "Ghandi"
+      "Saladino"
     ],
     "distractores": [
-      "Jawaharlal Nehru",
-      "Muhammad Ali Jinnah",
-      "Subhas Chandra Bose"
+      "Solimán el Magnífico",
+      "Mehmed II",
+      "Harún al-Rashid"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-019",
     "categoria": "historia",
-    "pregunta": "¿Quién fue el primer presidente de los Estados Unidos?",
-    "respuesta": "George Washington",
+    "pregunta": "¿Qué reino musulmán de la Península Ibérica conquistaron los Reyes Católicos en 1492, poniendo fin a la Reconquista?",
+    "respuesta": "Granada",
     "aceptadas": [
-      "George Washington",
-      "Washington"
+      "Granada",
+      "Reino de Granada",
+      "Reino nazarí de Granada"
     ],
     "distractores": [
-      "Thomas Jefferson",
-      "John Adams",
-      "Benjamin Franklin"
+      "Córdoba",
+      "Sevilla",
+      "Toledo"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-020",
     "categoria": "historia",
-    "pregunta": "¿Cómo se llama el movimiento cultural nacido en Italia en los siglos XIV y XV que revalorizó la Antigüedad clásica?",
-    "respuesta": "Renacimiento",
+    "pregunta": "¿Cómo se conoce la guerra civil que enfrentó a los estados del norte y del sur de Estados Unidos entre 1861 y 1865?",
+    "respuesta": "Guerra de Secesión",
     "aceptadas": [
-      "Renacimiento",
-      "El Renacimiento",
-      "Renacentismo"
+      "Guerra de Secesión",
+      "Secesión",
+      "Guerra Civil estadounidense",
+      "Guerra Civil"
     ],
     "distractores": [
-      "Barroco",
-      "Ilustración",
-      "Romanticismo"
+      "Guerra de Independencia",
+      "Guerra de 1812",
+      "Guerra contra México"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-021",
     "categoria": "historia",
-    "pregunta": "¿Qué base naval estadounidense en Hawái atacó Japón por sorpresa el 7 de diciembre de 1941?",
-    "respuesta": "Pearl Harbor",
+    "pregunta": "¿Qué mujer afroamericana se negó en 1955 a cederle su asiento a un pasajero blanco en un colectivo de Montgomery?",
+    "respuesta": "Rosa Parks",
     "aceptadas": [
-      "Pearl Harbor",
-      "Pearl Harbour"
+      "Rosa Parks",
+      "Parks"
     ],
     "distractores": [
-      "Iwo Jima",
-      "Okinawa",
-      "Guadalcanal"
+      "Harriet Tubman",
+      "Angela Davis",
+      "Coretta Scott King"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-022",
     "categoria": "historia",
-    "pregunta": "¿Qué líder proclamó la República Popular China en 1949?",
-    "respuesta": "Mao Zedong",
+    "pregunta": "¿Qué presidente de Estados Unidos renunció en 1974 por el escándalo Watergate?",
+    "respuesta": "Richard Nixon",
     "aceptadas": [
-      "Mao Zedong",
-      "Mao",
-      "Mao Tse-tung",
-      "Mao Tse Tung"
+      "Richard Nixon",
+      "Nixon"
     ],
     "distractores": [
-      "Chiang Kai-shek",
-      "Deng Xiaoping",
-      "Sun Yat-sen"
+      "Gerald Ford",
+      "Lyndon Johnson",
+      "Jimmy Carter"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-023",
     "categoria": "historia",
-    "pregunta": "¿Qué político romano fue asesinado en los idus de marzo del año 44 a.C.?",
-    "respuesta": "Julio César",
+    "pregunta": "¿Qué líder soviético impulsó en los años 80 las reformas conocidas como perestroika y glásnost?",
+    "respuesta": "Gorbachov",
     "aceptadas": [
-      "Julio César",
-      "César",
-      "Cayo Julio César",
-      "Julius Caesar"
+      "Gorbachov",
+      "Mijaíl Gorbachov",
+      "Gorbachev",
+      "Gorbachiov"
     ],
     "distractores": [
-      "Marco Antonio",
-      "Pompeyo",
-      "Cicerón"
+      "Brézhnev",
+      "Yeltsin",
+      "Jruschov"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-024",
     "categoria": "historia",
-    "pregunta": "¿Qué joven campesina francesa lideró tropas durante la Guerra de los Cien Años y murió en la hoguera en 1431?",
-    "respuesta": "Juana de Arco",
+    "pregunta": "¿En qué año se disolvió la Unión Soviética?",
+    "respuesta": "1991",
     "aceptadas": [
-      "Juana de Arco",
-      "Jeanne d'Arc",
-      "Joan of Arc",
-      "Doncella de Orleans"
+      "1991"
     ],
     "distractores": [
-      "Catalina de Médici",
-      "Leonor de Aquitania",
-      "María Antonieta"
+      "1989",
+      "1993",
+      "1985"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-025",
     "categoria": "historia",
-    "pregunta": "¿Qué inventor alemán desarrolló la imprenta de tipos móviles hacia 1450?",
-    "respuesta": "Gutenberg",
+    "pregunta": "¿Qué alianza militar formaron en 1955 la Unión Soviética y sus aliados de Europa del Este?",
+    "respuesta": "Pacto de Varsovia",
     "aceptadas": [
-      "Gutenberg",
-      "Johannes Gutenberg",
-      "Juan Gutenberg"
+      "Pacto de Varsovia",
+      "Tratado de Varsovia"
     ],
     "distractores": [
-      "Johannes Kepler",
-      "Alberto Durero",
-      "Nicolás Copérnico"
+      "Comecon",
+      "Pacto de Bagdad",
+      "Pacto Balcánico"
     ],
-    "dificultad": 1
+    "dificultad": 2
   },
   {
     "id": "his-026",
@@ -806,198 +802,198 @@
   {
     "id": "his-049",
     "categoria": "historia",
-    "pregunta": "¿Bajo qué dinastía china se construyó la Ciudad Prohibida de Pekín?",
-    "respuesta": "Ming",
+    "pregunta": "¿Con qué nombre se conoce el programa estadounidense de ayuda para la reconstrucción de Europa tras la Segunda Guerra Mundial?",
+    "respuesta": "Plan Marshall",
     "aceptadas": [
-      "Ming",
-      "Dinastía Ming"
+      "Plan Marshall",
+      "Marshall"
     ],
     "distractores": [
-      "Han",
-      "Tang",
-      "Song"
+      "Plan Dawes",
+      "Plan Morgenthau",
+      "New Deal"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-050",
     "categoria": "historia",
-    "pregunta": "¿En qué año aprobó la ONU la Declaración Universal de los Derechos Humanos?",
-    "respuesta": "1948",
+    "pregunta": "¿En qué ciudad alemana se juzgó a los principales jerarcas nazis entre 1945 y 1946?",
+    "respuesta": "Núremberg",
     "aceptadas": [
-      "1948"
+      "Núremberg",
+      "Nuremberg",
+      "Nürnberg"
     ],
     "distractores": [
-      "1950",
-      "1966",
-      "1919"
+      "Múnich",
+      "Colonia",
+      "Leipzig"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-051",
     "categoria": "historia",
-    "pregunta": "¿Qué erudito francés logró descifrar los jeroglíficos egipcios en 1822 gracias a la piedra de Rosetta?",
-    "respuesta": "Champollion",
+    "pregunta": "¿Cómo se conoce la crisis económica mundial que siguió al crac de la Bolsa de Nueva York de 1929?",
+    "respuesta": "Gran Depresión",
     "aceptadas": [
-      "Champollion",
-      "Jean-François Champollion",
-      "Jean François Champollion"
+      "Gran Depresión",
+      "La Gran Depresión"
     ],
     "distractores": [
-      "Howard Carter",
-      "Auguste Mariette",
-      "Flinders Petrie"
+      "Gran Recesión",
+      "Crisis del petróleo",
+      "Pánico de 1907"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-052",
     "categoria": "historia",
-    "pregunta": "¿Qué arqueólogo alemán excavó en el siglo XIX las ruinas que identificó como la antigua Troya?",
-    "respuesta": "Heinrich Schliemann",
+    "pregunta": "¿Qué potencia colonial perdió Indochina tras ser derrotada en la batalla de Dien Bien Phu, en 1954?",
+    "respuesta": "Francia",
     "aceptadas": [
-      "Heinrich Schliemann",
-      "Schliemann",
-      "Schliemman"
+      "Francia"
     ],
     "distractores": [
-      "Howard Carter",
-      "Arthur Evans",
-      "Flinders Petrie"
+      "Reino Unido",
+      "Países Bajos",
+      "Portugal"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-053",
     "categoria": "historia",
-    "pregunta": "¿Qué rey de Babilonia conquistó Jerusalén y deportó a gran parte de los judíos a Babilonia en el siglo VI a.C.?",
-    "respuesta": "Nabucodonosor",
+    "pregunta": "¿Qué ayatolá encabezó la Revolución islámica de 1979 que derrocó al sha de Irán?",
+    "respuesta": "Jomeini",
     "aceptadas": [
-      "Nabucodonosor",
-      "Nabucodonosor II",
-      "Nebuchadnezzar"
+      "Jomeini",
+      "Ruhollah Jomeini",
+      "Khomeini",
+      "Jomeiní"
     ],
     "distractores": [
-      "Ciro el Grande",
-      "Senaquerib",
-      "Darío I"
+      "Sadam Husein",
+      "Mohammad Mosaddeq",
+      "Anwar el-Sadat"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-054",
     "categoria": "historia",
-    "pregunta": "¿Qué emperador romano promulgó junto a Licinio el Edicto de Milán del año 313, que dio libertad de culto a los cristianos?",
-    "respuesta": "Constantino",
+    "pregunta": "¿Qué rey de Francia, conocido como \"el Rey Sol\", hizo del Palacio de Versalles la sede de su corte?",
+    "respuesta": "Luis XIV",
     "aceptadas": [
-      "Constantino",
-      "Constantino I",
-      "Constantino el Grande",
-      "Constantine"
+      "Luis XIV",
+      "Luis 14"
     ],
     "distractores": [
-      "Teodosio",
-      "Diocleciano",
-      "Justiniano"
+      "Francisco I",
+      "Enrique IV",
+      "Felipe II"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-055",
     "categoria": "historia",
-    "pregunta": "¿Qué emperador bizantino del siglo VI ordenó la gran recopilación del derecho romano conocida como Corpus Iuris Civilis?",
-    "respuesta": "Justiniano",
+    "pregunta": "¿Qué guerra de 1950 a 1953 terminó con un armisticio que dejó dividida una península asiática cerca del paralelo 38?",
+    "respuesta": "Guerra de Corea",
     "aceptadas": [
-      "Justiniano",
-      "Justiniano I",
-      "Justinian"
+      "Guerra de Corea",
+      "Corea"
     ],
     "distractores": [
-      "Teodosio",
-      "Heraclio",
-      "Basilio II"
+      "Guerra de Vietnam",
+      "Guerra del Golfo",
+      "Guerra de Indochina"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-056",
     "categoria": "historia",
-    "pregunta": "¿Qué imperio de África occidental gobernó Mansa Musa, famoso por su riqueza en oro?",
-    "respuesta": "Mali",
+    "pregunta": "¿Cómo se llamó el régimen de segregación racial que rigió en Sudáfrica entre 1948 y 1994?",
+    "respuesta": "Apartheid",
     "aceptadas": [
-      "Mali",
-      "Imperio de Mali"
+      "Apartheid",
+      "Apartheid sudafricano"
     ],
     "distractores": [
-      "Songhai",
-      "Ghana",
-      "Axum"
+      "Commonwealth",
+      "Bantustán",
+      "Gulag"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-057",
     "categoria": "historia",
-    "pregunta": "¿En qué año se firmó la Paz de Westfalia, que puso fin a la Guerra de los Treinta Años?",
-    "respuesta": "1648",
+    "pregunta": "¿En qué batalla naval de 1805 la flota británica del almirante Nelson derrotó a la franco-española?",
+    "respuesta": "Trafalgar",
     "aceptadas": [
-      "1648"
+      "Trafalgar",
+      "Batalla de Trafalgar"
     ],
     "distractores": [
-      "1598",
-      "1713",
-      "1555"
+      "Abukir",
+      "Jutlandia",
+      "Lepanto"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-058",
     "categoria": "historia",
-    "pregunta": "¿Qué capital europea fue destruida por un terremoto y un tsunami en 1755?",
-    "respuesta": "Lisboa",
+    "pregunta": "¿En qué batalla de 1066 los normandos de Guillermo el Conquistador vencieron a los anglosajones?",
+    "respuesta": "Hastings",
     "aceptadas": [
-      "Lisboa",
-      "Lisbon"
+      "Hastings",
+      "Batalla de Hastings"
     ],
     "distractores": [
-      "Nápoles",
-      "Sevilla",
-      "Oporto"
+      "Agincourt",
+      "Bosworth",
+      "Crécy"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-059",
     "categoria": "historia",
-    "pregunta": "¿Qué pueblo de la Antigüedad creó el alfabeto del que derivan el griego y el latino?",
-    "respuesta": "Fenicios",
+    "pregunta": "¿Qué orden militar y religiosa medieval fue disuelta por el papa en 1312, tras ser acusada de herejía?",
+    "respuesta": "Templarios",
     "aceptadas": [
-      "Fenicios",
-      "Los fenicios",
-      "Fenicia"
+      "Templarios",
+      "Orden del Temple",
+      "Caballeros templarios",
+      "Temple"
     ],
     "distractores": [
-      "Sumerios",
-      "Hebreos",
-      "Etruscos"
+      "Hospitalarios",
+      "Caballeros Teutónicos",
+      "Orden de Calatrava"
     ],
-    "dificultad": 3
+    "dificultad": 2
   },
   {
     "id": "his-060",
     "categoria": "historia",
-    "pregunta": "¿En qué batalla naval de 1571 la Liga Santa derrotó a la flota otomana?",
-    "respuesta": "Lepanto",
+    "pregunta": "¿Qué familia de banqueros gobernó Florencia durante buena parte del Renacimiento?",
+    "respuesta": "Médici",
     "aceptadas": [
-      "Lepanto",
-      "Batalla de Lepanto"
+      "Médici",
+      "Medici",
+      "Los Médici"
     ],
     "distractores": [
-      "Trafalgar",
-      "Salamina",
-      "Accio"
+      "Borgia",
+      "Sforza",
+      "Visconti"
     ],
-    "dificultad": 3
+    "dificultad": 2
   }
 ]
