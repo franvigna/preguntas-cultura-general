@@ -9,7 +9,7 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 
 ## Decisiones de producto
 
-- **Dos modos**: *Supervivencia* (hasta el primer error, igual que el concurso) y *Partida de 10* (3 pts escrita, 1 pt con opciones, máximo 30). Empezó siendo de 20 y la bajaste a 10. Las partidas viejas de 20 quedan fuera del ranking para que los puntajes sean comparables. En la lista se siguen guardando con `Modo = Partida20` (nombre histórico) para no romper la columna.
+- **Dos modos**: *Supervivencia* (hasta el primer error, igual que el concurso) y *Partida de 20* (3 pts escrita, 1 pt con opciones, máximo 60). Fue de 20, bajó a 10 y en la v1.0.0.7 volvió a 20, porque con 10 preguntas el azar pesa demasiado en el ranking.
 - **Se elige antes de responder**: "Escribir" (3 o 0 pts) o "Ver opciones" (1 o 0). Si escribís y le errás, no hay segunda oportunidad (lo elegiste vos).
 - En **supervivencia**: **Decidido: supervivencia es siempre con opciones.** Después de girar la ruleta aparecen directo las 4 opciones (teclas 1–4).
 - **Ranking de la home**: un registro por persona con su mejor resultado. Los intentos son ilimitados, y el mejor puntaje (o la mejor racha) se reescribe solo si se supera. Desempate: quien logró la marca primero. Muestra el top 10 y tu posición si quedaste más abajo.
@@ -50,7 +50,7 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 ## Verificación hecha
 
 - `npm run build` pasa: valida el contenido, corre los 30 tests (vitest), hace el build de producción con heft y genera `sharepoint/solution/preguntas-cultura-general.sppkg`.
-- Tests de la UI en jsdom: una partida completa de supervivencia y otra de 10 con opciones, guardado y ranking.
+- Tests de la UI en jsdom: una partida completa de supervivencia y otra de 20 con opciones, guardado y ranking.
 - Test del banco real: las 480 preguntas aceptan todas sus variantes y rechazan sus 3 distractores con el corrector.
 - **No probado todavía en SharePoint real** (no tengo acceso al tenant). Hay que verificar en el sitio: que se instale el paquete, que se cree la lista y que se lea y escriba en ella.
 - Desactivé la regla de lint `@rushstack/no-new-null` (estilo: el código usa `null` para "sin valor").
@@ -75,7 +75,7 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 
 ## Escribir → ver opciones (v1.0.0.5)
 
-- En la partida de 10, después de elegir "Escribir respuesta" aparece el botón "Mejor ver opciones · +1 pt" para pasar a las 4 opciones.
+- En la partida de 20, después de elegir "Escribir respuesta" aparece el botón "Mejor ver opciones · +1 pt" para pasar a las 4 opciones.
 - El camino inverso (de opciones a escribir) **no** existe: después de ver las opciones, escribir por 3 pts sería trampa.
 
 ## Todas las preguntas de dificultad media (v1.0.0.6)
@@ -85,3 +85,9 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - `scripts/content-check.mjs` ahora **rechaza cualquier pregunta que no sea de dificultad 2**.
 - Verificado: no hay preguntas duplicadas. Todas las variantes aceptadas pasan el corrector y ningún distractor pasa. Algunas respuestas se repiten entre categorías (Suecia, Francia, 2007…), pero preguntan cosas distintas.
 - Al cambiar el banco, las preguntas "ya vistas" guardadas en el navegador quedan con ids que ahora apuntan a otras preguntas. No pasa nada grave: solo afecta qué preguntas se priorizan como no vistas.
+
+## Partida de 20 (v1.0.0.7)
+
+- Con 10 preguntas, alguien que sabe el 75% le gana a alguien que sabe el 60% solo el 77% de las veces. Con 20, el 85%. Pasar a 25 suma poco (87%) y alarga la partida.
+- **Mejores puntajes viejos:** los registros de partidas de 10 (máximo 30) no son comparables con los de 20 (máximo 60). Si hay puntajes de prueba en `TriviaRanking`, conviene borrar esas filas, o poner `MejorPuntaje` e `IntentosPartida` en 0.
+- Sigue abierto: el ranking toma el mejor resultado de intentos ilimitados, lo que premia a quien juega más veces. Alternativa propuesta: porcentaje de aciertos acumulado, con un mínimo de respuestas.

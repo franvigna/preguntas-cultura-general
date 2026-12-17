@@ -2,7 +2,7 @@ import type { ModoRespuesta, RespuestaRegistrada } from './types';
 
 export const PUNTOS_ESCRITA = 3;
 export const PUNTOS_OPCIONES = 1;
-export const PREGUNTAS_POR_PARTIDA = 10;
+export const PREGUNTAS_POR_PARTIDA = 20;
 export const PUNTAJE_MAXIMO = PREGUNTAS_POR_PARTIDA * PUNTOS_ESCRITA;
 
 export function puntos(modo: ModoRespuesta, correcta: boolean): number {

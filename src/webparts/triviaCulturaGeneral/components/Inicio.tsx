@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { rankingPuntaje, rankingSupervivencia, type FilaRanking } from '../../../domain/ranking';
-import { PUNTAJE_MAXIMO } from '../../../domain/puntaje';
+import { PREGUNTAS_POR_PARTIDA, PUNTAJE_MAXIMO } from '../../../domain/puntaje';
 import type { ModoJuego, RegistroJugador } from '../../../domain/types';
 import { Icono } from './Iconos';
 import styles from './Trivia.module.scss';
@@ -159,8 +159,8 @@ export function Inicio(props: InicioProps): JSX.Element {
           <span className={styles.modeIcon}>
             <Icono nombre="diana" tam="lg" />
           </span>
-          <span className={styles.modeTitle}>Partida de 10</span>
-          <span className={styles.modeText}>10 preguntas. Escrita = 3 pts, con opciones = 1 pt. Máximo {PUNTAJE_MAXIMO}.</span>
+          <span className={styles.modeTitle}>Partida de {PREGUNTAS_POR_PARTIDA}</span>
+          <span className={styles.modeText}>{PREGUNTAS_POR_PARTIDA} preguntas. Escrita = 3 pts, con opciones = 1 pt. Máximo {PUNTAJE_MAXIMO}.</span>
           <span className={styles.modeCta}>
             Jugar <Icono nombre="flecha" tam="sm" />
           </span>
@@ -171,7 +171,7 @@ export function Inicio(props: InicioProps): JSX.Element {
         <div className={styles.panelHead}>
           <div className={styles.tabs} role="tablist" aria-label="Ranking">
             {pestaniaBoton('supervivencia', 'Top supervivencia')}
-            {pestaniaBoton('puntaje', 'Top 10 preguntas')}
+            {pestaniaBoton('puntaje', `Top ${PREGUNTAS_POR_PARTIDA} preguntas`)}
           </div>
           <button type="button" className={styles.linkButton} onClick={alRecargar} disabled={cargando}>
             <Icono nombre="refrescar" tam="sm" />
@@ -181,7 +181,7 @@ export function Inicio(props: InicioProps): JSX.Element {
         <p className={styles.panelIntro}>
           {sup
             ? 'La mayor cantidad de respuestas correctas seguidas en modo supervivencia. Se muestra la mejor marca de cada persona.'
-            : `El mayor puntaje en una partida de 10 preguntas (máximo ${PUNTAJE_MAXIMO}). Se muestra la mejor marca de cada persona.`}
+            : `El mayor puntaje en una partida de ${PREGUNTAS_POR_PARTIDA} preguntas (máximo ${PUNTAJE_MAXIMO}). Se muestra la mejor marca de cada persona.`}
         </p>
         {error ? (
           <div className={`${styles.notice} ${styles.panelNotice}`} role="alert">

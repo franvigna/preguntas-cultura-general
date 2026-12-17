@@ -53,9 +53,9 @@ describe('flujo completo de la UI', () => {
     expect(registro).toMatchObject({ mejorRacha: 0, intentosSupervivencia: 1, nombre: 'Ana' });
   });
 
-  it('partida de 10: después de elegir escribir se puede pasar a ver las opciones', async () => {
+  it('partida de 20: después de elegir escribir se puede pasar a ver las opciones', async () => {
     montar();
-    fireEvent.click(await screen.findByRole('button', { name: /Partida de 10/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 20/ }));
     await girarHastaPregunta();
     fireEvent.click(screen.getByRole('button', { name: /Escribir respuesta/ }));
     expect(await screen.findByLabelText('Tu respuesta')).toBeTruthy();
@@ -67,43 +67,43 @@ describe('flujo completo de la UI', () => {
     expect(await screen.findByRole('status')).toBeTruthy();
   });
 
-  it('partida de 10 con opciones: 10 preguntas y vuelve al ranking', async () => {
+  it('partida de 20 con opciones: 20 preguntas y vuelve al ranking', async () => {
     const repo = montar();
-    fireEvent.click(await screen.findByRole('button', { name: /Partida de 10/ }));
-    for (let i = 0; i < 10; i++) {
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 20/ }));
+    for (let i = 0; i < 20; i++) {
       await girarHastaPregunta();
       fireEvent.click(screen.getByRole('button', { name: /Ver opciones/ }));
       const opciones = opcionesVisibles();
       expect(opciones).toHaveLength(4);
       fireEvent.click(opciones[0]);
-      fireEvent.click(await screen.findByRole('button', { name: i === 9 ? 'Ver resultado' : 'Siguiente' }));
+      fireEvent.click(await screen.findByRole('button', { name: i === 19 ? 'Ver resultado' : 'Siguiente' }));
     }
     await screen.findByText('Resultado guardado');
     const [registro] = await repo.listar();
     expect(registro.intentosPartida).toBe(1);
-    expect(registro.mejorPuntaje).toBeLessThanOrEqual(10);
+    expect(registro.mejorPuntaje).toBeLessThanOrEqual(20);
     expect(screen.getByText(/Primera marca registrada/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Ver ranking' }));
-    await screen.findByRole('tab', { name: /Top 10 preguntas/ });
-    fireEvent.click(screen.getByRole('tab', { name: /Top 10 preguntas/ }));
+    await screen.findByRole('tab', { name: /Top 20 preguntas/ });
+    fireEvent.click(screen.getByRole('tab', { name: /Top 20 preguntas/ }));
     expect(within(await screen.findByRole('table')).getByText('Ana')).toBeTruthy();
   }, 120000);
 
 
   it('si no supera su mejor puntaje, el ranking conserva el anterior', async () => {
     const repo = new RankingEnMemoria();
-    await repo.registrarResultado({ login: usuario.login, nombre: 'Ana' }, { modo: 'Partida20', puntaje: 30, racha: 10, fecha: '2026-12-16T10:00:00Z' });
+    await repo.registrarResultado({ login: usuario.login, nombre: 'Ana' }, { modo: 'Partida20', puntaje: 60, racha: 10, fecha: '2026-12-16T10:00:00Z' });
     montar(repo);
-    fireEvent.click(await screen.findByRole('button', { name: /Partida de 10/ }));
-    for (let i = 0; i < 10; i++) {
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 20/ }));
+    for (let i = 0; i < 20; i++) {
       await girarHastaPregunta();
       fireEvent.click(screen.getByRole('button', { name: /Ver opciones/ }));
       fireEvent.click(opcionesVisibles()[0]);
-      fireEvent.click(await screen.findByRole('button', { name: i === 9 ? 'Ver resultado' : 'Siguiente' }));
+      fireEvent.click(await screen.findByRole('button', { name: i === 19 ? 'Ver resultado' : 'Siguiente' }));
     }
     await screen.findByText('Resultado guardado');
     expect(screen.getByText(/Tu mejor marca sigue siendo/)).toBeTruthy();
     const [registro] = await repo.listar();
-    expect(registro).toMatchObject({ mejorPuntaje: 30, intentosPartida: 2 });
+    expect(registro).toMatchObject({ mejorPuntaje: 60, intentosPartida: 2 });
   }, 120000);
 });

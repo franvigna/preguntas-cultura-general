@@ -13,7 +13,7 @@ function ordenar(filas: FilaRanking[]): FilaRanking[] {
   return filas.sort((a, b) => b.mejor - a.mejor || (a.fechaMejor < b.fechaMejor ? -1 : a.fechaMejor > b.fechaMejor ? 1 : 0));
 }
 
-/** Top de la partida de 10 preguntas: el mejor puntaje de cada persona. */
+/** Top de la partida de 20 preguntas: el mejor puntaje de cada persona. */
 export function rankingPuntaje(registros: readonly RegistroJugador[]): FilaRanking[] {
   return ordenar(
     registros

@@ -9,7 +9,7 @@ import {
   totalPreguntas,
   type EstadoPartida,
 } from '../../../domain/partida';
-import { PUNTOS_ESCRITA, PUNTOS_OPCIONES, resumir } from '../../../domain/puntaje';
+import { PREGUNTAS_POR_PARTIDA, PUNTOS_ESCRITA, PUNTOS_OPCIONES, resumir } from '../../../domain/puntaje';
 import { elegir } from '../../../domain/random';
 import { planificarGiro, type PlanGiro } from '../../../domain/ruleta-math';
 import type { Categoria, ModoJuego, ModoRespuesta, Pregunta } from '../../../domain/types';
@@ -170,7 +170,7 @@ export function Juego(props: JuegoProps): JSX.Element {
       <div className={styles.gameBar}>
         <span className={styles.modeChip}>
           <Icono nombre={sup ? 'olas' : 'diana'} />
-          {sup ? 'Supervivencia' : 'Partida de 10'}
+          {sup ? 'Supervivencia' : `Partida de ${PREGUNTAS_POR_PARTIDA}`}
         </span>
         {sup ? (
           <span className={styles.stat}>

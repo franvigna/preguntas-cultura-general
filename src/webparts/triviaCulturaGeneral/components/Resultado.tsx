@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { PUNTAJE_MAXIMO, resumir } from '../../../domain/puntaje';
+import { PREGUNTAS_POR_PARTIDA, PUNTAJE_MAXIMO, resumir } from '../../../domain/puntaje';
 import type { Actualizacion } from '../../../domain/registro';
 import type { Categoria, ModoJuego, RespuestaRegistrada } from '../../../domain/types';
 import { Icono, IconoCategoria } from './Iconos';
@@ -63,7 +63,7 @@ export function Resultado(props: ResultadoProps): JSX.Element {
       <section className={styles.resultCard}>
         <span className={`${styles.modeChip} ${styles.resultMode}`}>
           <Icono nombre={sup ? 'olas' : 'diana'} />
-          {sup ? 'Supervivencia' : 'Partida de 10'}
+          {sup ? 'Supervivencia' : `Partida de ${PREGUNTAS_POR_PARTIDA}`}
         </span>
         {sup ? (
           <>

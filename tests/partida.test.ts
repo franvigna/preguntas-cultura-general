@@ -9,19 +9,19 @@ const p = (id: string, categoria: string): Pregunta => ({
 });
 const banco = [p('h1', 'historia'), p('h2', 'historia'), p('g1', 'geografia')];
 
-describe('partida de 10', () => {
-  it('termina a las 10 respuestas y suma 3 por escrita, 1 por opciones', () => {
+describe('partida de 20', () => {
+  it('termina a las 20 respuestas y suma 3 por escrita, 1 por opciones', () => {
     let e = nuevaPartida('Partida20');
-    for (let i = 0; i < 15; i++) {
+    for (let i = 0; i < 25; i++) {
       e = registrarRespuesta(e, p(`x${i}`, 'historia'), i % 2 === 0 ? 'escrita' : 'opciones', i < 6);
     }
     expect(e.terminada).toBe(true);
-    expect(e.respuestas).toHaveLength(10);
+    expect(e.respuestas).toHaveLength(20);
     const r = resumir(e.respuestas);
     expect(r.puntaje).toBe(3 * 3 + 3 * 1);
     expect(r.aciertosEscritos).toBe(3);
     expect(r.aciertosOpciones).toBe(3);
-    expect(r.errores).toBe(4);
+    expect(r.errores).toBe(14);
   });
 });
 

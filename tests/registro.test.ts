@@ -28,7 +28,7 @@ describe('registro por persona', () => {
     expect(a.registro.fechaMejorPuntaje).toBe('2026-12-16T10:00:00Z');
   });
 
-  it('supervivencia y partida de 10 se llevan por separado', () => {
+  it('supervivencia y partida de 20 se llevan por separado', () => {
     const r1 = actualizarRegistro(null, ana, sup(7, '2026-12-16T10:00:00Z')).registro;
     const r2 = actualizarRegistro(r1, ana, partida(18, '2026-12-16T11:00:00Z')).registro;
     const r3 = actualizarRegistro(r2, ana, sup(4, '2026-12-16T12:00:00Z')).registro;

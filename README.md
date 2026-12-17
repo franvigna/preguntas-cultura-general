@@ -8,11 +8,11 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
 
 - **Ruleta de categorías**: cada pregunta empieza girando una ruleta que elige la categoría (misma mecánica que [ruleta-estudio](https://github.com/franvigna/ruleta-estudio)).
 - **Modo supervivencia** (siempre con opciones): una respuesta mal y *¡a la pileta!* El puntaje es la cantidad de respuestas correctas seguidas.
-- **Partida de 10**: 10 preguntas al azar. Respuesta **escrita** correcta = **3 pts**, con **opciones** = **1 pt**. Se elige antes de responder; si escribís y le errás, son 0 pts.
+- **Partida de 20**: 20 preguntas al azar. Respuesta **escrita** correcta = **3 pts**, con **opciones** = **1 pt**. Se elige antes de responder; si escribís y le errás, son 0 pts.
 - **Corrección automática tolerante**: no distingue tildes, mayúsculas ni artículos, acepta variantes ("Bolívar" / "Simón Bolívar") y errores de tipeo chicos. Los números tienen que ser exactos, y si lo escrito se parece más a una opción incorrecta, cuenta como error.
 - **Dos rankings compartidos** en la home:
   - **Top supervivencia**: la mayor cantidad de respuestas correctas seguidas.
-  - **Top 10 preguntas**: el mayor puntaje en una partida de 10 (máximo 30).
+  - **Top 20 preguntas**: el mayor puntaje en una partida de 20 (máximo 60).
 
   Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo.
 - **480 preguntas** en 8 categorías: Historia, Geografía, Ciencia y Naturaleza, Arte y Literatura, Deportes, Entretenimiento, Argentina y Latam, Tecnología. Al practicar se priorizan las preguntas que todavía no viste.
