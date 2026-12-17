@@ -20,6 +20,10 @@ export interface Pregunta {
   readonly aceptadas: readonly string[];
   readonly distractores: readonly string[];
   readonly dificultad: Dificultad;
+  /** Preguntas que repiten el mismo hecho con otra redaccion: no salen dos en una misma partida. */
+  readonly grupo?: string;
+  /** No se puede responder escribiendo (definiciones largas): solo sale en supervivencia. */
+  readonly soloOpciones?: boolean;
 }
 
 /** Como se respondio: escribiendo (3 pts) o eligiendo entre opciones (1 pt). */

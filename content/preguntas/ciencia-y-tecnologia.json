@@ -1,0 +1,366 @@
+[
+  {
+    "id": "CG-041",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el símbolo químico del oro?",
+    "respuesta": "Au",
+    "aceptadas": [
+      "Au"
+    ],
+    "distractores": [
+      "Cu",
+      "Fe",
+      "Ag"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-041"
+  },
+  {
+    "id": "CG-042",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+    "respuesta": "Marte",
+    "aceptadas": [
+      "Marte"
+    ],
+    "distractores": [
+      "Neptuno",
+      "Venus",
+      "Saturno"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-042"
+  },
+  {
+    "id": "CG-043",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuántos huesos tiene aproximadamente un adulto?",
+    "respuesta": "206",
+    "aceptadas": [
+      "206"
+    ],
+    "distractores": [
+      "212",
+      "196",
+      "208"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-043"
+  },
+  {
+    "id": "CG-044",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+    "respuesta": "Dióxido de carbono",
+    "aceptadas": [
+      "Dióxido de carbono",
+      "CO2",
+      "Anhídrido carbónico"
+    ],
+    "distractores": [
+      "Nitrógeno",
+      "Hidrógeno",
+      "Metano"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-044"
+  },
+  {
+    "id": "CG-045",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Quién formuló la teoría de la relatividad?",
+    "respuesta": "Albert Einstein",
+    "aceptadas": [
+      "Albert Einstein",
+      "Einstein"
+    ],
+    "distractores": [
+      "Nikola Tesla",
+      "Gregor Mendel",
+      "Charles Darwin"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-045"
+  },
+  {
+    "id": "CG-046",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "respuesta": "La piel",
+    "aceptadas": [
+      "La piel"
+    ],
+    "distractores": [
+      "El hígado",
+      "El cerebro",
+      "El corazón"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-046"
+  },
+  {
+    "id": "CG-047",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico propuso la teoría de la evolución por selección natural?",
+    "respuesta": "Charles Darwin",
+    "aceptadas": [
+      "Charles Darwin",
+      "Darwin"
+    ],
+    "distractores": [
+      "Gregor Mendel",
+      "Nikola Tesla",
+      "Albert Einstein"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-047"
+  },
+  {
+    "id": "CG-048",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el material natural más duro conocido?",
+    "respuesta": "El diamante",
+    "aceptadas": [
+      "El diamante"
+    ],
+    "distractores": [
+      "El grafito",
+      "El carburo de silicio",
+      "El cuarzo"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-048"
+  },
+  {
+    "id": "CG-049",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué significa ADN?",
+    "respuesta": "Ácido desoxirribonucleico",
+    "aceptadas": [
+      "Ácido desoxirribonucleico"
+    ],
+    "distractores": [
+      "Ácido ribonucleico",
+      "Adenosín trifosfato",
+      "Ácido aminoacético"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-049"
+  },
+  {
+    "id": "CG-050",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál fue el primer satélite artificial enviado al espacio?",
+    "respuesta": "Sputnik 1",
+    "aceptadas": [
+      "Sputnik 1",
+      "Sputnik"
+    ],
+    "distractores": [
+      "Explorer 1",
+      "Telstar 1",
+      "Luna 1"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-050"
+  },
+  {
+    "id": "CG-121",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el símbolo químico del oro?",
+    "respuesta": "Au",
+    "aceptadas": [
+      "Au"
+    ],
+    "distractores": [
+      "Na",
+      "Cu",
+      "Ag"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-041"
+  },
+  {
+    "id": "CG-122",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+    "respuesta": "Marte",
+    "aceptadas": [
+      "Marte"
+    ],
+    "distractores": [
+      "Mercurio",
+      "Urano",
+      "Júpiter"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-042"
+  },
+  {
+    "id": "CG-123",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuántos huesos tiene aproximadamente el cuerpo de una persona adulta?",
+    "respuesta": "206",
+    "aceptadas": [
+      "206"
+    ],
+    "distractores": [
+      "210",
+      "212",
+      "201"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-043"
+  },
+  {
+    "id": "CG-124",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+    "respuesta": "Dióxido de carbono",
+    "aceptadas": [
+      "Dióxido de carbono",
+      "CO2",
+      "Anhídrido carbónico"
+    ],
+    "distractores": [
+      "Ozono",
+      "Hidrógeno",
+      "Oxígeno"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-044"
+  },
+  {
+    "id": "CG-125",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Quién desarrolló la teoría de la relatividad?",
+    "respuesta": "Albert Einstein",
+    "aceptadas": [
+      "Albert Einstein",
+      "Einstein"
+    ],
+    "distractores": [
+      "Nikola Tesla",
+      "Marie Curie",
+      "Dmitri Mendeléyev"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-045"
+  },
+  {
+    "id": "CG-126",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "respuesta": "La piel",
+    "aceptadas": [
+      "La piel"
+    ],
+    "distractores": [
+      "El hígado",
+      "Los pulmones",
+      "El cerebro"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-046"
+  },
+  {
+    "id": "CG-127",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué científico se asocia con la teoría de la evolución por selección natural?",
+    "respuesta": "Charles Darwin",
+    "aceptadas": [
+      "Charles Darwin",
+      "Darwin"
+    ],
+    "distractores": [
+      "Nikola Tesla",
+      "Rosalind Franklin",
+      "Gregor Mendel"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-047"
+  },
+  {
+    "id": "CG-128",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cuál es el material natural de mayor dureza en la escala de Mohs?",
+    "respuesta": "El diamante",
+    "aceptadas": [
+      "El diamante"
+    ],
+    "distractores": [
+      "El cuarzo",
+      "El topacio",
+      "El corindón"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-048"
+  },
+  {
+    "id": "CG-129",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué significan las siglas ADN?",
+    "respuesta": "Ácido desoxirribonucleico",
+    "aceptadas": [
+      "Ácido desoxirribonucleico"
+    ],
+    "distractores": [
+      "Ácido aminoacético",
+      "Ácido ribonucleico",
+      "Adenosín trifosfato"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-049"
+  },
+  {
+    "id": "CG-130",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Cómo se llamó el primer satélite artificial, lanzado en 1957?",
+    "respuesta": "Sputnik 1",
+    "aceptadas": [
+      "Sputnik 1"
+    ],
+    "distractores": [
+      "Sputnik 2",
+      "Luna 1",
+      "Telstar 1"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-050"
+  },
+  {
+    "id": "CG-131",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué fuerza mantiene a los planetas en órbita alrededor del Sol?",
+    "respuesta": "La gravedad",
+    "aceptadas": [
+      "La gravedad",
+      "Gravedad",
+      "Fuerza de gravedad",
+      "Gravitación"
+    ],
+    "distractores": [
+      "El electromagnetismo",
+      "La fuerza nuclear fuerte",
+      "La fricción"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "CG-132",
+    "categoria": "ciencia-y-tecnologia",
+    "pregunta": "¿Qué unidad se utiliza para medir la resistencia eléctrica?",
+    "respuesta": "El ohmio",
+    "aceptadas": [
+      "El ohmio",
+      "Ohm",
+      "Ohmio"
+    ],
+    "distractores": [
+      "El pascal",
+      "El amperio",
+      "El voltio"
+    ],
+    "dificultad": 2
+  }
+]

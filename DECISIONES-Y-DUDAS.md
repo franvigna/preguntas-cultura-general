@@ -98,3 +98,21 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - **Por qué no está el email en el código:** el repositorio de GitHub es público. El email queda guardado en la configuración de la página de SharePoint, no en GitHub.
 - Opciones: reiniciar el Top 20 preguntas, el Top supervivencia o todo. Cuando una fila queda sin datos de ningún modo, se borra.
 - El botón está oculto en la interfaz, pero lo que habilita de verdad el reinicio son los permisos de la lista. Hay que poder editar y borrar todas las filas de `TriviaRanking`, y eso lo tiene el propietario del sitio.
+
+## Banco nuevo de 162 preguntas (v1.0.0.9)
+
+- Pedido: usar **únicamente** las preguntas de `data/banco_cultura_general_opciones.json`, con sus categorías tal cual: Deportes, Entretenimiento, Historia, Geografía, Ciencia y tecnología, Actualidad. Se borraron las 480 preguntas anteriores y sus 8 categorías.
+- `scripts/importar-banco.mjs` convierte ese archivo al formato de `content/`. Si cambiás el banco, volvé a correrlo.
+- **Correcciones mínimas que hice sobre el original** (todas están en `AJUSTES`, dentro del script):
+  - La respuesta correcta venía siempre con punto final y casi todos los distractores sin punto, así que con opciones se notaba cuál era la correcta. Les saqué el punto final a todas las opciones.
+  - **Preguntas con dos opciones correctas**: CG-004 ("24 títulos"), CG-035 ("23 provincias, además de CABA"), CG-050 ("Sputnik 1, lanzado…"), CG-121 ("Au (oro)"), CG-137 ("El Acuerdo de París"), CG-148 ("Energía eólica") y CG-149 ("Energía solar"). Reemplacé el distractor repetido por uno incorrecto del mismo tipo.
+  - CG-004: la respuesta decía "(hasta 2024)" y se distinguía de las otras opciones. Pasé esa aclaración a la pregunta.
+  - CG-121: los distractores tenían el nombre del elemento entre paréntesis ("Cu (cobre)"), lo que ayudaba a descartarlos. Quedaron solo los símbolos.
+  - CG-134: el distractor "La fase La Niña" pasó a ser "La Niña". Si no, quien escribía "La Niña" sumaba como correcta.
+- **Preguntas repetidas**: el banco trae 42 pares con el mismo hecho (CG-001 y CG-061, CG-021 y CG-097…), 12 de ellos con el texto idéntico. **Las cargué todas**, pero **en una misma partida no sale el mismo hecho dos veces** (campo `grupo`). Duda: ¿preferís sacar las repetidas? Quedarían unas 120.
+- **Modo "Escribir"**: armé a mano las variantes aceptadas (por ejemplo "Messi", "Fangio", "5", "FMI", "EEUU"). Hay 10 preguntas de Actualidad que son definiciones largas (inflación, economía circular, biodiversidad, huella de carbono…) y no se pueden escribir. Las marqué `soloOpciones`: **salen solo en supervivencia**, que siempre es con opciones. En la partida de 20 quedan 152.
+- **Dificultad**: "básica" → 1 estrella, "intermedia" → 2 estrellas. Se deja de exigir que todas sean de 2 (decisión de la v1.0.0.6), porque el banco nuevo trae las dos.
+- El campo `explicacion` del banco no se muestra: casi siempre repite la respuesta ("La respuesta correcta es: X"). El campo `vigencia` tampoco.
+- Duda de contenido: CG-143 (inflación) tiene la definición como respuesta y términos sueltos como distractores ("Recesión", "Devaluación"). Con opciones es muy fácil. La dejé como venía.
+- La ruleta ahora tiene 6 porciones. "Ciencia y tecnología" entra en la porción con el tamaño de letra actual. **No lo vi renderizado en SharePoint.**
+- Las preguntas "ya vistas" que guardó el navegador tienen ids viejos. No pasa nada: simplemente no coinciden con las nuevas.

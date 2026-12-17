@@ -1,971 +1,363 @@
 [
   {
-    "id": "dep-001",
+    "id": "CG-001",
     "categoria": "deportes",
-    "pregunta": "¿Qué selección ganó el primer Campeonato Sudamericano de fútbol (actual Copa América), en 1916?",
+    "pregunta": "¿Qué selección ganó el primer Mundial de fútbol, disputado en 1930?",
     "respuesta": "Uruguay",
     "aceptadas": [
       "Uruguay"
     ],
     "distractores": [
       "Argentina",
-      "Brasil",
-      "Chile"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-002",
-    "categoria": "deportes",
-    "pregunta": "¿En qué deporte se usa el término \"albatros\" para un hoyo terminado tres golpes bajo el par?",
-    "respuesta": "Golf",
-    "aceptadas": [
-      "Golf"
-    ],
-    "distractores": [
-      "Críquet",
-      "Polo",
-      "Béisbol"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-003",
-    "categoria": "deportes",
-    "pregunta": "¿Qué selección perdió por penales ante Brasil la final del Mundial de Estados Unidos 1994?",
-    "respuesta": "Italia",
-    "aceptadas": [
-      "Italia"
-    ],
-    "distractores": [
-      "Suecia",
-      "Bulgaria",
-      "Países Bajos"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-004",
-    "categoria": "deportes",
-    "pregunta": "¿Qué jugador español marcó el gol del título en la final del Mundial de Sudáfrica 2010?",
-    "respuesta": "Andrés Iniesta",
-    "aceptadas": [
-      "Andrés Iniesta",
-      "Iniesta"
-    ],
-    "distractores": [
-      "Xavi Hernández",
-      "David Villa",
-      "Fernando Torres"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-005",
-    "categoria": "deportes",
-    "pregunta": "En el tenis, ¿cómo se llama en inglés la situación de 40 iguales?",
-    "respuesta": "Deuce",
-    "aceptadas": [
-      "Deuce",
-      "Iguales"
-    ],
-    "distractores": [
-      "Tie-break",
-      "Ventaja",
-      "Love"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-006",
-    "categoria": "deportes",
-    "pregunta": "¿Cuántos jugadores por equipo hay en cancha en un partido de handball, contando al arquero?",
-    "respuesta": "7",
-    "aceptadas": [
-      "7",
-      "Siete"
-    ],
-    "distractores": [
-      "6",
-      "8",
-      "9"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-007",
-    "categoria": "deportes",
-    "pregunta": "¿Cuántos minutos de juego dura un partido de básquet con reglamento FIBA?",
-    "respuesta": "40",
-    "aceptadas": [
-      "40",
-      "Cuarenta"
-    ],
-    "distractores": [
-      "48",
-      "60",
-      "36"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-008",
-    "categoria": "deportes",
-    "pregunta": "¿Qué tenista argentino ganó la medalla de plata en Río 2016, tras eliminar a Novak Djokovic en primera ronda?",
-    "respuesta": "Juan Martín del Potro",
-    "aceptadas": [
-      "Juan Martín del Potro",
-      "Del Potro",
-      "Delpo"
-    ],
-    "distractores": [
-      "Diego Schwartzman",
-      "David Nalbandian",
-      "Juan Mónaco"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-009",
-    "categoria": "deportes",
-    "pregunta": "¿Qué ciudad organizó los Juegos Olímpicos de la Juventud de 2018?",
-    "respuesta": "Buenos Aires",
-    "aceptadas": [
-      "Buenos Aires"
-    ],
-    "distractores": [
-      "Río de Janeiro",
-      "Lima",
-      "Nankín"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-010",
-    "categoria": "deportes",
-    "pregunta": "¿Qué piloto ganó cinco campeonatos consecutivos de Fórmula 1 con Ferrari, entre 2000 y 2004?",
-    "respuesta": "Michael Schumacher",
-    "aceptadas": [
-      "Michael Schumacher",
-      "Schumacher"
-    ],
-    "distractores": [
-      "Sebastian Vettel",
-      "Mika Häkkinen",
-      "Fernando Alonso"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-011",
-    "categoria": "deportes",
-    "pregunta": "¿En qué deporte se compite por la Stanley Cup?",
-    "respuesta": "Hockey sobre hielo",
-    "aceptadas": [
-      "Hockey sobre hielo",
-      "Hockey",
-      "Hockey hielo"
-    ],
-    "distractores": [
-      "Béisbol",
-      "Fútbol americano",
-      "Básquet"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-012",
-    "categoria": "deportes",
-    "pregunta": "¿Qué campeón de boxeo de los pesos pesados se llamaba Cassius Clay antes de cambiar su nombre?",
-    "respuesta": "Muhammad Ali",
-    "aceptadas": [
-      "Muhammad Ali",
-      "Mohamed Alí",
-      "Ali"
-    ],
-    "distractores": [
-      "Joe Frazier",
-      "George Foreman",
-      "Mike Tyson"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-013",
-    "categoria": "deportes",
-    "pregunta": "¿A cuántos rounds se pactan las peleas por título mundial de boxeo profesional desde fines de los años 80?",
-    "respuesta": "12",
-    "aceptadas": [
-      "12",
-      "Doce"
-    ],
-    "distractores": [
-      "10",
-      "15",
-      "8"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-014",
-    "categoria": "deportes",
-    "pregunta": "¿Qué ciudad organizó los Juegos Olímpicos de 1992?",
-    "respuesta": "Barcelona",
-    "aceptadas": [
-      "Barcelona"
-    ],
-    "distractores": [
-      "Sevilla",
-      "Atlanta",
-      "Seúl"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-015",
-    "categoria": "deportes",
-    "pregunta": "¿Qué deporte practicaba la rumana Nadia Comăneci, la primera en obtener un 10 perfecto en unos Juegos Olímpicos, en Montreal 1976?",
-    "respuesta": "Gimnasia artística",
-    "aceptadas": [
-      "Gimnasia artística",
-      "Gimnasia"
-    ],
-    "distractores": [
-      "Patinaje artístico",
-      "Natación",
-      "Clavados"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-016",
-    "categoria": "deportes",
-    "pregunta": "¿Qué atleta estadounidense ganó cuatro medallas de oro en los Juegos Olímpicos de Berlín 1936?",
-    "respuesta": "Jesse Owens",
-    "aceptadas": [
-      "Jesse Owens",
-      "Owens"
-    ],
-    "distractores": [
-      "Carl Lewis",
-      "Jim Thorpe",
-      "Bob Beamon"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-017",
-    "categoria": "deportes",
-    "pregunta": "¿Qué selección ganó el primer Mundial de rugby, en 1987?",
-    "respuesta": "Nueva Zelanda",
-    "aceptadas": [
-      "Nueva Zelanda"
-    ],
-    "distractores": [
-      "Australia",
-      "Sudáfrica",
-      "Francia"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-018",
-    "categoria": "deportes",
-    "pregunta": "¿En qué año obtuvieron Los Pumas el tercer puesto en el Mundial de rugby, venciendo al local Francia?",
-    "respuesta": "2007",
-    "aceptadas": [
-      "2007"
-    ],
-    "distractores": [
-      "2011",
-      "2015",
-      "2003"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-019",
-    "categoria": "deportes",
-    "pregunta": "¿Cómo se apoda la selección argentina masculina de hockey sobre césped, campeona olímpica en Río 2016?",
-    "respuesta": "Los Leones",
-    "aceptadas": [
-      "Los Leones",
-      "Leones"
-    ],
-    "distractores": [
-      "Los Gladiadores",
-      "Los Murciélagos",
-      "Los Cóndores"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-020",
-    "categoria": "deportes",
-    "pregunta": "¿Qué club argentino es apodado \"el Pincha\"?",
-    "respuesta": "Estudiantes de La Plata",
-    "aceptadas": [
-      "Estudiantes de La Plata",
-      "Estudiantes"
-    ],
-    "distractores": [
-      "Gimnasia y Esgrima La Plata",
-      "Lanús",
-      "Banfield"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-021",
-    "categoria": "deportes",
-    "pregunta": "¿En qué estadio se jugó la final del Mundial de México 1986?",
-    "respuesta": "Estadio Azteca",
-    "aceptadas": [
-      "Estadio Azteca",
-      "Azteca"
-    ],
-    "distractores": [
-      "Estadio Jalisco",
-      "Estadio Cuauhtémoc",
-      "Estadio Olímpico Universitario"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-022",
-    "categoria": "deportes",
-    "pregunta": "¿Qué selección eliminó por penales a Argentina en los cuartos de final del Mundial 2006?",
-    "respuesta": "Alemania",
-    "aceptadas": [
+      "Portugal",
       "Alemania"
     ],
-    "distractores": [
-      "Italia",
-      "Portugal",
-      "Francia"
-    ],
-    "dificultad": 2
+    "dificultad": 1,
+    "grupo": "CG-001"
   },
   {
-    "id": "dep-023",
+    "id": "CG-002",
     "categoria": "deportes",
-    "pregunta": "¿Qué selección eliminó a Argentina en octavos de final del Mundial de Estados Unidos 1994?",
-    "respuesta": "Rumania",
-    "aceptadas": [
-      "Rumania",
-      "Rumanía"
-    ],
-    "distractores": [
-      "Bulgaria",
-      "Suecia",
-      "Nigeria"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-024",
-    "categoria": "deportes",
-    "pregunta": "¿Qué tenista estadounidense ganó 23 títulos de Grand Slam en singles antes de retirarse en 2022?",
-    "respuesta": "Serena Williams",
-    "aceptadas": [
-      "Serena Williams",
-      "Serena"
-    ],
-    "distractores": [
-      "Venus Williams",
-      "Martina Navratilova",
-      "Chris Evert"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-025",
-    "categoria": "deportes",
-    "pregunta": "¿Contra qué selección jugó Argentina la final del Mundial 1978?",
-    "respuesta": "Países Bajos",
-    "aceptadas": [
-      "Países Bajos",
-      "Holanda"
-    ],
-    "distractores": [
-      "Alemania",
-      "Brasil",
-      "Italia"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-026",
-    "categoria": "deportes",
-    "pregunta": "¿Qué jugador argentino fue el goleador del Mundial 1978?",
-    "respuesta": "Mario Kempes",
-    "aceptadas": [
-      "Mario Kempes",
-      "Kempes",
-      "Mario Alberto Kempes"
-    ],
-    "distractores": [
-      "Leopoldo Luque",
-      "Daniel Bertoni",
-      "Osvaldo Ardiles"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-027",
-    "categoria": "deportes",
-    "pregunta": "¿Quién fue el director técnico de Argentina campeona del Mundial 1978?",
-    "respuesta": "César Luis Menotti",
-    "aceptadas": [
-      "César Luis Menotti",
-      "César Menotti",
-      "Menotti"
-    ],
-    "distractores": [
-      "Carlos Bilardo",
-      "Alfio Basile",
-      "Juan Carlos Lorenzo"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-028",
-    "categoria": "deportes",
-    "pregunta": "¿Quién fue el director técnico de Argentina campeona del Mundial 1986?",
-    "respuesta": "Carlos Bilardo",
-    "aceptadas": [
-      "Carlos Bilardo",
-      "Bilardo",
-      "Carlos Salvador Bilardo"
-    ],
-    "distractores": [
-      "César Luis Menotti",
-      "Alfio Basile",
-      "José Pekerman"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-029",
-    "categoria": "deportes",
-    "pregunta": "¿Qué club de Avellaneda es apodado \"La Academia\"?",
-    "respuesta": "Racing Club",
-    "aceptadas": [
-      "Racing Club",
-      "Racing",
-      "Racing Club de Avellaneda"
-    ],
-    "distractores": [
-      "Independiente",
-      "Arsenal de Sarandí",
-      "Dock Sud"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-030",
-    "categoria": "deportes",
-    "pregunta": "¿Qué club argentino, nacido en el barrio de Boedo, es apodado \"el Ciclón\"?",
-    "respuesta": "San Lorenzo",
-    "aceptadas": [
-      "San Lorenzo",
-      "San Lorenzo de Almagro"
-    ],
-    "distractores": [
-      "Huracán",
-      "Vélez Sarsfield",
-      "Ferro Carril Oeste"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-031",
-    "categoria": "deportes",
-    "pregunta": "¿Cuál es el clásico rival de Rosario Central?",
-    "respuesta": "Newell's Old Boys",
-    "aceptadas": [
-      "Newell's Old Boys",
-      "Newell's",
-      "Newells",
-      "Newells Old Boys"
-    ],
-    "distractores": [
-      "Colón",
-      "Unión",
-      "Talleres"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-032",
-    "categoria": "deportes",
-    "pregunta": "¿En qué club italiano jugó Maradona y ganó dos campeonatos de la Serie A?",
-    "respuesta": "Napoli",
-    "aceptadas": [
-      "Napoli",
-      "Nápoles",
-      "SSC Napoli"
-    ],
-    "distractores": [
-      "Juventus",
-      "Milan",
-      "Roma"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-033",
-    "categoria": "deportes",
-    "pregunta": "¿Qué futbolista argentino, apodado \"la Saeta Rubia\", fue figura del Real Madrid en los años 50?",
-    "respuesta": "Alfredo Di Stéfano",
-    "aceptadas": [
-      "Alfredo Di Stéfano",
-      "Di Stéfano",
-      "Di Stefano"
-    ],
-    "distractores": [
-      "Omar Sívori",
-      "Ángel Labruna",
-      "José Manuel Moreno"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-034",
-    "categoria": "deportes",
-    "pregunta": "¿Qué tenista argentino ganó Roland Garros en 2004?",
-    "respuesta": "Gastón Gaudio",
-    "aceptadas": [
-      "Gastón Gaudio",
-      "Gaudio"
-    ],
-    "distractores": [
-      "Guillermo Coria",
-      "David Nalbandian",
-      "Guillermo Vilas"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-035",
-    "categoria": "deportes",
-    "pregunta": "¿Qué tenista argentino ganó Roland Garros y el US Open en 1977?",
-    "respuesta": "Guillermo Vilas",
-    "aceptadas": [
-      "Guillermo Vilas",
-      "Vilas"
-    ],
-    "distractores": [
-      "José Luis Clerc",
-      "Gastón Gaudio",
-      "Juan Martín del Potro"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-036",
-    "categoria": "deportes",
-    "pregunta": "¿Qué tenista argentina ganó el US Open de 1990?",
-    "respuesta": "Gabriela Sabatini",
-    "aceptadas": [
-      "Gabriela Sabatini",
-      "Sabatini",
-      "Gaby Sabatini"
-    ],
-    "distractores": [
-      "Paola Suárez",
-      "Gisela Dulko",
-      "Mercedes Paz"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-037",
-    "categoria": "deportes",
-    "pregunta": "¿En qué año ganó Argentina su primera Copa Davis de tenis?",
-    "respuesta": "2016",
-    "aceptadas": [
-      "2016"
-    ],
-    "distractores": [
-      "2008",
-      "1981",
-      "1990"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-038",
-    "categoria": "deportes",
-    "pregunta": "¿En qué ciudad ganó la selección argentina de básquet la medalla de oro olímpica?",
-    "respuesta": "Atenas",
-    "aceptadas": [
-      "Atenas",
-      "Atenas 2004"
-    ],
-    "distractores": [
-      "Pekín",
-      "Sídney",
-      "Londres"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-039",
-    "categoria": "deportes",
-    "pregunta": "¿Qué tenista alemana logró en 1988 el \"Golden Slam\": los cuatro Grand Slam y el oro olímpico en el mismo año?",
-    "respuesta": "Steffi Graf",
-    "aceptadas": [
-      "Steffi Graf",
-      "Graf",
-      "Stefanie Graf"
-    ],
-    "distractores": [
-      "Monica Seles",
-      "Martina Hingis",
-      "Arantxa Sánchez Vicario"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-040",
-    "categoria": "deportes",
-    "pregunta": "¿Qué piloto santafesino de Fórmula 1 era apodado \"Lole\"?",
-    "respuesta": "Carlos Reutemann",
-    "aceptadas": [
-      "Carlos Reutemann",
-      "Reutemann"
-    ],
-    "distractores": [
-      "José Froilán González",
-      "Oscar Gálvez",
-      "Onofre Marimón"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-041",
-    "categoria": "deportes",
-    "pregunta": "¿En qué ciudad se juega el Abierto de Australia de tenis?",
-    "respuesta": "Melbourne",
-    "aceptadas": [
-      "Melbourne"
-    ],
-    "distractores": [
-      "Sídney",
-      "Brisbane",
-      "Perth"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-042",
-    "categoria": "deportes",
-    "pregunta": "¿Qué boxeador santafesino fue campeón mundial de los pesos medianos entre 1970 y 1977?",
-    "respuesta": "Carlos Monzón",
-    "aceptadas": [
-      "Carlos Monzón",
-      "Monzón"
-    ],
-    "distractores": [
-      "Oscar Bonavena",
-      "Nicolino Locche",
-      "Víctor Galíndez"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-043",
-    "categoria": "deportes",
-    "pregunta": "¿Qué golfista argentino ganó el US Open de golf en 2007?",
-    "respuesta": "Ángel Cabrera",
-    "aceptadas": [
-      "Ángel Cabrera",
-      "Cabrera",
-      "Pato Cabrera"
-    ],
-    "distractores": [
-      "Roberto De Vicenzo",
-      "Eduardo Romero",
-      "Andrés Romero"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-044",
-    "categoria": "deportes",
-    "pregunta": "¿Qué judoca argentina, apodada \"la Peque\", ganó la medalla de oro en Río 2016?",
-    "respuesta": "Paula Pareto",
-    "aceptadas": [
-      "Paula Pareto",
-      "Pareto",
-      "Peque Pareto"
-    ],
-    "distractores": [
-      "Cecilia Carranza",
-      "Luciana Aymar",
-      "Georgina Bardach"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-045",
-    "categoria": "deportes",
-    "pregunta": "¿Qué arquero argentino se hizo famoso atajando penales en el Mundial de Italia 1990?",
-    "respuesta": "Sergio Goycochea",
-    "aceptadas": [
-      "Sergio Goycochea",
-      "Goycochea",
-      "Goyco"
-    ],
-    "distractores": [
-      "Nery Pumpido",
-      "Luis Islas",
-      "Carlos Roa"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-046",
-    "categoria": "deportes",
-    "pregunta": "¿Quién marcó el gol de Argentina en la final de la Copa América 2021 ante Brasil?",
-    "respuesta": "Ángel Di María",
-    "aceptadas": [
-      "Ángel Di María",
-      "Di María",
-      "Di Maria",
-      "Fideo"
-    ],
-    "distractores": [
-      "Lautaro Martínez",
-      "Lionel Messi",
-      "Rodrigo De Paul"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-047",
-    "categoria": "deportes",
-    "pregunta": "¿Qué noble francés impulsó la creación de los Juegos Olímpicos modernos?",
-    "respuesta": "Pierre de Coubertin",
-    "aceptadas": [
-      "Pierre de Coubertin",
-      "Coubertin",
-      "Barón de Coubertin"
-    ],
-    "distractores": [
-      "Avery Brundage",
-      "Juan Antonio Samaranch",
-      "Jacques Rogge"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-048",
-    "categoria": "deportes",
-    "pregunta": "¿Qué jugadora de Las Leonas, apodada \"la Maga\", fue elegida ocho veces mejor jugadora de hockey del mundo?",
-    "respuesta": "Luciana Aymar",
-    "aceptadas": [
-      "Luciana Aymar",
-      "Aymar",
-      "Lucha Aymar"
-    ],
-    "distractores": [
-      "Carla Rebecchi",
-      "Delfina Merino",
-      "Soledad García"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-049",
-    "categoria": "deportes",
-    "pregunta": "¿Cuántos puntos vale un try en el rugby?",
-    "respuesta": "5",
-    "aceptadas": [
-      "5",
-      "Cinco"
-    ],
-    "distractores": [
-      "3",
-      "4",
-      "7"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-050",
-    "categoria": "deportes",
-    "pregunta": "¿Cuántos jugadores por equipo hay en cancha en el rugby tradicional (no seven)?",
-    "respuesta": "15",
-    "aceptadas": [
-      "15",
-      "Quince"
-    ],
-    "distractores": [
-      "11",
-      "13",
-      "12"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-051",
-    "categoria": "deportes",
-    "pregunta": "¿Qué basquetbolista, ídolo de Los Angeles Lakers, murió en un accidente de helicóptero en 2020?",
-    "respuesta": "Kobe Bryant",
-    "aceptadas": [
-      "Kobe Bryant",
-      "Kobe"
-    ],
-    "distractores": [
-      "Shaquille O'Neal",
-      "Pau Gasol",
-      "Magic Johnson"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-052",
-    "categoria": "deportes",
-    "pregunta": "¿Qué selección le ganó a Argentina la final del Mundial de básquet 2019, disputado en China?",
-    "respuesta": "España",
-    "aceptadas": [
-      "España"
-    ],
-    "distractores": [
-      "Francia",
-      "Estados Unidos",
-      "Serbia"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-053",
-    "categoria": "deportes",
-    "pregunta": "¿Qué selección ganó el primer Mundial de básquet, disputado en 1950?",
-    "respuesta": "Argentina",
-    "aceptadas": [
-      "Argentina"
-    ],
-    "distractores": [
-      "Estados Unidos",
-      "Brasil",
-      "Chile"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-054",
-    "categoria": "deportes",
-    "pregunta": "¿En qué país se corre el Gran Premio de Fórmula 1 en el autódromo de Interlagos?",
+    "pregunta": "¿Qué país organizó el Mundial de fútbol de 2014?",
     "respuesta": "Brasil",
     "aceptadas": [
       "Brasil"
     ],
     "distractores": [
-      "México",
       "Italia",
+      "México",
+      "Países Bajos"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "CG-003",
+    "categoria": "deportes",
+    "pregunta": "¿Quién es el máximo goleador histórico de la selección argentina masculina de fútbol?",
+    "respuesta": "Lionel Messi",
+    "aceptadas": [
+      "Lionel Messi",
+      "Messi"
+    ],
+    "distractores": [
+      "Ángel Di María",
+      "Luis Suárez",
+      "Neymar"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-003"
+  },
+  {
+    "id": "CG-004",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos títulos de Grand Slam tenía Novak Djokovic al terminar 2024?",
+    "respuesta": "24 títulos",
+    "aceptadas": [
+      "24 títulos",
+      "24",
+      "Veinticuatro"
+    ],
+    "distractores": [
+      "12 títulos",
+      "22 títulos",
+      "18 títulos"
+    ],
+    "dificultad": 1
+  },
+  {
+    "id": "CG-005",
+    "categoria": "deportes",
+    "pregunta": "¿Qué piloto argentino fue cinco veces campeón mundial de Fórmula 1?",
+    "respuesta": "Juan Manuel Fangio",
+    "aceptadas": [
+      "Juan Manuel Fangio",
+      "Fangio"
+    ],
+    "distractores": [
+      "Niki Lauda",
+      "Max Verstappen",
+      "Michael Schumacher"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-005"
+  },
+  {
+    "id": "CG-006",
+    "categoria": "deportes",
+    "pregunta": "¿En qué deporte se destacó la Generación Dorada argentina?",
+    "respuesta": "Básquetbol",
+    "aceptadas": [
+      "Básquetbol",
+      "Básquet",
+      "Basket",
+      "Baloncesto"
+    ],
+    "distractores": [
+      "Vóley",
+      "Rugby",
+      "Fútbol"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-006"
+  },
+  {
+    "id": "CG-007",
+    "categoria": "deportes",
+    "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
+    "respuesta": "Sudáfrica",
+    "aceptadas": [
+      "Sudáfrica"
+    ],
+    "distractores": [
+      "Noruega",
+      "Italia",
+      "Suiza"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-007"
+  },
+  {
+    "id": "CG-008",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos jugadores de cada equipo hay en cancha en un partido de básquetbol?",
+    "respuesta": "Cinco",
+    "aceptadas": [
+      "Cinco",
+      "5"
+    ],
+    "distractores": [
+      "Seis",
+      "Once",
+      "Ocho"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-008"
+  },
+  {
+    "id": "CG-009",
+    "categoria": "deportes",
+    "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de 2016?",
+    "respuesta": "Río de Janeiro",
+    "aceptadas": [
+      "Río de Janeiro",
+      "Río"
+    ],
+    "distractores": [
+      "Osaka",
+      "Wellington",
+      "París"
+    ],
+    "dificultad": 1,
+    "grupo": "CG-009"
+  },
+  {
+    "id": "CG-010",
+    "categoria": "deportes",
+    "pregunta": "¿Qué selección ganó más Copas América hasta 2024?",
+    "respuesta": "Argentina, con 16 títulos",
+    "aceptadas": [
+      "Argentina, con 16 títulos",
       "Argentina"
     ],
-    "dificultad": 2
+    "distractores": [
+      "Brasil, con 9 títulos",
+      "Chile, con 2 títulos",
+      "Uruguay, con 15 títulos"
+    ],
+    "dificultad": 1
   },
   {
-    "id": "dep-055",
+    "id": "CG-061",
     "categoria": "deportes",
-    "pregunta": "¿En qué deporte ganaron Juan Curuchet y Walter Pérez la medalla de oro en Beijing 2008?",
-    "respuesta": "Ciclismo",
+    "pregunta": "¿Qué selección ganó el primer Mundial masculino de fútbol, disputado en 1930?",
+    "respuesta": "Uruguay",
     "aceptadas": [
-      "Ciclismo",
-      "Ciclismo de pista"
+      "Uruguay"
     ],
     "distractores": [
-      "Remo",
-      "Canotaje",
-      "Natación"
+      "Inglaterra",
+      "Italia",
+      "Suecia"
     ],
-    "dificultad": 2
+    "dificultad": 2,
+    "grupo": "CG-001"
   },
   {
-    "id": "dep-056",
+    "id": "CG-062",
     "categoria": "deportes",
-    "pregunta": "¿En qué deporte ganaron Santiago Lange y Cecilia Carranza la medalla de oro en Río 2016?",
-    "respuesta": "Vela",
+    "pregunta": "¿Qué país ganó el Mundial de fútbol de 2022?",
+    "respuesta": "Argentina",
     "aceptadas": [
-      "Vela",
-      "Yachting",
-      "Navegación a vela"
+      "Argentina"
     ],
     "distractores": [
-      "Remo",
-      "Canotaje",
-      "Triatlón"
-    ],
-    "dificultad": 2
-  },
-  {
-    "id": "dep-057",
-    "categoria": "deportes",
-    "pregunta": "¿Qué deporte se juega en el tradicional Abierto Argentino de Palermo, cada diciembre?",
-    "respuesta": "Polo",
-    "aceptadas": [
-      "Polo"
-    ],
-    "distractores": [
-      "Golf",
-      "Tenis",
-      "Rugby"
+      "Grecia",
+      "Brasil",
+      "Austria"
     ],
     "dificultad": 2
   },
   {
-    "id": "dep-058",
+    "id": "CG-063",
     "categoria": "deportes",
-    "pregunta": "¿Qué deporte, declarado deporte nacional argentino en 1953, se juega a caballo con una pelota con manijas?",
-    "respuesta": "Pato",
+    "pregunta": "¿Qué futbolista argentino es el máximo goleador histórico de la selección masculina mayor?",
+    "respuesta": "Lionel Messi",
     "aceptadas": [
-      "Pato",
-      "El pato"
+      "Lionel Messi",
+      "Messi"
     ],
     "distractores": [
-      "Polo",
-      "Horseball",
-      "Sortija"
+      "Kylian Mbappé",
+      "Luis Suárez",
+      "Pelé"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-003"
+  },
+  {
+    "id": "CG-064",
+    "categoria": "deportes",
+    "pregunta": "¿Qué piloto argentino ganó cinco campeonatos mundiales de Fórmula 1?",
+    "respuesta": "Juan Manuel Fangio",
+    "aceptadas": [
+      "Juan Manuel Fangio",
+      "Fangio"
+    ],
+    "distractores": [
+      "Michael Schumacher",
+      "Ayrton Senna",
+      "Alain Prost"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-005"
+  },
+  {
+    "id": "CG-065",
+    "categoria": "deportes",
+    "pregunta": "¿En qué deporte se destacó la llamada Generación Dorada argentina?",
+    "respuesta": "Básquetbol",
+    "aceptadas": [
+      "Básquetbol",
+      "Básquet",
+      "Basket",
+      "Baloncesto"
+    ],
+    "distractores": [
+      "Fútbol",
+      "Rugby",
+      "Atletismo"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-006"
+  },
+  {
+    "id": "CG-066",
+    "categoria": "deportes",
+    "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
+    "respuesta": "Sudáfrica",
+    "aceptadas": [
+      "Sudáfrica"
+    ],
+    "distractores": [
+      "Francia",
+      "España",
+      "Chile"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-007"
+  },
+  {
+    "id": "CG-067",
+    "categoria": "deportes",
+    "pregunta": "¿Cuántos jugadores por equipo hay en cancha en un partido de básquetbol?",
+    "respuesta": "Cinco",
+    "aceptadas": [
+      "Cinco",
+      "5"
+    ],
+    "distractores": [
+      "Seis",
+      "Once",
+      "Doce"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-008"
+  },
+  {
+    "id": "CG-068",
+    "categoria": "deportes",
+    "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de verano de 2016?",
+    "respuesta": "Río de Janeiro",
+    "aceptadas": [
+      "Río de Janeiro",
+      "Río"
+    ],
+    "distractores": [
+      "Pekín",
+      "Tokio",
+      "Roma"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-009"
+  },
+  {
+    "id": "CG-069",
+    "categoria": "deportes",
+    "pregunta": "¿Qué torneo de tenis se disputa sobre césped en Londres?",
+    "respuesta": "Wimbledon",
+    "aceptadas": [
+      "Wimbledon"
+    ],
+    "distractores": [
+      "Copa Davis",
+      "Masters de Roma",
+      "Abierto de Australia"
     ],
     "dificultad": 2
   },
   {
-    "id": "dep-059",
+    "id": "CG-070",
     "categoria": "deportes",
-    "pregunta": "¿Qué futbolista francés fue expulsado en la final del Mundial 2006 por darle un cabezazo a Marco Materazzi?",
-    "respuesta": "Zinedine Zidane",
+    "pregunta": "¿Qué selección ganó la Copa Mundial Femenina de fútbol de 2023?",
+    "respuesta": "España",
     "aceptadas": [
-      "Zinedine Zidane",
-      "Zidane",
-      "Zizou"
+      "España"
     ],
     "distractores": [
-      "Thierry Henry",
-      "Patrick Vieira",
-      "Franck Ribéry"
+      "Argentina",
+      "Inglaterra",
+      "Portugal"
+    ],
+    "dificultad": 2,
+    "grupo": "CG-053"
+  },
+  {
+    "id": "CG-071",
+    "categoria": "deportes",
+    "pregunta": "¿Cómo se llama la competencia ciclista por etapas más famosa que termina tradicionalmente en París?",
+    "respuesta": "El Tour de Francia",
+    "aceptadas": [
+      "El Tour de Francia"
+    ],
+    "distractores": [
+      "París-Roubaix",
+      "El Giro de Italia",
+      "La Vuelta a España"
     ],
     "dificultad": 2
   },
   {
-    "id": "dep-060",
+    "id": "CG-072",
     "categoria": "deportes",
-    "pregunta": "¿Qué torneo de golf premia a su ganador con una chaqueta verde?",
-    "respuesta": "Masters de Augusta",
+    "pregunta": "¿Qué país es históricamente conocido por dominar el sumo?",
+    "respuesta": "Japón",
     "aceptadas": [
-      "Masters de Augusta",
-      "Masters",
-      "The Masters",
-      "Augusta"
+      "Japón"
     ],
     "distractores": [
-      "US Open",
-      "Abierto Británico",
-      "PGA Championship"
+      "Chile",
+      "Estados Unidos",
+      "Canadá"
     ],
     "dificultad": 2
   }

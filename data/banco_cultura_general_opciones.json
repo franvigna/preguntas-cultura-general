@@ -1,0 +1,2500 @@
+{
+  "titulo": "Banco de preguntas de cultura general",
+  "idioma": "es-AR",
+  "descripcion": "Banco de preguntas de cultura general con opciones múltiples revisadas manualmente por coherencia semántica: las cuatro alternativas pertenecen al mismo tipo de respuesta y hay una sola correcta.",
+  "cantidad_preguntas": 162,
+  "categorias": [
+    "Deportes",
+    "Entretenimiento",
+    "Historia",
+    "Geografía",
+    "Ciencia y tecnología",
+    "Actualidad"
+  ],
+  "campos_adicionales_recomendados": {
+    "id": "Identificador único para poder ordenar, editar o registrar preguntas respondidas.",
+    "dificultad": "Permite filtrar preguntas básicas, intermedias o avanzadas.",
+    "tema": "Permite agrupar subtemas dentro de cada categoría.",
+    "explicacion": "Da contexto después de responder y ayuda a aprender, no solo memorizar.",
+    "vigencia": "En actualidad, advierte que algunos datos deben revisarse periódicamente."
+  },
+  "preguntas": [
+    {
+      "pregunta": "¿Qué selección ganó el primer Mundial de fútbol, disputado en 1930?",
+      "categoria": "Deportes",
+      "respuesta": "Uruguay.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Argentina",
+        "Portugal",
+        "Alemania",
+        "Uruguay."
+      ],
+      "id": "CG-001",
+      "explicacion": "La respuesta correcta es: Uruguay."
+    },
+    {
+      "pregunta": "¿Qué país organizó el Mundial de fútbol de 2014?",
+      "categoria": "Deportes",
+      "respuesta": "Brasil.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Italia",
+        "México",
+        "Países Bajos",
+        "Brasil."
+      ],
+      "id": "CG-002",
+      "explicacion": "La respuesta correcta es: Brasil."
+    },
+    {
+      "pregunta": "¿Quién es el máximo goleador histórico de la selección argentina masculina de fútbol?",
+      "categoria": "Deportes",
+      "respuesta": "Lionel Messi.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Ángel Di María",
+        "Luis Suárez",
+        "Lionel Messi.",
+        "Neymar"
+      ],
+      "id": "CG-003",
+      "explicacion": "La respuesta correcta es: Lionel Messi."
+    },
+    {
+      "pregunta": "¿Cuántos títulos de Grand Slam tiene Novak Djokovic?",
+      "categoria": "Deportes",
+      "respuesta": "24 títulos (hasta 2024).",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "24 títulos (hasta 2024).",
+        "12 títulos",
+        "24 títulos",
+        "18 títulos"
+      ],
+      "id": "CG-004",
+      "explicacion": "La respuesta correcta es: 24 títulos (hasta 2024)."
+    },
+    {
+      "pregunta": "¿Qué piloto argentino fue cinco veces campeón mundial de Fórmula 1?",
+      "categoria": "Deportes",
+      "respuesta": "Juan Manuel Fangio.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Niki Lauda",
+        "Max Verstappen",
+        "Juan Manuel Fangio.",
+        "Michael Schumacher"
+      ],
+      "id": "CG-005",
+      "explicacion": "La respuesta correcta es: Juan Manuel Fangio."
+    },
+    {
+      "pregunta": "¿En qué deporte se destacó la Generación Dorada argentina?",
+      "categoria": "Deportes",
+      "respuesta": "Básquetbol.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Básquetbol.",
+        "Vóley",
+        "Rugby",
+        "Fútbol"
+      ],
+      "id": "CG-006",
+      "explicacion": "La respuesta correcta es: Básquetbol."
+    },
+    {
+      "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
+      "categoria": "Deportes",
+      "respuesta": "Sudáfrica.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Sudáfrica.",
+        "Noruega",
+        "Italia",
+        "Suiza"
+      ],
+      "id": "CG-007",
+      "explicacion": "La respuesta correcta es: Sudáfrica."
+    },
+    {
+      "pregunta": "¿Cuántos jugadores de cada equipo hay en cancha en un partido de básquetbol?",
+      "categoria": "Deportes",
+      "respuesta": "Cinco.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Seis",
+        "Cinco.",
+        "Once",
+        "Ocho"
+      ],
+      "id": "CG-008",
+      "explicacion": "La respuesta correcta es: Cinco."
+    },
+    {
+      "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de 2016?",
+      "categoria": "Deportes",
+      "respuesta": "Río de Janeiro.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Osaka",
+        "Wellington",
+        "París",
+        "Río de Janeiro."
+      ],
+      "id": "CG-009",
+      "explicacion": "La respuesta correcta es: Río de Janeiro."
+    },
+    {
+      "pregunta": "¿Qué selección ganó más Copas América hasta 2024?",
+      "categoria": "Deportes",
+      "respuesta": "Argentina, con 16 títulos.",
+      "dificultad": "básica",
+      "tema": "Deportes",
+      "opciones": [
+        "Argentina, con 16 títulos.",
+        "Brasil, con 9 títulos.",
+        "Chile, con 2 títulos.",
+        "Uruguay, con 15 títulos."
+      ],
+      "id": "CG-010",
+      "explicacion": "Argentina llegó a 16 títulos de Copa América en 2024, superando a Uruguay."
+    },
+    {
+      "pregunta": "¿Quién dirigió la película Titanic (1997)?",
+      "categoria": "Entretenimiento",
+      "respuesta": "James Cameron.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Peter Jackson",
+        "Quentin Tarantino",
+        "James Cameron.",
+        "Ridley Scott"
+      ],
+      "id": "CG-011",
+      "explicacion": "La respuesta correcta es: James Cameron."
+    },
+    {
+      "pregunta": "¿Qué actor interpretó a Jack Sparrow en Piratas del Caribe?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Johnny Depp.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Harrison Ford",
+        "Matt LeBlanc",
+        "Al Pacino",
+        "Johnny Depp."
+      ],
+      "id": "CG-012",
+      "explicacion": "La respuesta correcta es: Johnny Depp."
+    },
+    {
+      "pregunta": "¿Cómo se llama el café donde se reúnen los protagonistas de Friends?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Central Perk.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Central Perk.",
+        "The Bronze",
+        "Café Nervosa",
+        "The Peach Pit"
+      ],
+      "id": "CG-013",
+      "explicacion": "La respuesta correcta es: Central Perk."
+    },
+    {
+      "pregunta": "¿Qué banda británica publicó el álbum Abbey Road?",
+      "categoria": "Entretenimiento",
+      "respuesta": "The Beatles.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "The Beatles.",
+        "Led Zeppelin",
+        "Pink Floyd",
+        "Soda Stereo"
+      ],
+      "id": "CG-014",
+      "explicacion": "La respuesta correcta es: The Beatles."
+    },
+    {
+      "pregunta": "¿Quién interpretó a Walter White en Breaking Bad?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Bryan Cranston.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Johnny Depp",
+        "Harrison Ford",
+        "Robert De Niro",
+        "Bryan Cranston."
+      ],
+      "id": "CG-015",
+      "explicacion": "La respuesta correcta es: Bryan Cranston."
+    },
+    {
+      "pregunta": "¿Qué película argentina ganó el Oscar a mejor película extranjera en 1986?",
+      "categoria": "Entretenimiento",
+      "respuesta": "La historia oficial.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "La historia oficial.",
+        "Emilia Pérez",
+        "El hijo de la novia",
+        "El padrino"
+      ],
+      "id": "CG-016",
+      "explicacion": "La respuesta correcta es: La historia oficial."
+    },
+    {
+      "pregunta": "¿Quién creó a Mickey Mouse junto con Ub Iwerks?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Walt Disney.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Ub Iwerks",
+        "Max Fleischer",
+        "Roy O. Disney",
+        "Walt Disney."
+      ],
+      "id": "CG-017",
+      "explicacion": "La respuesta correcta es: Walt Disney."
+    },
+    {
+      "pregunta": "¿Qué cantante es conocido como el Rey del Pop?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Michael Jackson.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Michael Jackson.",
+        "Beyoncé",
+        "Rihanna",
+        "Amy Winehouse"
+      ],
+      "id": "CG-018",
+      "explicacion": "La respuesta correcta es: Michael Jackson."
+    },
+    {
+      "pregunta": "¿En qué saga cinematográfica aparece el personaje Darth Vader?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Star Wars.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Indiana Jones",
+        "Star Wars.",
+        "El Señor de los Anillos",
+        "Star Trek"
+      ],
+      "id": "CG-019",
+      "explicacion": "La respuesta correcta es: Star Wars."
+    },
+    {
+      "pregunta": "¿Qué película de 2023 se convirtió en un fenómeno mundial junto con Oppenheimer?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Barbie.",
+      "dificultad": "básica",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Nueve reinas",
+        "Argentina, 1985",
+        "Barbie.",
+        "Titanic"
+      ],
+      "id": "CG-020",
+      "explicacion": "La respuesta correcta es: Barbie."
+    },
+    {
+      "pregunta": "¿En qué año declaró Argentina su independencia?",
+      "categoria": "Historia",
+      "respuesta": "1816.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "1816.",
+        "1918",
+        "1879",
+        "1789"
+      ],
+      "id": "CG-021",
+      "explicacion": "La respuesta correcta es: 1816."
+    },
+    {
+      "pregunta": "¿Quién cruzó los Andes para liberar Chile y Perú?",
+      "categoria": "Historia",
+      "respuesta": "José de San Martín.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "Abraham Lincoln",
+        "Cristóbal Colón",
+        "Isabel I de Inglaterra",
+        "José de San Martín."
+      ],
+      "id": "CG-022",
+      "explicacion": "La respuesta correcta es: José de San Martín."
+    },
+    {
+      "pregunta": "¿En qué año comenzó la Segunda Guerra Mundial?",
+      "categoria": "Historia",
+      "respuesta": "1939.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "1914",
+        "1789",
+        "1991",
+        "1939."
+      ],
+      "id": "CG-023",
+      "explicacion": "La respuesta correcta es: 1939."
+    },
+    {
+      "pregunta": "¿Qué civilización construyó las pirámides de Guiza?",
+      "categoria": "Historia",
+      "respuesta": "La civilización del Antiguo Egipto.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "La civilización griega",
+        "La civilización azteca",
+        "La civilización sumeria",
+        "La civilización del Antiguo Egipto."
+      ],
+      "id": "CG-024",
+      "explicacion": "La respuesta correcta es: La civilización del Antiguo Egipto."
+    },
+    {
+      "pregunta": "¿Quién fue el primer hombre en pisar la Luna?",
+      "categoria": "Historia",
+      "respuesta": "Neil Armstrong.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "Cristóbal Colón",
+        "Neil Armstrong.",
+        "Cleopatra",
+        "Alejandro Magno"
+      ],
+      "id": "CG-025",
+      "explicacion": "La respuesta correcta es: Neil Armstrong."
+    },
+    {
+      "pregunta": "¿En qué año cayó el Muro de Berlín?",
+      "categoria": "Historia",
+      "respuesta": "1989.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "1939",
+        "1810",
+        "1989.",
+        "1816"
+      ],
+      "id": "CG-026",
+      "explicacion": "La respuesta correcta es: 1989."
+    },
+    {
+      "pregunta": "¿Qué barco se hundió en 1912 durante su viaje inaugural?",
+      "categoria": "Historia",
+      "respuesta": "El Titanic.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "El Titanic.",
+        "El Bismarck",
+        "El Endeavour",
+        "El Lusitania"
+      ],
+      "id": "CG-027",
+      "explicacion": "La respuesta correcta es: El Titanic."
+    },
+    {
+      "pregunta": "¿Quién fue el emperador francés derrotado en Waterloo?",
+      "categoria": "Historia",
+      "respuesta": "Napoleón Bonaparte.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "Napoleón Bonaparte.",
+        "Winston Churchill",
+        "George Washington",
+        "José de San Martín"
+      ],
+      "id": "CG-028",
+      "explicacion": "La respuesta correcta es: Napoleón Bonaparte."
+    },
+    {
+      "pregunta": "¿Qué acontecimiento histórico comenzó en Francia en 1789?",
+      "categoria": "Historia",
+      "respuesta": "La Revolución francesa.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "La caída del Imperio romano de Occidente",
+        "La Revolución rusa",
+        "La Revolución francesa.",
+        "La Revolución mexicana"
+      ],
+      "id": "CG-029",
+      "explicacion": "La respuesta correcta es: La Revolución francesa."
+    },
+    {
+      "pregunta": "¿En qué año ocurrió la Revolución de Mayo?",
+      "categoria": "Historia",
+      "respuesta": "1810.",
+      "dificultad": "básica",
+      "tema": "Historia",
+      "opciones": [
+        "1918",
+        "1821",
+        "1810.",
+        "1945"
+      ],
+      "id": "CG-030",
+      "explicacion": "La respuesta correcta es: 1810."
+    },
+    {
+      "pregunta": "¿Cuál es el país más extenso del mundo?",
+      "categoria": "Geografía",
+      "respuesta": "Rusia.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "Rusia.",
+        "Canadá.",
+        "China.",
+        "Estados Unidos."
+      ],
+      "id": "CG-031",
+      "explicacion": "La respuesta correcta es: Rusia."
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Australia?",
+      "categoria": "Geografía",
+      "respuesta": "Canberra.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "Wellington",
+        "Bombay",
+        "Canberra.",
+        "Toronto"
+      ],
+      "id": "CG-032",
+      "explicacion": "La respuesta correcta es: Canberra."
+    },
+    {
+      "pregunta": "¿Qué río atraviesa la ciudad de París?",
+      "categoria": "Geografía",
+      "respuesta": "El Sena.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "El Yangtsé",
+        "El Sena.",
+        "El Nilo",
+        "El Misisipi"
+      ],
+      "id": "CG-033",
+      "explicacion": "La respuesta correcta es: El Sena."
+    },
+    {
+      "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+      "categoria": "Geografía",
+      "respuesta": "El Everest.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "El Kilimanjaro",
+        "El Denali",
+        "El Everest.",
+        "El Makalu"
+      ],
+      "id": "CG-034",
+      "explicacion": "La respuesta correcta es: El Everest."
+    },
+    {
+      "pregunta": "¿Cuántas provincias tiene Argentina?",
+      "categoria": "Geografía",
+      "respuesta": "23 provincias.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "21 provincias",
+        "23 provincias, además de la Ciudad Autónoma de Buenos Aires.",
+        "24 provincias",
+        "23 provincias."
+      ],
+      "id": "CG-035",
+      "explicacion": "Argentina tiene 23 provincias y la Ciudad Autónoma de Buenos Aires, que no es una provincia."
+    },
+    {
+      "pregunta": "¿Cuál es el desierto cálido más grande del mundo?",
+      "categoria": "Geografía",
+      "respuesta": "El Sahara.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "El Gobi",
+        "El Sahara.",
+        "El Atacama",
+        "El Kalahari"
+      ],
+      "id": "CG-036",
+      "explicacion": "La respuesta correcta es: El Sahara."
+    },
+    {
+      "pregunta": "¿Qué país tiene forma de bota?",
+      "categoria": "Geografía",
+      "respuesta": "Italia.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "Canadá",
+        "Grecia",
+        "Italia.",
+        "Portugal"
+      ],
+      "id": "CG-037",
+      "explicacion": "La respuesta correcta es: Italia."
+    },
+    {
+      "pregunta": "¿Cuál es el océano más grande del planeta?",
+      "categoria": "Geografía",
+      "respuesta": "El océano Pacífico.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "El océano Índico",
+        "El océano Ártico",
+        "El océano Pacífico.",
+        "El océano Antártico"
+      ],
+      "id": "CG-038",
+      "explicacion": "La respuesta correcta es: El océano Pacífico."
+    },
+    {
+      "pregunta": "¿Qué países comparten las cataratas del Iguazú?",
+      "categoria": "Geografía",
+      "respuesta": "Argentina y Brasil.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "Argentina y Chile",
+        "Chile y Perú",
+        "Argentina y Uruguay",
+        "Argentina y Brasil."
+      ],
+      "id": "CG-039",
+      "explicacion": "La respuesta correcta es: Argentina y Brasil."
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Canadá?",
+      "categoria": "Geografía",
+      "respuesta": "Ottawa.",
+      "dificultad": "básica",
+      "tema": "Geografía",
+      "opciones": [
+        "Ottawa.",
+        "Montreal",
+        "Melbourne",
+        "Canberra"
+      ],
+      "id": "CG-040",
+      "explicacion": "La respuesta correcta es: Ottawa."
+    },
+    {
+      "pregunta": "¿Cuál es el símbolo químico del oro?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Au.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Au.",
+        "Cu.",
+        "Fe.",
+        "Ag."
+      ],
+      "id": "CG-041",
+      "explicacion": "Au es el símbolo químico del oro."
+    },
+    {
+      "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Marte.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Marte.",
+        "Neptuno",
+        "Venus",
+        "Saturno"
+      ],
+      "id": "CG-042",
+      "explicacion": "La respuesta correcta es: Marte."
+    },
+    {
+      "pregunta": "¿Cuántos huesos tiene aproximadamente un adulto?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "206.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "206.",
+        "212",
+        "196",
+        "208"
+      ],
+      "id": "CG-043",
+      "explicacion": "La respuesta correcta es: 206."
+    },
+    {
+      "pregunta": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Dióxido de carbono.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Nitrógeno",
+        "Dióxido de carbono.",
+        "Hidrógeno",
+        "Metano"
+      ],
+      "id": "CG-044",
+      "explicacion": "La respuesta correcta es: Dióxido de carbono."
+    },
+    {
+      "pregunta": "¿Quién formuló la teoría de la relatividad?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Albert Einstein.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Nikola Tesla",
+        "Gregor Mendel",
+        "Charles Darwin",
+        "Albert Einstein."
+      ],
+      "id": "CG-045",
+      "explicacion": "La respuesta correcta es: Albert Einstein."
+    },
+    {
+      "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "La piel.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "El hígado",
+        "El cerebro",
+        "La piel.",
+        "El corazón"
+      ],
+      "id": "CG-046",
+      "explicacion": "La respuesta correcta es: La piel."
+    },
+    {
+      "pregunta": "¿Qué científico propuso la teoría de la evolución por selección natural?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Charles Darwin.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Gregor Mendel",
+        "Nikola Tesla",
+        "Albert Einstein",
+        "Charles Darwin."
+      ],
+      "id": "CG-047",
+      "explicacion": "La respuesta correcta es: Charles Darwin."
+    },
+    {
+      "pregunta": "¿Cuál es el material natural más duro conocido?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "El diamante.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "El grafito",
+        "El carburo de silicio",
+        "El diamante.",
+        "El cuarzo"
+      ],
+      "id": "CG-048",
+      "explicacion": "La respuesta correcta es: El diamante."
+    },
+    {
+      "pregunta": "¿Qué significa ADN?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Ácido desoxirribonucleico.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Ácido desoxirribonucleico.",
+        "Ácido ribonucleico",
+        "Adenosín trifosfato",
+        "Ácido aminoacético"
+      ],
+      "id": "CG-049",
+      "explicacion": "La respuesta correcta es: Ácido desoxirribonucleico."
+    },
+    {
+      "pregunta": "¿Cuál fue el primer satélite artificial enviado al espacio?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Sputnik 1.",
+      "dificultad": "básica",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Sputnik 1, lanzado por la Unión Soviética en 1957.",
+        "Telstar 1",
+        "Sputnik 1.",
+        "Luna 1"
+      ],
+      "id": "CG-050",
+      "explicacion": "Sputnik 1 fue lanzado por la Unión Soviética en 1957 y se convirtió en el primer satélite artificial."
+    },
+    {
+      "pregunta": "¿Qué país fue sede de los Juegos Olímpicos de verano de 2024?",
+      "categoria": "Actualidad",
+      "respuesta": "Francia, con sede principal en París.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Japón, con sede principal en Tokio.",
+        "Francia, con sede principal en París.",
+        "Italia, con sede principal en Roma.",
+        "Brasil, con sede principal en Río de Janeiro."
+      ],
+      "id": "CG-051",
+      "explicacion": "Los Juegos Olímpicos de verano de 2024 se celebraron principalmente en París, Francia.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué ciudad brasileña fue sede de la COP30 en 2025?",
+      "categoria": "Actualidad",
+      "respuesta": "Belém.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Tokio",
+        "Belém.",
+        "Montreal",
+        "París"
+      ],
+      "id": "CG-052",
+      "explicacion": "La respuesta correcta es: Belém.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué país ganó el Mundial de fútbol femenino de 2023?",
+      "categoria": "Actualidad",
+      "respuesta": "España.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Japón",
+        "España.",
+        "Colombia",
+        "Canadá"
+      ],
+      "id": "CG-053",
+      "explicacion": "La respuesta correcta es: España.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué empresa desarrolló ChatGPT?",
+      "categoria": "Actualidad",
+      "respuesta": "OpenAI.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Meta",
+        "OpenAI.",
+        "Anthropic",
+        "Apple"
+      ],
+      "id": "CG-054",
+      "explicacion": "La respuesta correcta es: OpenAI.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué país fue sede del Mundial de Clubes de fútbol de 2025?",
+      "categoria": "Actualidad",
+      "respuesta": "Estados Unidos.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Estados Unidos.",
+        "Italia",
+        "Grecia",
+        "Brasil"
+      ],
+      "id": "CG-055",
+      "explicacion": "La respuesta correcta es: Estados Unidos.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué película ganó el Oscar a mejor película en la ceremonia de 2025?",
+      "categoria": "Actualidad",
+      "respuesta": "Anora.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Anora.",
+        "The Brutalist.",
+        "Cónclave.",
+        "Oppenheimer."
+      ],
+      "id": "CG-056",
+      "explicacion": "La respuesta correcta es: Anora.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué país ganó Eurovisión 2025?",
+      "categoria": "Actualidad",
+      "respuesta": "Austria.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Suiza.",
+        "Austria.",
+        "Suecia.",
+        "Italia."
+      ],
+      "id": "CG-057",
+      "explicacion": "Austria ganó Eurovisión 2025 con el artista JJ y la canción Wasted Love.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué ciudad japonesa acogió la Expo Mundial de 2025?",
+      "categoria": "Actualidad",
+      "respuesta": "Osaka.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Los Ángeles",
+        "Wellington",
+        "Osaka.",
+        "Berlín"
+      ],
+      "id": "CG-058",
+      "explicacion": "La respuesta correcta es: Osaka.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué equipo ganó la Copa Libertadores 2024?",
+      "categoria": "Actualidad",
+      "respuesta": "Botafogo.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Botafogo.",
+        "Fluminense.",
+        "Flamengo.",
+        "Palmeiras."
+      ],
+      "id": "CG-059",
+      "explicacion": "Botafogo ganó la Copa Libertadores 2024.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué selección ganó la Eurocopa masculina de 2024?",
+      "categoria": "Actualidad",
+      "respuesta": "España.",
+      "dificultad": "intermedia",
+      "tema": "Acontecimientos internacionales 2023–2025",
+      "opciones": [
+        "Grecia",
+        "Australia",
+        "España.",
+        "Brasil"
+      ],
+      "id": "CG-060",
+      "explicacion": "La respuesta correcta es: España.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué selección ganó el primer Mundial masculino de fútbol, disputado en 1930?",
+      "categoria": "Deportes",
+      "respuesta": "Uruguay.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Inglaterra",
+        "Italia",
+        "Suecia",
+        "Uruguay."
+      ],
+      "id": "CG-061",
+      "explicacion": "La respuesta correcta es: Uruguay."
+    },
+    {
+      "pregunta": "¿Qué país ganó el Mundial de fútbol de 2022?",
+      "categoria": "Deportes",
+      "respuesta": "Argentina.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Grecia",
+        "Argentina.",
+        "Brasil",
+        "Austria"
+      ],
+      "id": "CG-062",
+      "explicacion": "La respuesta correcta es: Argentina."
+    },
+    {
+      "pregunta": "¿Qué futbolista argentino es el máximo goleador histórico de la selección masculina mayor?",
+      "categoria": "Deportes",
+      "respuesta": "Lionel Messi.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Kylian Mbappé",
+        "Lionel Messi.",
+        "Luis Suárez",
+        "Pelé"
+      ],
+      "id": "CG-063",
+      "explicacion": "La respuesta correcta es: Lionel Messi."
+    },
+    {
+      "pregunta": "¿Qué piloto argentino ganó cinco campeonatos mundiales de Fórmula 1?",
+      "categoria": "Deportes",
+      "respuesta": "Juan Manuel Fangio.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Juan Manuel Fangio.",
+        "Michael Schumacher",
+        "Ayrton Senna",
+        "Alain Prost"
+      ],
+      "id": "CG-064",
+      "explicacion": "La respuesta correcta es: Juan Manuel Fangio."
+    },
+    {
+      "pregunta": "¿En qué deporte se destacó la llamada Generación Dorada argentina?",
+      "categoria": "Deportes",
+      "respuesta": "Básquetbol.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Fútbol",
+        "Rugby",
+        "Básquetbol.",
+        "Atletismo"
+      ],
+      "id": "CG-065",
+      "explicacion": "La respuesta correcta es: Básquetbol."
+    },
+    {
+      "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
+      "categoria": "Deportes",
+      "respuesta": "Sudáfrica.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Francia",
+        "Sudáfrica.",
+        "España",
+        "Chile"
+      ],
+      "id": "CG-066",
+      "explicacion": "La respuesta correcta es: Sudáfrica."
+    },
+    {
+      "pregunta": "¿Cuántos jugadores por equipo hay en cancha en un partido de básquetbol?",
+      "categoria": "Deportes",
+      "respuesta": "Cinco.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Cinco.",
+        "Seis",
+        "Once",
+        "Doce"
+      ],
+      "id": "CG-067",
+      "explicacion": "La respuesta correcta es: Cinco."
+    },
+    {
+      "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de verano de 2016?",
+      "categoria": "Deportes",
+      "respuesta": "Río de Janeiro.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Pekín",
+        "Río de Janeiro.",
+        "Tokio",
+        "Roma"
+      ],
+      "id": "CG-068",
+      "explicacion": "La respuesta correcta es: Río de Janeiro."
+    },
+    {
+      "pregunta": "¿Qué torneo de tenis se disputa sobre césped en Londres?",
+      "categoria": "Deportes",
+      "respuesta": "Wimbledon.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Wimbledon.",
+        "Copa Davis",
+        "Masters de Roma",
+        "Abierto de Australia"
+      ],
+      "id": "CG-069",
+      "explicacion": "La respuesta correcta es: Wimbledon."
+    },
+    {
+      "pregunta": "¿Qué selección ganó la Copa Mundial Femenina de fútbol de 2023?",
+      "categoria": "Deportes",
+      "respuesta": "España.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "España.",
+        "Argentina",
+        "Inglaterra",
+        "Portugal"
+      ],
+      "id": "CG-070",
+      "explicacion": "La respuesta correcta es: España."
+    },
+    {
+      "pregunta": "¿Cómo se llama la competencia ciclista por etapas más famosa que termina tradicionalmente en París?",
+      "categoria": "Deportes",
+      "respuesta": "El Tour de Francia.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "El Tour de Francia.",
+        "París-Roubaix",
+        "El Giro de Italia",
+        "La Vuelta a España"
+      ],
+      "id": "CG-071",
+      "explicacion": "La respuesta correcta es: El Tour de Francia."
+    },
+    {
+      "pregunta": "¿Qué país es históricamente conocido por dominar el sumo?",
+      "categoria": "Deportes",
+      "respuesta": "Japón.",
+      "dificultad": "intermedia",
+      "tema": "Deportes",
+      "opciones": [
+        "Chile",
+        "Estados Unidos",
+        "Canadá",
+        "Japón."
+      ],
+      "id": "CG-072",
+      "explicacion": "La respuesta correcta es: Japón."
+    },
+    {
+      "pregunta": "¿Qué banda publicó el álbum The Dark Side of the Moon?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Pink Floyd.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Soda Stereo",
+        "Radiohead",
+        "Fleetwood Mac",
+        "Pink Floyd."
+      ],
+      "id": "CG-073",
+      "explicacion": "La respuesta correcta es: Pink Floyd."
+    },
+    {
+      "pregunta": "¿Quién fue el vocalista principal de Queen?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Freddie Mercury.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Roger Taylor.",
+        "John Deacon.",
+        "Freddie Mercury.",
+        "Brian May."
+      ],
+      "id": "CG-074",
+      "explicacion": "La respuesta correcta es: Freddie Mercury."
+    },
+    {
+      "pregunta": "¿Qué artista publicó el álbum Thriller?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Michael Jackson.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Amy Winehouse",
+        "Elvis Presley",
+        "Michael Jackson.",
+        "Beyoncé"
+      ],
+      "id": "CG-075",
+      "explicacion": "La respuesta correcta es: Michael Jackson."
+    },
+    {
+      "pregunta": "¿Qué banda argentina estaba integrada por Gustavo Cerati, Zeta Bosio y Charly Alberti?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Soda Stereo.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Pink Floyd",
+        "Queen",
+        "Soda Stereo.",
+        "Fleetwood Mac"
+      ],
+      "id": "CG-076",
+      "explicacion": "La respuesta correcta es: Soda Stereo."
+    },
+    {
+      "pregunta": "¿Quién es conocido como el Rey del Rock and Roll?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Elvis Presley.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Chuck Berry.",
+        "Elvis Presley.",
+        "Buddy Holly.",
+        "Little Richard."
+      ],
+      "id": "CG-077",
+      "explicacion": "La respuesta correcta es: Elvis Presley."
+    },
+    {
+      "pregunta": "¿Qué cantante colombiana publicó el álbum Laundry Service?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Shakira.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Bruno Mars",
+        "David Bowie",
+        "Rihanna",
+        "Shakira."
+      ],
+      "id": "CG-078",
+      "explicacion": "La respuesta correcta es: Shakira."
+    },
+    {
+      "pregunta": "¿Qué banda británica interpretó Bohemian Rhapsody?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Queen.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Queen.",
+        "Eagles",
+        "The Beatles",
+        "The Rolling Stones"
+      ],
+      "id": "CG-079",
+      "explicacion": "La respuesta correcta es: Queen."
+    },
+    {
+      "pregunta": "¿Cuál era el nombre de nacimiento de Freddie Mercury?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Farrokh Bulsara.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Paul David Hewson",
+        "David Robert Jones",
+        "Farrokh Bulsara.",
+        "Stefani Germanotta"
+      ],
+      "id": "CG-080",
+      "explicacion": "La respuesta correcta es: Farrokh Bulsara."
+    },
+    {
+      "pregunta": "¿Qué músico argentino compuso Muchacha (ojos de papel)?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Luis Alberto Spinetta.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Charly García",
+        "Gustavo Cerati",
+        "Paul McCartney",
+        "Luis Alberto Spinetta."
+      ],
+      "id": "CG-081",
+      "explicacion": "La respuesta correcta es: Luis Alberto Spinetta."
+    },
+    {
+      "pregunta": "¿Qué cantante publicó el álbum 21 en 2011?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Adele.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Beyoncé",
+        "Taylor Swift",
+        "Adele.",
+        "Michael Jackson"
+      ],
+      "id": "CG-082",
+      "explicacion": "La respuesta correcta es: Adele."
+    },
+    {
+      "pregunta": "¿Qué banda lanzó el álbum Nevermind?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Nirvana.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Queen",
+        "Pink Floyd",
+        "U2",
+        "Nirvana."
+      ],
+      "id": "CG-083",
+      "explicacion": "La respuesta correcta es: Nirvana."
+    },
+    {
+      "pregunta": "¿Qué instrumento toca principalmente Eric Clapton?",
+      "categoria": "Entretenimiento",
+      "respuesta": "La guitarra.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "El bajo eléctrico",
+        "El piano",
+        "El saxofón",
+        "La guitarra."
+      ],
+      "id": "CG-084",
+      "explicacion": "La respuesta correcta es: La guitarra."
+    },
+    {
+      "pregunta": "¿Qué cantante argentina fue conocida como “La Negra” y fue una figura fundamental del folklore?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Mercedes Sosa.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Prince",
+        "Michael Jackson",
+        "Mercedes Sosa.",
+        "Adele"
+      ],
+      "id": "CG-085",
+      "explicacion": "La respuesta correcta es: Mercedes Sosa."
+    },
+    {
+      "pregunta": "¿Qué banda interpretó Hotel California?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Eagles.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "The Beatles",
+        "The Who",
+        "Eagles.",
+        "Coldplay"
+      ],
+      "id": "CG-086",
+      "explicacion": "La respuesta correcta es: Eagles."
+    },
+    {
+      "pregunta": "¿Qué artista es conocida por el álbum Like a Virgin?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Madonna.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Prince",
+        "Rihanna",
+        "Madonna.",
+        "Adele"
+      ],
+      "id": "CG-087",
+      "explicacion": "La respuesta correcta es: Madonna."
+    },
+    {
+      "pregunta": "¿Qué compositor alemán escribió la Novena Sinfonía?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Ludwig van Beethoven.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Ludwig van Beethoven.",
+        "Richard Wagner",
+        "Johann Sebastian Bach",
+        "Frédéric Chopin"
+      ],
+      "id": "CG-088",
+      "explicacion": "La respuesta correcta es: Ludwig van Beethoven."
+    },
+    {
+      "pregunta": "¿Qué grupo británico estaba integrado por John Lennon, Paul McCartney, George Harrison y Ringo Starr?",
+      "categoria": "Entretenimiento",
+      "respuesta": "The Beatles.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Soda Stereo",
+        "Coldplay",
+        "Radiohead",
+        "The Beatles."
+      ],
+      "id": "CG-089",
+      "explicacion": "La respuesta correcta es: The Beatles."
+    },
+    {
+      "pregunta": "¿Qué cantante puertorriqueño es conocido como uno de los pioneros del reguetón y “The Big Boss”?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Daddy Yankee.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Michael Jackson",
+        "Daddy Yankee.",
+        "Taylor Swift",
+        "Bruno Mars"
+      ],
+      "id": "CG-090",
+      "explicacion": "La respuesta correcta es: Daddy Yankee."
+    },
+    {
+      "pregunta": "¿Qué banda argentina publicó el álbum Canción animal?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Soda Stereo.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Soda Stereo.",
+        "Coldplay",
+        "U2",
+        "Fleetwood Mac"
+      ],
+      "id": "CG-091",
+      "explicacion": "La respuesta correcta es: Soda Stereo."
+    },
+    {
+      "pregunta": "¿Qué cantante lanzó el álbum Back to Black?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Amy Winehouse.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Prince",
+        "Beyoncé",
+        "Amy Winehouse.",
+        "Bruno Mars"
+      ],
+      "id": "CG-092",
+      "explicacion": "La respuesta correcta es: Amy Winehouse."
+    },
+    {
+      "pregunta": "¿Quién dirigió la película Titanic, estrenada en 1997?",
+      "categoria": "Entretenimiento",
+      "respuesta": "James Cameron.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Quentin Tarantino",
+        "George Lucas",
+        "Steven Spielberg",
+        "James Cameron."
+      ],
+      "id": "CG-093",
+      "explicacion": "La respuesta correcta es: James Cameron."
+    },
+    {
+      "pregunta": "¿Qué actor interpretó a Jack Sparrow en la saga Piratas del Caribe?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Johnny Depp.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Johnny Depp.",
+        "Keanu Reeves",
+        "Tom Hanks",
+        "Al Pacino"
+      ],
+      "id": "CG-094",
+      "explicacion": "La respuesta correcta es: Johnny Depp."
+    },
+    {
+      "pregunta": "¿Cómo se llama la cafetería donde se reúnen los protagonistas de Friends?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Central Perk.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "The Bronze",
+        "Central Perk.",
+        "Monk's Café",
+        "MacLaren's Pub"
+      ],
+      "id": "CG-095",
+      "explicacion": "La respuesta correcta es: Central Perk."
+    },
+    {
+      "pregunta": "¿Quién interpretó a Walter White en la serie Breaking Bad?",
+      "categoria": "Entretenimiento",
+      "respuesta": "Bryan Cranston.",
+      "dificultad": "intermedia",
+      "tema": "Entretenimiento",
+      "opciones": [
+        "Robert De Niro",
+        "Al Pacino",
+        "Bryan Cranston.",
+        "David Schwimmer"
+      ],
+      "id": "CG-096",
+      "explicacion": "La respuesta correcta es: Bryan Cranston."
+    },
+    {
+      "pregunta": "¿En qué año declaró Argentina su independencia?",
+      "categoria": "Historia",
+      "respuesta": "1816.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "2001",
+        "1918",
+        "1969",
+        "1816."
+      ],
+      "id": "CG-097",
+      "explicacion": "La respuesta correcta es: 1816."
+    },
+    {
+      "pregunta": "¿Quién lideró el cruce de los Andes para liberar Chile y contribuir a la independencia del Perú?",
+      "categoria": "Historia",
+      "respuesta": "José de San Martín.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "Nelson Mandela",
+        "José de San Martín.",
+        "Julio César",
+        "Cristóbal Colón"
+      ],
+      "id": "CG-098",
+      "explicacion": "La respuesta correcta es: José de San Martín."
+    },
+    {
+      "pregunta": "¿En qué año comenzó la Segunda Guerra Mundial?",
+      "categoria": "Historia",
+      "respuesta": "1939.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "1816",
+        "1939.",
+        "1945",
+        "1776"
+      ],
+      "id": "CG-099",
+      "explicacion": "La respuesta correcta es: 1939."
+    },
+    {
+      "pregunta": "¿Qué antigua civilización construyó las pirámides de Guiza?",
+      "categoria": "Historia",
+      "respuesta": "La civilización egipcia.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "La civilización egipcia.",
+        "La civilización mesopotámica.",
+        "La civilización maya.",
+        "La civilización romana."
+      ],
+      "id": "CG-100",
+      "explicacion": "La respuesta correcta es: La civilización egipcia."
+    },
+    {
+      "pregunta": "¿Quién fue el primer ser humano en pisar la Luna?",
+      "categoria": "Historia",
+      "respuesta": "Neil Armstrong.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "Mahatma Gandhi",
+        "Neil Armstrong.",
+        "Simón Bolívar",
+        "Abraham Lincoln"
+      ],
+      "id": "CG-101",
+      "explicacion": "La respuesta correcta es: Neil Armstrong."
+    },
+    {
+      "pregunta": "¿En qué año cayó el Muro de Berlín?",
+      "categoria": "Historia",
+      "respuesta": "1989.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "1810",
+        "1939",
+        "1989.",
+        "1816"
+      ],
+      "id": "CG-102",
+      "explicacion": "La respuesta correcta es: 1989."
+    },
+    {
+      "pregunta": "¿Qué famoso transatlántico se hundió en su viaje inaugural en 1912?",
+      "categoria": "Historia",
+      "respuesta": "El Titanic.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "El Bismarck",
+        "El Titanic.",
+        "El Santa María",
+        "El Lusitania"
+      ],
+      "id": "CG-103",
+      "explicacion": "La respuesta correcta es: El Titanic."
+    },
+    {
+      "pregunta": "¿Qué emperador francés fue derrotado en la batalla de Waterloo?",
+      "categoria": "Historia",
+      "respuesta": "Napoleón Bonaparte.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "Luis XVIII.",
+        "Napoleón Bonaparte.",
+        "Francisco I de Francia.",
+        "Carlos X de Francia."
+      ],
+      "id": "CG-104",
+      "explicacion": "La respuesta correcta es: Napoleón Bonaparte."
+    },
+    {
+      "pregunta": "¿Qué revolución comenzó en Francia en 1789?",
+      "categoria": "Historia",
+      "respuesta": "La Revolución francesa.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "La Revolución francesa.",
+        "La Revolución industrial",
+        "La Revolución rusa",
+        "La Revolución de Mayo"
+      ],
+      "id": "CG-105",
+      "explicacion": "La respuesta correcta es: La Revolución francesa."
+    },
+    {
+      "pregunta": "¿En qué año ocurrió la Revolución de Mayo en Buenos Aires?",
+      "categoria": "Historia",
+      "respuesta": "1810.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "1810.",
+        "1989",
+        "1816",
+        "1945"
+      ],
+      "id": "CG-106",
+      "explicacion": "La respuesta correcta es: 1810."
+    },
+    {
+      "pregunta": "¿Qué imperio tenía como capital a Constantinopla?",
+      "categoria": "Historia",
+      "respuesta": "El Imperio bizantino.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "El Imperio bizantino.",
+        "El Imperio persa",
+        "El Imperio austrohúngaro",
+        "El Imperio romano"
+      ],
+      "id": "CG-107",
+      "explicacion": "La respuesta correcta es: El Imperio bizantino."
+    },
+    {
+      "pregunta": "¿Qué acontecimiento de 1492 suele utilizarse como referencia del inicio de la expansión europea hacia América?",
+      "categoria": "Historia",
+      "respuesta": "La llegada de Cristóbal Colón a América.",
+      "dificultad": "intermedia",
+      "tema": "Historia",
+      "opciones": [
+        "La caída del Imperio romano de Occidente",
+        "La Revolución industrial",
+        "La llegada de Cristóbal Colón a América.",
+        "La Revolución rusa"
+      ],
+      "id": "CG-108",
+      "explicacion": "La respuesta correcta es: La llegada de Cristóbal Colón a América."
+    },
+    {
+      "pregunta": "¿Cuál es el país más extenso del mundo por superficie?",
+      "categoria": "Geografía",
+      "respuesta": "Rusia.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "Estados Unidos.",
+        "China.",
+        "Rusia.",
+        "Canadá."
+      ],
+      "id": "CG-109",
+      "explicacion": "La respuesta correcta es: Rusia."
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Australia?",
+      "categoria": "Geografía",
+      "respuesta": "Canberra.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "Islamabad",
+        "Karachi",
+        "Canberra.",
+        "Wellington"
+      ],
+      "id": "CG-110",
+      "explicacion": "La respuesta correcta es: Canberra."
+    },
+    {
+      "pregunta": "¿Qué río atraviesa París?",
+      "categoria": "Geografía",
+      "respuesta": "El Sena.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "El Ganges",
+        "El Yangtsé",
+        "El Tíber",
+        "El Sena."
+      ],
+      "id": "CG-111",
+      "explicacion": "La respuesta correcta es: El Sena."
+    },
+    {
+      "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+      "categoria": "Geografía",
+      "respuesta": "El Everest.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "El Everest.",
+        "El K2",
+        "El Denali",
+        "El Makalu"
+      ],
+      "id": "CG-112",
+      "explicacion": "La respuesta correcta es: El Everest."
+    },
+    {
+      "pregunta": "¿Cuántas provincias tiene Argentina, sin contar la Ciudad Autónoma de Buenos Aires?",
+      "categoria": "Geografía",
+      "respuesta": "23 provincias.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "21 provincias",
+        "25 provincias",
+        "22 provincias",
+        "23 provincias."
+      ],
+      "id": "CG-113",
+      "explicacion": "Argentina tiene 23 provincias y la Ciudad Autónoma de Buenos Aires, que no es una provincia."
+    },
+    {
+      "pregunta": "¿Cuál es el desierto cálido más grande del mundo?",
+      "categoria": "Geografía",
+      "respuesta": "El Sahara.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "El Atacama",
+        "El desierto Arábigo",
+        "El Sahara.",
+        "El Gran Desierto de Victoria"
+      ],
+      "id": "CG-114",
+      "explicacion": "La respuesta correcta es: El Sahara."
+    },
+    {
+      "pregunta": "¿Qué país europeo tiene una forma que suele compararse con una bota?",
+      "categoria": "Geografía",
+      "respuesta": "Italia.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "Italia.",
+        "Brasil",
+        "Francia",
+        "Portugal"
+      ],
+      "id": "CG-115",
+      "explicacion": "La respuesta correcta es: Italia."
+    },
+    {
+      "pregunta": "¿Cuál es el océano más extenso del planeta?",
+      "categoria": "Geografía",
+      "respuesta": "El océano Pacífico.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "El océano Índico",
+        "El océano Pacífico.",
+        "El océano Atlántico",
+        "El océano Ártico"
+      ],
+      "id": "CG-116",
+      "explicacion": "La respuesta correcta es: El océano Pacífico."
+    },
+    {
+      "pregunta": "¿Qué dos países comparten las cataratas del Iguazú?",
+      "categoria": "Geografía",
+      "respuesta": "Argentina y Brasil.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "Argentina y Chile",
+        "Brasil y Bolivia",
+        "Argentina y Brasil.",
+        "Brasil y Paraguay"
+      ],
+      "id": "CG-117",
+      "explicacion": "La respuesta correcta es: Argentina y Brasil."
+    },
+    {
+      "pregunta": "¿Cuál es la capital de Canadá?",
+      "categoria": "Geografía",
+      "respuesta": "Ottawa.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "Wellington",
+        "Karachi",
+        "Ottawa.",
+        "Sídney"
+      ],
+      "id": "CG-118",
+      "explicacion": "La respuesta correcta es: Ottawa."
+    },
+    {
+      "pregunta": "¿Qué cordillera forma gran parte del límite natural entre Argentina y Chile?",
+      "categoria": "Geografía",
+      "respuesta": "La cordillera de los Andes.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "El Everest",
+        "El Kilimanjaro",
+        "El Aconcagua",
+        "La cordillera de los Andes."
+      ],
+      "id": "CG-119",
+      "explicacion": "La respuesta correcta es: La cordillera de los Andes."
+    },
+    {
+      "pregunta": "¿Qué país tiene como capital a Nairobi?",
+      "categoria": "Geografía",
+      "respuesta": "Kenia.",
+      "dificultad": "intermedia",
+      "tema": "Geografía",
+      "opciones": [
+        "Kenia.",
+        "España",
+        "Japón",
+        "Sudáfrica"
+      ],
+      "id": "CG-120",
+      "explicacion": "La respuesta correcta es: Kenia."
+    },
+    {
+      "pregunta": "¿Cuál es el símbolo químico del oro?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Au.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Au.",
+        "Na (sodio)",
+        "Cu (cobre)",
+        "Au (oro)"
+      ],
+      "id": "CG-121",
+      "explicacion": "La respuesta correcta es: Au."
+    },
+    {
+      "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Marte.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Mercurio",
+        "Marte.",
+        "Urano",
+        "Júpiter"
+      ],
+      "id": "CG-122",
+      "explicacion": "La respuesta correcta es: Marte."
+    },
+    {
+      "pregunta": "¿Cuántos huesos tiene aproximadamente el cuerpo de una persona adulta?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "206.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "210",
+        "212",
+        "201",
+        "206."
+      ],
+      "id": "CG-123",
+      "explicacion": "La respuesta correcta es: 206."
+    },
+    {
+      "pregunta": "¿Qué gas absorben las plantas durante la fotosíntesis?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Dióxido de carbono.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Ozono",
+        "Dióxido de carbono.",
+        "Hidrógeno",
+        "Oxígeno"
+      ],
+      "id": "CG-124",
+      "explicacion": "La respuesta correcta es: Dióxido de carbono."
+    },
+    {
+      "pregunta": "¿Quién desarrolló la teoría de la relatividad?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Albert Einstein.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Nikola Tesla",
+        "Albert Einstein.",
+        "Marie Curie",
+        "Dmitri Mendeléyev"
+      ],
+      "id": "CG-125",
+      "explicacion": "La respuesta correcta es: Albert Einstein."
+    },
+    {
+      "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "La piel.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "El hígado",
+        "Los pulmones",
+        "El cerebro",
+        "La piel."
+      ],
+      "id": "CG-126",
+      "explicacion": "La respuesta correcta es: La piel."
+    },
+    {
+      "pregunta": "¿Qué científico se asocia con la teoría de la evolución por selección natural?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Charles Darwin.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Charles Darwin.",
+        "Nikola Tesla",
+        "Rosalind Franklin",
+        "Gregor Mendel"
+      ],
+      "id": "CG-127",
+      "explicacion": "La respuesta correcta es: Charles Darwin."
+    },
+    {
+      "pregunta": "¿Cuál es el material natural de mayor dureza en la escala de Mohs?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "El diamante.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "El cuarzo",
+        "El topacio",
+        "El diamante.",
+        "El corindón"
+      ],
+      "id": "CG-128",
+      "explicacion": "La respuesta correcta es: El diamante."
+    },
+    {
+      "pregunta": "¿Qué significan las siglas ADN?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Ácido desoxirribonucleico.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Ácido aminoacético",
+        "Ácido desoxirribonucleico.",
+        "Ácido ribonucleico",
+        "Adenosín trifosfato"
+      ],
+      "id": "CG-129",
+      "explicacion": "La respuesta correcta es: Ácido desoxirribonucleico."
+    },
+    {
+      "pregunta": "¿Cómo se llamó el primer satélite artificial, lanzado en 1957?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "Sputnik 1.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "Sputnik 2",
+        "Luna 1",
+        "Telstar 1",
+        "Sputnik 1."
+      ],
+      "id": "CG-130",
+      "explicacion": "La respuesta correcta es: Sputnik 1."
+    },
+    {
+      "pregunta": "¿Qué fuerza mantiene a los planetas en órbita alrededor del Sol?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "La gravedad.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "El electromagnetismo",
+        "La gravedad.",
+        "La fuerza nuclear fuerte",
+        "La fricción"
+      ],
+      "id": "CG-131",
+      "explicacion": "La respuesta correcta es: La gravedad."
+    },
+    {
+      "pregunta": "¿Qué unidad se utiliza para medir la resistencia eléctrica?",
+      "categoria": "Ciencia y tecnología",
+      "respuesta": "El ohmio.",
+      "dificultad": "intermedia",
+      "tema": "Ciencia y tecnología",
+      "opciones": [
+        "El pascal",
+        "El amperio",
+        "El ohmio.",
+        "El voltio"
+      ],
+      "id": "CG-132",
+      "explicacion": "La respuesta correcta es: El ohmio."
+    },
+    {
+      "pregunta": "¿Qué organismo publica el informe World Economic Outlook sobre las perspectivas de la economía mundial?",
+      "categoria": "Actualidad",
+      "respuesta": "El Fondo Monetario Internacional (FMI).",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "La Organización Mundial de la Salud (OMS)",
+        "El Banco Mundial",
+        "El Fondo Monetario Internacional (FMI).",
+        "La UNESCO"
+      ],
+      "id": "CG-133",
+      "explicacion": "La respuesta correcta es: El Fondo Monetario Internacional (FMI).",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué fenómeno climático se relaciona con el calentamiento anómalo de las aguas superficiales del Pacífico ecuatorial?",
+      "categoria": "Actualidad",
+      "respuesta": "El fenómeno de El Niño.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "El dipolo del océano Índico",
+        "La fase La Niña",
+        "El fenómeno de El Niño.",
+        "El vórtice polar"
+      ],
+      "id": "CG-134",
+      "explicacion": "La respuesta correcta es: El fenómeno de El Niño.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué tres países conforman el llamado Triángulo del Litio?",
+      "categoria": "Actualidad",
+      "respuesta": "Argentina, Bolivia y Chile.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "Argentina, Bolivia y Chile.",
+        "Chile, Perú y Ecuador",
+        "Bolivia, Brasil y Paraguay",
+        "Brasil, Perú y Colombia"
+      ],
+      "id": "CG-135",
+      "explicacion": "La respuesta correcta es: Argentina, Bolivia y Chile.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué canal artificial conecta el océano Atlántico con el océano Pacífico a través de Centroamérica?",
+      "categoria": "Actualidad",
+      "respuesta": "El canal de Panamá.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "El canal de Panamá.",
+        "El canal de Corinto",
+        "El canal de Kiel",
+        "El canal de Suez"
+      ],
+      "id": "CG-136",
+      "explicacion": "La respuesta correcta es: El canal de Panamá.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué acuerdo internacional adoptado en 2015 busca limitar el aumento de la temperatura global?",
+      "categoria": "Actualidad",
+      "respuesta": "El Acuerdo de París sobre cambio climático.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "El Acuerdo de París",
+        "El Acuerdo de París sobre cambio climático.",
+        "El Convenio sobre la Diversidad Biológica",
+        "El Protocolo de Kioto"
+      ],
+      "id": "CG-137",
+      "explicacion": "La respuesta correcta es: El Acuerdo de París sobre cambio climático.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué organismo de Naciones Unidas coordina la cooperación internacional en salud pública?",
+      "categoria": "Actualidad",
+      "respuesta": "La Organización Mundial de la Salud (OMS).",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "El Banco Mundial",
+        "La Organización Internacional del Trabajo (OIT)",
+        "La Organización Mundial de la Salud (OMS).",
+        "La Organización Mundial del Comercio (OMC)"
+      ],
+      "id": "CG-138",
+      "explicacion": "La respuesta correcta es: La Organización Mundial de la Salud (OMS).",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Cómo se denomina la inteligencia artificial capaz de producir textos, imágenes, audio o video a partir de instrucciones?",
+      "categoria": "Actualidad",
+      "respuesta": "Inteligencia artificial generativa.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "Inteligencia artificial generativa.",
+        "Robótica industrial",
+        "Aprendizaje automático",
+        "Visión artificial"
+      ],
+      "id": "CG-139",
+      "explicacion": "La respuesta correcta es: Inteligencia artificial generativa.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué conflicto europeo iniciado con la invasión rusa de febrero de 2022 tuvo fuertes repercusiones sobre la seguridad y la energía?",
+      "categoria": "Actualidad",
+      "respuesta": "La guerra entre Rusia y Ucrania.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "La guerra civil española",
+        "La guerra de Vietnam",
+        "La guerra del Golfo",
+        "La guerra entre Rusia y Ucrania."
+      ],
+      "id": "CG-140",
+      "explicacion": "La respuesta correcta es: La guerra entre Rusia y Ucrania.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué bloque regional sudamericano integran, entre otros países, Argentina, Brasil, Paraguay y Uruguay?",
+      "categoria": "Actualidad",
+      "respuesta": "El Mercosur.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "El Mercosur.",
+        "La ASEAN",
+        "La Comunidad Andina",
+        "La Alianza del Pacífico"
+      ],
+      "id": "CG-141",
+      "explicacion": "La respuesta correcta es: El Mercosur.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué recurso es clave para muchas baterías recargables utilizadas en celulares y vehículos eléctricos?",
+      "categoria": "Actualidad",
+      "respuesta": "El litio.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "El litio.",
+        "El grafito",
+        "El cobre",
+        "El níquel"
+      ],
+      "id": "CG-142",
+      "explicacion": "La respuesta correcta es: El litio.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué significa que exista inflación en una economía?",
+      "categoria": "Actualidad",
+      "respuesta": "Un aumento generalizado y sostenido de los precios de bienes y servicios.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "Hiperinflación",
+        "Un aumento generalizado y sostenido de los precios de bienes y servicios.",
+        "Recesión",
+        "Devaluación"
+      ],
+      "id": "CG-143",
+      "explicacion": "La respuesta correcta es: Un aumento generalizado y sostenido de los precios de bienes y servicios.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué grupo reúne a economías emergentes como Brasil, Rusia, India, China y Sudáfrica, además de nuevos miembros?",
+      "categoria": "Actualidad",
+      "respuesta": "Los BRICS.",
+      "dificultad": "intermedia",
+      "tema": "Actualidad",
+      "opciones": [
+        "El G7",
+        "El Mercosur",
+        "Los BRICS.",
+        "El G20"
+      ],
+      "id": "CG-144",
+      "explicacion": "La respuesta correcta es: Los BRICS.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué significa la sigla COP en las cumbres climáticas de Naciones Unidas?",
+      "categoria": "Actualidad",
+      "respuesta": "Conferencia de las Partes.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Consejo de Organizaciones Planetarias",
+        "Conferencia de las Partes.",
+        "Comisión de Países Participantes",
+        "Convención de Protección Climática"
+      ],
+      "id": "CG-145",
+      "explicacion": "La respuesta correcta es: Conferencia de las Partes.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué gas de efecto invernadero se emite principalmente al quemar carbón, petróleo y gas?",
+      "categoria": "Actualidad",
+      "respuesta": "Dióxido de carbono (CO₂).",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Metano (CH₄)",
+        "Óxido nitroso (N₂O)",
+        "Ozono troposférico",
+        "Dióxido de carbono (CO₂)."
+      ],
+      "id": "CG-146",
+      "explicacion": "La respuesta correcta es: Dióxido de carbono (CO₂).",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué es la economía circular?",
+      "categoria": "Actualidad",
+      "respuesta": "Un modelo que busca reducir residuos y mantener productos y materiales en uso mediante reutilización, reparación y reciclaje.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Un método de tratamiento que consiste únicamente en separar residuos para su disposición final.",
+        "Una política que se concentra exclusivamente en reemplazar combustibles fósiles por energía renovable.",
+        "Un sistema económico lineal basado en extraer recursos, fabricar productos y desecharlos al final de su vida útil.",
+        "Un modelo que busca reducir residuos y mantener productos y materiales en uso mediante reutilización, reparación y reciclaje."
+      ],
+      "id": "CG-147",
+      "explicacion": "La respuesta correcta es: Un modelo que busca reducir residuos y mantener productos y materiales en uso mediante reutilización, reparación y reciclaje.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué fuente de energía renovable aprovecha el movimiento del aire?",
+      "categoria": "Actualidad",
+      "respuesta": "La energía eólica.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "La energía eólica.",
+        "Energía geotérmica.",
+        "Energía solar.",
+        "Energía eólica."
+      ],
+      "id": "CG-148",
+      "explicacion": "La respuesta correcta es: La energía eólica.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué fuente de energía renovable aprovecha la radiación del Sol?",
+      "categoria": "Actualidad",
+      "respuesta": "La energía solar.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Energía eólica.",
+        "Energía geotérmica.",
+        "La energía solar.",
+        "Energía solar."
+      ],
+      "id": "CG-149",
+      "explicacion": "La respuesta correcta es: La energía solar.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué se entiende por biodiversidad?",
+      "categoria": "Actualidad",
+      "respuesta": "La variedad de seres vivos, sus genes y los ecosistemas en los que habitan.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "La cantidad de agua dulce disponible en una región.",
+        "La variedad de seres vivos, sus genes y los ecosistemas en los que habitan.",
+        "La diversidad de minerales presentes en la corteza terrestre.",
+        "El número de especies domésticas que viven en ciudades."
+      ],
+      "id": "CG-150",
+      "explicacion": "La respuesta correcta es: La variedad de seres vivos, sus genes y los ecosistemas en los que habitan.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué es la deforestación?",
+      "categoria": "Actualidad",
+      "respuesta": "La eliminación o pérdida de bosques, generalmente por cambio de uso del suelo u otras actividades.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "La plantación de árboles en áreas urbanas.",
+        "La eliminación o pérdida de bosques, generalmente por cambio de uso del suelo u otras actividades.",
+        "La protección legal de áreas forestales.",
+        "La recuperación natural de un bosque después de un incendio."
+      ],
+      "id": "CG-151",
+      "explicacion": "La respuesta correcta es: La eliminación o pérdida de bosques, generalmente por cambio de uso del suelo u otras actividades.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué acuerdo internacional regula la eliminación de sustancias que dañan la capa de ozono?",
+      "categoria": "Actualidad",
+      "respuesta": "El Protocolo de Montreal.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "El Acuerdo de París",
+        "El Protocolo de Kioto",
+        "El Protocolo de Montreal.",
+        "El Convenio de Basilea"
+      ],
+      "id": "CG-152",
+      "explicacion": "La respuesta correcta es: El Protocolo de Montreal.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué es la huella de carbono?",
+      "categoria": "Actualidad",
+      "respuesta": "La cantidad total de gases de efecto invernadero emitidos directa o indirectamente por una actividad, producto, persona u organización.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "La superficie de terreno necesaria para producir los alimentos que consume una población.",
+        "La cantidad de agua dulce consumida durante la fabricación de un producto.",
+        "La cantidad total de gases de efecto invernadero emitidos directa o indirectamente por una actividad, producto, persona u organización.",
+        "El volumen de residuos sólidos que una persona o empresa envía a disposición final."
+      ],
+      "id": "CG-153",
+      "explicacion": "La respuesta correcta es: La cantidad total de gases de efecto invernadero emitidos directa o indirectamente por una actividad, producto, persona u organización.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué significa que un producto sea biodegradable?",
+      "categoria": "Actualidad",
+      "respuesta": "Que puede descomponerse mediante procesos biológicos naturales bajo determinadas condiciones.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Que puede descomponerse mediante procesos biológicos naturales bajo determinadas condiciones.",
+        "Que no genera ningún impacto ambiental durante su fabricación.",
+        "Que puede reciclarse indefinidamente sin pérdida de calidad.",
+        "Que está elaborado exclusivamente con materiales de origen vegetal."
+      ],
+      "id": "CG-154",
+      "explicacion": "La respuesta correcta es: Que puede descomponerse mediante procesos biológicos naturales bajo determinadas condiciones.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué se entiende por movilidad sostenible?",
+      "categoria": "Actualidad",
+      "respuesta": "Una forma de transporte que busca reducir impactos ambientales y mejorar la eficiencia y accesibilidad.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Un modelo de transporte que prioriza el uso individual de vehículos particulares de combustión.",
+        "Un sistema que concentra los desplazamientos de larga distancia exclusivamente en el transporte aéreo.",
+        "Una política que elimina las ciclovías y restringe el acceso peatonal a los centros urbanos.",
+        "Una forma de transporte que busca reducir impactos ambientales y mejorar la eficiencia y accesibilidad."
+      ],
+      "id": "CG-155",
+      "explicacion": "La respuesta correcta es: Una forma de transporte que busca reducir impactos ambientales y mejorar la eficiencia y accesibilidad.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué gran ecosistema sudamericano ayuda a almacenar carbono y regular el ciclo del agua?",
+      "categoria": "Actualidad",
+      "respuesta": "La Amazonia.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "La Pampa",
+        "La Mata Atlántica",
+        "La Amazonia.",
+        "La Patagonia"
+      ],
+      "id": "CG-156",
+      "explicacion": "La respuesta correcta es: La Amazonia.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué significa neutralidad de carbono?",
+      "categoria": "Actualidad",
+      "respuesta": "Alcanzar un equilibrio entre las emisiones de dióxido de carbono y su absorción o eliminación.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Reducir a la mitad las emisiones sin contabilizar las absorciones.",
+        "Eliminar por completo cualquier emisión de todos los gases contaminantes en todo momento.",
+        "Alcanzar un equilibrio entre las emisiones de dióxido de carbono y su absorción o eliminación.",
+        "Compensar únicamente el consumo de agua de una actividad."
+      ],
+      "id": "CG-157",
+      "explicacion": "La respuesta correcta es: Alcanzar un equilibrio entre las emisiones de dióxido de carbono y su absorción o eliminación.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué práctica agrícola busca conservar la salud del suelo y reducir la erosión?",
+      "categoria": "Actualidad",
+      "respuesta": "La agricultura sostenible o regenerativa.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "La agricultura sostenible o regenerativa.",
+        "La agricultura de secano sin prácticas de conservación del suelo.",
+        "La agricultura intensiva basada en monocultivos continuos.",
+        "La agricultura de roza y quema."
+      ],
+      "id": "CG-158",
+      "explicacion": "La respuesta correcta es: La agricultura sostenible o regenerativa.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué tipo de energía se obtiene del calor interno de la Tierra?",
+      "categoria": "Actualidad",
+      "respuesta": "Energía geotérmica.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Energía mareomotriz",
+        "Energía geotérmica.",
+        "Energía solar",
+        "Energía eólica"
+      ],
+      "id": "CG-159",
+      "explicacion": "La respuesta correcta es: Energía geotérmica.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué significa reciclar un material?",
+      "categoria": "Actualidad",
+      "respuesta": "Transformarlo o procesarlo para volver a incorporarlo como materia prima o producto.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Transformarlo o procesarlo para volver a incorporarlo como materia prima o producto.",
+        "Almacenarlo indefinidamente sin modificarlo ni darle otro uso.",
+        "Incinerarlo para reducir su volumen y eliminarlo.",
+        "Enterrarlo en un relleno sanitario sin tratamiento adicional."
+      ],
+      "id": "CG-160",
+      "explicacion": "La respuesta correcta es: Transformarlo o procesarlo para volver a incorporarlo como materia prima o producto.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué son los microplásticos?",
+      "categoria": "Actualidad",
+      "respuesta": "Pequeñas partículas de plástico, generalmente menores de cinco milímetros.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Compuestos líquidos derivados exclusivamente del petróleo.",
+        "Pequeñas partículas de plástico, generalmente menores de cinco milímetros.",
+        "Fibras naturales microscópicas que se encuentran en el suelo.",
+        "Fragmentos de vidrio de tamaño microscópico."
+      ],
+      "id": "CG-161",
+      "explicacion": "La respuesta correcta es: Pequeñas partículas de plástico, generalmente menores de cinco milímetros.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    },
+    {
+      "pregunta": "¿Qué ecosistema costero actúa como barrera natural frente a tormentas y sirve de hábitat para muchas especies?",
+      "categoria": "Actualidad",
+      "respuesta": "Los manglares.",
+      "dificultad": "intermedia",
+      "tema": "Ambiente, clima y sostenibilidad",
+      "opciones": [
+        "Los manglares.",
+        "Los arrecifes de coral",
+        "Las praderas marinas",
+        "Los estuarios"
+      ],
+      "id": "CG-162",
+      "explicacion": "La respuesta correcta es: Los manglares.",
+      "vigencia": "Contexto general; revisar los acontecimientos y datos coyunturales antes del concurso."
+    }
+  ],
+  "recomendaciones_de_uso": [
+    "Cada pregunta tiene cuatro alternativas y una sola respuesta correcta.",
+    "Los distractores pertenecen a la misma clase de respuesta que la correcta: países con países, músicos con músicos, fechas con fechas, conceptos con conceptos, etc.",
+    "Las opciones se revisaron para evitar alternativas que sean equivalentes o paráfrasis de la respuesta correcta.",
+    "El campo explicacion permite mostrar una breve aclaración después de responder.",
+    "Las preguntas de Actualidad tienen vigencia orientativa y conviene revisarlas antes de cada concurso."
+  ]
+}

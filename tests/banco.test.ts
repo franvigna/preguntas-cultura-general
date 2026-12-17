@@ -19,4 +19,27 @@ describe('banco de preguntas vs. corrector', () => {
     const pasan = PREGUNTAS.flatMap((p) => p.distractores.filter((d) => esCorrecta(d, p)).map((d) => `${p.id}: "${d}"`));
     expect(pasan).toEqual([]);
   });
+
+  it('las categorias son las del banco original, tal cual', () => {
+    expect(CATEGORIAS.map((c) => c.nombre)).toEqual([
+      'Deportes', 'Entretenimiento', 'Historia', 'Geografía', 'Ciencia y tecnología', 'Actualidad',
+    ]);
+  });
+
+  it('ninguna opcion termina en punto (delataria la correcta)', () => {
+    const conPunto = PREGUNTAS.flatMap((p) => [p.respuesta, ...p.distractores].filter((o) => o.endsWith('.')).map((o) => `${p.id}: "${o}"`));
+    expect(conPunto).toEqual([]);
+  });
+
+  it('cada grupo de mismo hecho tiene al menos dos preguntas', () => {
+    const cuenta = new Map<string, number>();
+    for (const p of PREGUNTAS) if (p.grupo) cuenta.set(p.grupo, (cuenta.get(p.grupo) ?? 0) + 1);
+    expect([...cuenta].filter(([, n]) => n < 2)).toEqual([]);
+  });
+
+  it('la partida de 20 tiene preguntas para escribir en todas las categorias', () => {
+    for (const c of CATEGORIAS) {
+      expect(PREGUNTAS.filter((p) => p.categoria === c.id && !p.soloOpciones).length).toBeGreaterThanOrEqual(20);
+    }
+  });
 });

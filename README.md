@@ -16,7 +16,7 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
 
   Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo.
 - **Reiniciar ranking**: solo para los administradores configurados en el panel del web part (campo *Administradores del ranking*).
-- **480 preguntas** en 8 categorías: Historia, Geografía, Ciencia y Naturaleza, Arte y Literatura, Deportes, Entretenimiento, Argentina y Latam, Tecnología. Al practicar se priorizan las preguntas que todavía no viste.
+- **162 preguntas** en 6 categorías: Deportes, Entretenimiento, Historia, Geografía, Ciencia y tecnología, Actualidad. Salen de `data/banco_cultura_general_opciones.json`. Al practicar se priorizan las preguntas que todavía no viste.
 
 ## Reglas del concurso (referencia)
 
@@ -69,21 +69,23 @@ Al terminar una partida, la app busca la fila de la persona (o la crea), suma el
 
 ## Agregar o corregir preguntas
 
-1. Editá `content/preguntas/<categoria>.json`. Formato:
+1. Editá `data/banco_cultura_general_opciones.json` (la fuente) y corré `node scripts/importar-banco.mjs`. El script reescribe `content/` y aplica los ajustes de `AJUSTES` (variantes aceptadas al escribir, preguntas solo con opciones, distractores corregidos) y de `MISMO_HECHO` (preguntas repetidas que no salen juntas en una partida). Formato resultante:
    ```json
-   { "id": "his-061", "categoria": "historia", "pregunta": "¿...?", "respuesta": "Respuesta",
-     "aceptadas": ["Respuesta", "variante"], "distractores": ["mal 1", "mal 2", "mal 3"], "dificultad": 2 }
+   { "id": "CG-001", "categoria": "deportes", "pregunta": "¿...?", "respuesta": "Respuesta",
+     "aceptadas": ["Respuesta", "variante"], "distractores": ["mal 1", "mal 2", "mal 3"], "dificultad": 1,
+     "grupo": "CG-001", "soloOpciones": false }
    ```
 2. `npm run content:check`: valida ids únicos, 3 distractores distintos, que no haya duplicados, etc.
 3. `npm run content:build`: regenera `src/content/banco.generado.ts`, que es lo que se empaqueta. `npm start` y `npm run build` lo corren solos.
 
-Reglas del contenido: respuestas cortas (1 a 4 palabras), sin datos que cambien con el tiempo, y en `aceptadas` todas las variantes válidas. Los años no pueden tener un distractor a un dígito de distancia.
+Reglas del contenido: en `aceptadas`, todas las variantes válidas para escribir. Las preguntas con `soloOpciones` (definiciones largas) salen solo en supervivencia, que siempre es con opciones.
 
 ## Estructura
 
 ```
-content/                      banco de preguntas (fuente de verdad)
-scripts/                      content-check y content-build
+data/                         banco original (fuente de verdad)
+content/                      banco importado, validado por content-check
+scripts/                      importar-banco, content-check y content-build
 src/core/ui/css/              limpieza de la página de SharePoint (solo en modo lectura)
 src/domain/                   lógica pura y testeada: corrección, partida, puntaje, ranking, ruleta
 src/infra/                    lista de SharePoint (PnPjs), memoria y localStorage

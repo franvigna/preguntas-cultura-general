@@ -97,6 +97,9 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
     return i >= 0 ? i + 1 : null;
   };
 
+  // La partida de 20 permite escribir: las definiciones largas quedan solo para supervivencia.
+  const preguntasEscribibles = React.useMemo(() => preguntas.filter((p) => !p.soloOpciones), [preguntas]);
+
   let contenido: JSX.Element;
   if (pantalla.tipo === 'juego') {
     contenido = (
@@ -104,7 +107,7 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
         key={pantalla.clave}
         modo={pantalla.modo}
         categorias={categorias}
-        preguntas={preguntas}
+        preguntas={pantalla.modo === 'Partida20' ? preguntasEscribibles : preguntas}
         vistas={leerVistas(usuario.login)}
         alTerminar={terminar}
         alSalir={() => setPantalla({ tipo: 'inicio' })}
