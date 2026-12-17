@@ -1093,6 +1093,55 @@
   margin-top: 32px;
 }
 
+/* administración (solo administradores) */
+.trivia .adminBar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.trivia .adminOk {
+  font-size: 13px;
+  color: var(--g800);
+}
+.trivia .adminBox {
+  margin-top: 16px;
+  padding: 20px;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--soft);
+}
+.trivia .adminTitle {
+  font-size: 16px;
+  font-weight: 700;
+}
+.trivia .adminText {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--muted-strong);
+}
+.trivia .adminError {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--coral-ink);
+}
+.trivia .adminActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.trivia .btnDanger {
+  background: var(--coral-bg);
+  border-color: var(--coral-line);
+  color: var(--coral-ink);
+}
+.trivia .btnDanger:hover:not(:disabled) {
+  background: var(--coral-soft);
+}
+
 /* 9 · estados */
 .trivia .skeleton {
   display: block;

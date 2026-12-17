@@ -4,9 +4,11 @@ import '@pnp/sp/lists';
 import type { IList } from '@pnp/sp/lists';
 import '@pnp/sp/items';
 import '@pnp/sp/fields';
+import '@pnp/sp/batching';
 import { DateTimeFieldFormatType } from '@pnp/sp/fields';
 import type { WebPartContext } from '@microsoft/sp-webpart-base';
 import { actualizarRegistro, type Actualizacion, type Jugador } from '../domain/registro';
+import { reiniciarRegistro, type AlcanceReinicio } from '../domain/reinicio';
 import type { RegistroJugador, ResultadoPartida } from '../domain/types';
 import type { RankingRepositorio } from './ranking-repo';
 
@@ -107,5 +109,22 @@ export class RankingSharePoint implements RankingRepositorio {
     if (fila) await this.lista.items.getById(fila.Id).update(registroAFila(act.registro));
     else await this.lista.items.add(registroAFila(act.registro));
     return act;
+  }
+
+  /** Borra o pone en cero las filas según el alcance, en lotes de 100 operaciones. */
+  public async reiniciar(alcance: AlcanceReinicio): Promise<void> {
+    const filas = (await this.lista.items.select(...CAMPOS).top(5000)()) as FilaLista[];
+    for (let i = 0; i < filas.length; i += 100) {
+      const [lote, ejecutar] = this.sp.batched();
+      const listaLote = lote.web.lists.getByTitle(this.nombreLista);
+      const pendientes: Promise<unknown>[] = [];
+      for (const f of filas.slice(i, i + 100)) {
+        const nuevo = reiniciarRegistro(filaARegistro(f), alcance);
+        const item = listaLote.items.getById(f.Id);
+        pendientes.push(nuevo ? item.update(registroAFila(nuevo)) : item.delete());
+      }
+      await ejecutar();
+      await Promise.all(pendientes);
+    }
   }
 }

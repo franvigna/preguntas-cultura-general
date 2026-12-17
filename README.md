@@ -15,6 +15,7 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
   - **Top 20 preguntas**: el mayor puntaje en una partida de 20 (máximo 60).
 
   Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo.
+- **Reiniciar ranking**: solo para los administradores configurados en el panel del web part (campo *Administradores del ranking*).
 - **480 preguntas** en 8 categorías: Historia, Geografía, Ciencia y Naturaleza, Arte y Literatura, Deportes, Entretenimiento, Argentina y Latam, Tecnología. Al practicar se priorizan las preguntas que todavía no viste.
 
 ## Reglas del concurso (referencia)

@@ -91,3 +91,10 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - Con 10 preguntas, alguien que sabe el 75% le gana a alguien que sabe el 60% solo el 77% de las veces. Con 20, el 85%. Pasar a 25 suma poco (87%) y alarga la partida.
 - **Mejores puntajes viejos:** los registros de partidas de 10 (máximo 30) no son comparables con los de 20 (máximo 60). Si hay puntajes de prueba en `TriviaRanking`, conviene borrar esas filas, o poner `MejorPuntaje` e `IntentosPartida` en 0.
 - Sigue abierto: el ranking toma el mejor resultado de intentos ilimitados, lo que premia a quien juega más veces. Alternativa propuesta: porcentaje de aciertos acumulado, con un mínimo de respuestas.
+
+## Botón "Reiniciar ranking" (v1.0.0.8)
+
+- Solo lo ven los usuarios cargados en **Administradores del ranking**, en el panel de propiedades del web part. Son emails separados por coma; vacío significa que no lo ve nadie.
+- **Por qué no está el email en el código:** el repositorio de GitHub es público. El email queda guardado en la configuración de la página de SharePoint, no en GitHub.
+- Opciones: reiniciar el Top 20 preguntas, el Top supervivencia o todo. Cuando una fila queda sin datos de ningún modo, se borra.
+- El botón está oculto en la interfaz, pero lo que habilita de verdad el reinicio son los permisos de la lista. Hay que poder editar y borrar todas las filas de `TriviaRanking`, y eso lo tiene el propietario del sitio.

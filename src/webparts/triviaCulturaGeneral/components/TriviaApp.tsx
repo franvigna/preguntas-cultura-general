@@ -5,6 +5,7 @@ import { rankingPuntaje, rankingSupervivencia } from '../../../domain/ranking';
 import { actualizarRegistro, type Actualizacion, type Jugador } from '../../../domain/registro';
 import type { Categoria, ModoJuego, Pregunta, RegistroJugador, RespuestaRegistrada, ResultadoPartida } from '../../../domain/types';
 import { agregarVistas, leerVistas, reiniciarVistas } from '../../../infra/almacen-local';
+import type { AlcanceReinicio } from '../../../domain/reinicio';
 import type { RankingRepositorio } from '../../../infra/ranking-repo';
 import { Inicio } from './Inicio';
 import { Juego } from './Juego';
@@ -18,6 +19,8 @@ export interface TriviaAppProps {
   preguntas: readonly Pregunta[];
   /** Mensaje si no se puede guardar en SharePoint. */
   aviso?: string;
+  /** Muestra el botón para reiniciar el ranking (solo administradores configurados). */
+  esAdmin?: boolean;
 }
 
 type Pantalla =
@@ -33,7 +36,7 @@ function conRegistro(registros: readonly RegistroJugador[], r: RegistroJugador):
 }
 
 export default function TriviaApp(props: TriviaAppProps): JSX.Element {
-  const { repo, usuario, categorias, preguntas, aviso } = props;
+  const { repo, usuario, categorias, preguntas, aviso, esAdmin } = props;
   const [pantalla, setPantalla] = React.useState<Pantalla>({ tipo: 'inicio' });
   const [registros, setRegistros] = React.useState<RegistroJugador[]>([]);
   const [cargando, setCargando] = React.useState(true);
@@ -83,6 +86,11 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
       .catch(() => setGuardado('error'));
   };
 
+  const reiniciar = async (alcance: AlcanceReinicio): Promise<void> => {
+    await repo.reiniciar(alcance);
+    await cargar();
+  };
+
   const posicion = (modo: ModoJuego): number | null => {
     const filas = modo === 'Supervivencia' ? rankingSupervivencia(registros) : rankingPuntaje(registros);
     const i = filas.findIndex((f) => mismo(f.login, usuario.login));
@@ -124,6 +132,7 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
         error={error}
         totalPreguntas={preguntas.length}
         alJugar={jugar}
+        alReiniciar={esAdmin ? reiniciar : undefined}
         alRecargar={() => {
           cargar().catch(() => undefined);
         }}

@@ -1,6 +1,7 @@
 import * as React from 'react';
 import { rankingPuntaje, rankingSupervivencia, type FilaRanking } from '../../../domain/ranking';
 import { PREGUNTAS_POR_PARTIDA, PUNTAJE_MAXIMO } from '../../../domain/puntaje';
+import type { AlcanceReinicio } from '../../../domain/reinicio';
 import type { ModoJuego, RegistroJugador } from '../../../domain/types';
 import { Icono } from './Iconos';
 import styles from './Trivia.module.scss';
@@ -13,6 +14,8 @@ export interface InicioProps {
   totalPreguntas: number;
   alJugar(modo: ModoJuego): void;
   alRecargar(): void;
+  /** Solo llega para administradores: sin esto no se muestra el botón de reinicio. */
+  alReiniciar?: (alcance: AlcanceReinicio) => Promise<void>;
 }
 
 type Pestania = 'puntaje' | 'supervivencia';
@@ -94,6 +97,69 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; columna: str
   );
 }
 
+type EstadoReinicio = { fase: 'cerrado' } | { fase: 'eligiendo' } | { fase: 'trabajando' } | { fase: 'listo'; texto: string } | { fase: 'error'; texto: string };
+
+const NOMBRE_ALCANCE: Record<AlcanceReinicio, string> = {
+  partida: `el Top ${PREGUNTAS_POR_PARTIDA} preguntas`,
+  supervivencia: 'el Top supervivencia',
+  todo: 'todo el ranking',
+};
+
+/** Panel de administración: reinicia mejores marcas e intentos. Solo se monta para administradores. */
+function ReiniciarRanking(props: { alReiniciar: (alcance: AlcanceReinicio) => Promise<void> }): JSX.Element {
+  const [estado, setEstado] = React.useState<EstadoReinicio>({ fase: 'cerrado' });
+  const ejecutar = (alcance: AlcanceReinicio): void => {
+    setEstado({ fase: 'trabajando' });
+    props
+      .alReiniciar(alcance)
+      .then(() => setEstado({ fase: 'listo', texto: `Listo: se reinició ${NOMBRE_ALCANCE[alcance]}.` }))
+      .catch((e: unknown) =>
+        setEstado({ fase: 'error', texto: `No se pudo reiniciar (${e instanceof Error ? e.message : String(e)}).` }),
+      );
+  };
+
+  if (estado.fase === 'cerrado' || estado.fase === 'listo') {
+    return (
+      <div className={styles.adminBar}>
+        {estado.fase === 'listo' ? <span className={styles.adminOk}>{estado.texto}</span> : null}
+        <button type="button" className={`${styles.linkButton} ${styles.linkButtonMuted}`} onClick={() => setEstado({ fase: 'eligiendo' })}>
+          <Icono nombre="refrescar" tam="sm" />
+          Reiniciar ranking
+        </button>
+      </div>
+    );
+  }
+
+  const trabajando = estado.fase === 'trabajando';
+  return (
+    <div className={styles.adminBox} role="group" aria-label="Reiniciar ranking">
+      <p className={styles.adminTitle}>¿Qué querés reiniciar?</p>
+      <p className={styles.adminText}>Se borran las mejores marcas y los intentos de todas las personas. No se puede deshacer.</p>
+      {estado.fase === 'error' ? <p className={styles.adminError}>{estado.texto}</p> : null}
+      <div className={styles.adminActions}>
+        <button type="button" className={`${styles.btn} ${styles.btnSecondary}`} disabled={trabajando} onClick={() => ejecutar('partida')}>
+          Reiniciar Top {PREGUNTAS_POR_PARTIDA} preguntas
+        </button>
+        <button type="button" className={`${styles.btn} ${styles.btnSecondary}`} disabled={trabajando} onClick={() => ejecutar('supervivencia')}>
+          Reiniciar Top supervivencia
+        </button>
+        <button type="button" className={`${styles.btn} ${styles.btnDanger}`} disabled={trabajando} onClick={() => ejecutar('todo')}>
+          Reiniciar todo
+        </button>
+        <button type="button" className={`${styles.btn} ${styles.btnGhost}`} disabled={trabajando} onClick={() => setEstado({ fase: 'cerrado' })}>
+          Cancelar
+        </button>
+      </div>
+      {trabajando ? (
+        <p className={styles.saveStatus}>
+          <span className={styles.spinner} aria-hidden="true" />
+          Reiniciando…
+        </p>
+      ) : null}
+    </div>
+  );
+}
+
 function Esqueleto(): JSX.Element {
   const filas = [0, 1, 2, 3, 4];
   return (
@@ -120,7 +186,7 @@ function Esqueleto(): JSX.Element {
 }
 
 export function Inicio(props: InicioProps): JSX.Element {
-  const { usuario, registros, cargando, error, totalPreguntas, alJugar, alRecargar } = props;
+  const { usuario, registros, cargando, error, totalPreguntas, alJugar, alRecargar, alReiniciar } = props;
   const [pestania, setPestania] = React.useState<Pestania>('supervivencia');
   const filasPuntaje = React.useMemo(() => rankingPuntaje(registros), [registros]);
   const filasSup = React.useMemo(() => rankingSupervivencia(registros), [registros]);
@@ -200,6 +266,7 @@ export function Inicio(props: InicioProps): JSX.Element {
           <TablaRanking filas={filasPuntaje} login={usuario.login} columna="Puntaje" maximo={PUNTAJE_MAXIMO} />
         )}
       </section>
+      {alReiniciar ? <ReiniciarRanking alReiniciar={alReiniciar} /> : null}
       <p className={styles.footnote}>{totalPreguntas} preguntas en el banco · Podés jugar todas las veces que quieras.</p>
     </div>
   );

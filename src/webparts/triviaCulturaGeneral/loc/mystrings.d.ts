@@ -3,6 +3,8 @@ declare interface ITriviaCulturaGeneralWebPartStrings {
   GrupoDatos: string;
   CampoNombreLista: string;
   AvisoSinLista: string;
+  CampoAdministradores: string;
+  AyudaAdministradores: string;
 }
 
 declare module 'TriviaCulturaGeneralWebPartStrings' {

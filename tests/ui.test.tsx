@@ -20,8 +20,8 @@ afterEach(() => {
 
 const usuario = { login: 'ana@circo.com', nombre: 'Ana' };
 
-function montar(repo = new RankingEnMemoria()) {
-  render(<TriviaApp repo={repo} usuario={usuario} categorias={CATEGORIAS} preguntas={PREGUNTAS} />);
+function montar(repo = new RankingEnMemoria(), esAdmin = false) {
+  render(<TriviaApp repo={repo} usuario={usuario} categorias={CATEGORIAS} preguntas={PREGUNTAS} esAdmin={esAdmin} />);
   return repo;
 }
 
@@ -33,6 +33,26 @@ async function girarHastaPregunta() {
   fireEvent.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
   await screen.findByRole('button', { name: /Escribir respuesta/ }, { timeout: 4000 });
 }
+
+describe('reiniciar ranking', () => {
+  it('sin permiso de administrador no aparece el botón', async () => {
+    montar();
+    await screen.findByRole('button', { name: /Modo supervivencia/ });
+    expect(screen.queryByRole('button', { name: /Reiniciar ranking/ })).toBeNull();
+  });
+
+  it('el administrador reinicia todo y el ranking queda vacío', async () => {
+    const repo = new RankingEnMemoria();
+    await repo.registrarResultado({ login: 'beto', nombre: 'Beto' }, { modo: 'Supervivencia', puntaje: 4, racha: 4, fecha: '2026-12-16T10:00:00Z' });
+    montar(repo, true);
+    expect(within(await screen.findByRole('table')).getByText('Beto')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: /Reiniciar ranking/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Reiniciar todo' }));
+    await screen.findByText(/se reinició todo el ranking/);
+    expect(await repo.listar()).toEqual([]);
+    expect(screen.queryByRole('table')).toBeNull();
+  });
+});
 
 describe('flujo completo de la UI', () => {
   it('supervivencia: va directo a las opciones y una mal termina la partida', async () => {

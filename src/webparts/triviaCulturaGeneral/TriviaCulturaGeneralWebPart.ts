@@ -6,6 +6,7 @@ import { BaseClientSideWebPart } from '@microsoft/sp-webpart-base';
 
 import * as strings from 'TriviaCulturaGeneralWebPartStrings';
 import { CATEGORIAS, PREGUNTAS } from '../../content/banco.generado';
+import { esAdministrador } from '../../domain/reinicio';
 import { RankingEnMemoria, type RankingRepositorio } from '../../infra/ranking-repo';
 import { LISTA_RANKING, RankingSharePoint } from '../../infra/ranking-sharepoint';
 import TriviaApp, { type TriviaAppProps } from './components/TriviaApp';
@@ -13,6 +14,11 @@ import TriviaApp, { type TriviaAppProps } from './components/TriviaApp';
 export interface ITriviaCulturaGeneralWebPartProps {
   /** Lista con una fila por persona (mejor puntaje y mejor racha). */
   listaRanking: string;
+  /**
+   * Emails de quienes pueden reiniciar el ranking. Se configura en el panel del web part y queda
+   * guardado en la página: no va en el código porque el repositorio es público.
+   */
+  administradores?: string;
 }
 
 export default class TriviaCulturaGeneralWebPart extends BaseClientSideWebPart<ITriviaCulturaGeneralWebPartProps> {
@@ -53,6 +59,7 @@ export default class TriviaCulturaGeneralWebPart extends BaseClientSideWebPart<I
       categorias: CATEGORIAS,
       preguntas: PREGUNTAS,
       aviso: this._aviso,
+      esAdmin: esAdministrador([user.email, user.loginName], this.properties.administradores),
     };
     if (!this._root) this._root = createRoot(this.domElement);
     this._root.render(React.createElement(TriviaApp, props));
@@ -79,7 +86,14 @@ export default class TriviaCulturaGeneralWebPart extends BaseClientSideWebPart<I
           groups: [
             {
               groupName: strings.GrupoDatos,
-              groupFields: [PropertyPaneTextField('listaRanking', { label: strings.CampoNombreLista })],
+              groupFields: [
+                PropertyPaneTextField('listaRanking', { label: strings.CampoNombreLista }),
+                PropertyPaneTextField('administradores', {
+                  label: strings.CampoAdministradores,
+                  description: strings.AyudaAdministradores,
+                  multiline: true,
+                }),
+              ],
             },
           ],
         },
