@@ -58,6 +58,62 @@ function Agua(): JSX.Element {
   );
 }
 
+/** Gotas que saltan desde el ícono cuando se pierde en el Modo Pileta. */
+const GOTAS = [
+  { x: -64, y: -46, d: 0 },
+  { x: -38, y: -70, d: 40 },
+  { x: -12, y: -82, d: 0 },
+  { x: 14, y: -78, d: 60 },
+  { x: 40, y: -66, d: 20 },
+  { x: 66, y: -44, d: 70 },
+  { x: -80, y: -14, d: 90 },
+  { x: 82, y: -12, d: 50 },
+];
+
+function Salpicadura(): JSX.Element {
+  return (
+    <span className={styles.splash} aria-hidden="true">
+      <span className={styles.splashRing} />
+      {GOTAS.map((g, i) => (
+        <span
+          key={i}
+          className={styles.drop}
+          style={{ '--dx': `${g.x}px`, '--dy': `${g.y}px`, animationDelay: `${g.d}ms` } as React.CSSProperties}
+        />
+      ))}
+    </span>
+  );
+}
+
+/** Estrellitas que saltan desde el ícono cuando se acierta en la Partida de 20. */
+const BRILLOS = [
+  { x: -70, y: -40, s: 14, d: 0 },
+  { x: -42, y: -74, s: 10, d: 50 },
+  { x: -10, y: -88, s: 16, d: 20 },
+  { x: 24, y: -78, s: 11, d: 80 },
+  { x: 56, y: -52, s: 15, d: 30 },
+  { x: 82, y: -18, s: 10, d: 100 },
+  { x: -86, y: -8, s: 11, d: 70 },
+  { x: 10, y: -50, s: 8, d: 120 },
+];
+
+function Brillitos(): JSX.Element {
+  return (
+    <span className={styles.sparkles} aria-hidden="true">
+      {BRILLOS.map((b, i) => (
+        <svg
+          key={i}
+          className={styles.sparkle}
+          viewBox="0 0 24 24"
+          style={{ '--dx': `${b.x}px`, '--dy': `${b.y}px`, width: b.s, height: b.s, animationDelay: `${b.d}ms` } as React.CSSProperties}
+        >
+          <path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z" fill={i % 2 ? '#F4C430' : '#A8CF45'} />
+        </svg>
+      ))}
+    </span>
+  );
+}
+
 export function Juego(props: JuegoProps): JSX.Element {
   const { modo, categorias, preguntas, vistas, alTerminar, alSalir } = props;
   const sup = modo === 'Supervivencia';
@@ -70,6 +126,8 @@ export function Juego(props: JuegoProps): JSX.Element {
   const refCancelar = React.useRef<HTMLButtonElement>(null);
   const [rot, setRot] = React.useState(0);
   const [giro, setGiro] = React.useState<PlanGiro | null>(null);
+  /** Entre que frena la ruleta y aparece la pregunta (650 ms): no se puede volver a girar. */
+  const [mostrandoPregunta, setMostrandoPregunta] = React.useState(false);
   const [ganador, setGanador] = React.useState<number | null>(null);
   const [pregunta, setPregunta] = React.useState<Pregunta | null>(null);
   const [opciones, setOpciones] = React.useState<string[]>([]);
@@ -88,11 +146,11 @@ export function Juego(props: JuegoProps): JSX.Element {
   const categoria = pregunta ? categorias.find((c) => c.id === pregunta.categoria) : undefined;
 
   const girar = React.useCallback((): void => {
-    if (giro || disponibles.size === 0) return;
+    if (giro || mostrandoPregunta || disponibles.size === 0) return;
     const indice = elegir(Array.from(disponibles), rng);
     setGanador(null);
     setGiro(planificarGiro(indice, categorias.length, rot, prefiereMenosMovimiento(), rng));
-  }, [giro, disponibles, categorias.length, rot]);
+  }, [giro, mostrandoPregunta, disponibles, categorias.length, rot]);
 
   const finGiro = React.useCallback(
     (rotFinal: number): void => {
@@ -101,8 +159,10 @@ export function Juego(props: JuegoProps): JSX.Element {
       setRot(rotFinal);
       setGiro(null);
       setGanador(indice);
+      setMostrandoPregunta(true);
       const p = elegirPregunta(ids[indice], preguntas, estado.usadas, vistas, rng);
       window.setTimeout(() => {
+        setMostrandoPregunta(false);
         setPregunta(p);
         setTexto('');
         if (sup && p) {
@@ -240,7 +300,7 @@ export function Juego(props: JuegoProps): JSX.Element {
           rot={rot}
           giro={giro}
           ganador={ganador}
-          girando={giro !== null}
+          girando={giro !== null || mostrandoPregunta}
           alGirar={girar}
           alTerminar={finGiro}
         />
@@ -369,6 +429,8 @@ export function Juego(props: JuegoProps): JSX.Element {
           <div className={styles.feedbackHead}>
             <span className={`${styles.feedbackIcon} ${feedback.correcta ? styles.feedbackIconOk : styles.feedbackIconBad}`}>
               <Icono nombre={feedback.correcta ? 'check' : sup ? 'olas' : 'cruz'} tam="lg" />
+              {feedback.correcta && !sup ? <Brillitos /> : null}
+              {!feedback.correcta && sup ? <Salpicadura /> : null}
             </span>
             <p className={`${styles.feedbackTitle} ${feedback.correcta ? styles.feedbackTitleOk : styles.feedbackTitleBad}`}>
               {feedback.correcta

@@ -1,0 +1,815 @@
+[
+  {
+    "id": "IAS-001",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué porcentaje de los sitios medidos en el mundo es menos limpio que circostudio.io, según Website Carbon Calculator?",
+    "respuesta": "95%",
+    "aceptadas": [
+      "95%"
+    ],
+    "distractores": [
+      "50%",
+      "75%",
+      "99%"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-002",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántos gramos de CO2 por visita mide la Website Carbon Calculator para circostudio.io?",
+    "respuesta": "0,05",
+    "aceptadas": [
+      "0,05",
+      "0,05 g",
+      "0,05 gramos"
+    ],
+    "distractores": [
+      "0,5",
+      "3,16",
+      "5"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-003",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántos gramos de CO2 por visita emitía el sitio anterior de la empresa (circostudio.com)?",
+    "respuesta": "3,16",
+    "aceptadas": [
+      "3,16",
+      "3,16 g",
+      "3,16 gramos"
+    ],
+    "distractores": [
+      "0,32",
+      "1,16",
+      "6,3"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-004",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántas veces menos CO2 por visita emite el sitio actual respecto del anterior?",
+    "respuesta": "63",
+    "aceptadas": [
+      "63",
+      "63 veces"
+    ],
+    "distractores": [
+      "6",
+      "20",
+      "120"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-005",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿En qué año se construyó el sitio anterior de la empresa, sin ningún criterio de sustentabilidad digital?",
+    "respuesta": "2017",
+    "aceptadas": [
+      "2017"
+    ],
+    "distractores": [
+      "2014",
+      "2019",
+      "2021"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-006",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántos años pasó la empresa sin medir la huella digital de su sitio, según el ensayo del Laboratorio?",
+    "respuesta": "Ocho",
+    "aceptadas": [
+      "Ocho",
+      "8"
+    ],
+    "distractores": [
+      "Tres",
+      "Cinco",
+      "Doce"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-007",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "El sitio anterior era más contaminante que qué porcentaje de los sitios medidos globalmente?",
+    "respuesta": "94%",
+    "aceptadas": [
+      "94%"
+    ],
+    "distractores": [
+      "25%",
+      "50%",
+      "10%"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-008",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué modelo de cálculo usa el informe técnico para estimar la huella de carbono del sitio?",
+    "respuesta": "Sustainable Web Design",
+    "aceptadas": [
+      "Sustainable Web Design",
+      "SWD",
+      "Sustainable Web Design v4"
+    ],
+    "distractores": [
+      "Greenhouse Gas Protocol",
+      "Software Carbon Intensity",
+      "Análisis de Ciclo de Vida"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-009",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué organización verifica si un hosting funciona con energía renovable?",
+    "respuesta": "The Green Web Foundation",
+    "aceptadas": [
+      "The Green Web Foundation",
+      "Green Web Foundation"
+    ],
+    "distractores": [
+      "Wholegrain Digital",
+      "HTTP Archive",
+      "FinOps Foundation"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-010",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué empresa creó la Website Carbon Calculator, la herramienta con la que se midió el sitio?",
+    "respuesta": "Wholegrain Digital",
+    "aceptadas": [
+      "Wholegrain Digital"
+    ],
+    "distractores": [
+      "The Green Web Foundation",
+      "HTTP Archive",
+      "FinOps Foundation"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-011",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué intensidad de la red eléctrica global (en gCO2e por kWh) usa el modelo del informe, según la IEA 2023?",
+    "respuesta": "442",
+    "aceptadas": [
+      "442"
+    ],
+    "distractores": [
+      "350",
+      "520",
+      "250"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-012",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántos kWh por GB transferido asume el modelo Sustainable Web Design v4?",
+    "respuesta": "0,494",
+    "aceptadas": [
+      "0,494"
+    ],
+    "distractores": [
+      "0,05",
+      "1,2",
+      "4,94"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-013",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué porcentaje de los bytes de la web promedio suelen ser imágenes, según el informe?",
+    "respuesta": "Entre 60 y 80%",
+    "aceptadas": [
+      "Entre 60 y 80%",
+      "60 a 80%"
+    ],
+    "distractores": [
+      "Entre 10 y 20%",
+      "Entre 30 y 40%",
+      "Más del 95%"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-014",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuánto pesa una página web mediana según HTTP Archive 2024, que el informe usa de comparación?",
+    "respuesta": "2,4 MB",
+    "aceptadas": [
+      "2,4 MB",
+      "2,4 megas"
+    ],
+    "distractores": [
+      "240 KB",
+      "8 MB",
+      "12 MB"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-015",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿En qué formato sirve el sitio sus tipografías para que pesen lo menos posible?",
+    "respuesta": "WOFF2",
+    "aceptadas": [
+      "WOFF2"
+    ],
+    "distractores": [
+      "TTF",
+      "OTF",
+      "EOT"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-016",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué tipo de herramientas evita deliberadamente el sitio de la empresa para mantenerse liviano?",
+    "respuesta": "Librerías y frameworks de JavaScript",
+    "aceptadas": [
+      "Librerías y frameworks de JavaScript",
+      "React",
+      "Frameworks de JavaScript",
+      "Librerías de JavaScript",
+      "JavaScript"
+    ],
+    "distractores": [
+      "Animaciones con CSS",
+      "HTML semántico",
+      "Tipografías web"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-017",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué porcentaje de las visitas supone el modelo del informe que son de visitantes nuevos?",
+    "respuesta": "75%",
+    "aceptadas": [
+      "75%"
+    ],
+    "distractores": [
+      "50%",
+      "90%",
+      "25%"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-018",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuál es el primer paso propuesto en el informe para bajar todavía más el peso del sitio?",
+    "respuesta": "Alojar las tipografías en el propio servidor",
+    "aceptadas": [
+      "Alojar las tipografías en el propio servidor"
+    ],
+    "distractores": [
+      "Agregar imágenes comprimidas",
+      "Sumar una red de distribución de contenido",
+      "Reemplazar el HTML por una aplicación de una sola página"
+    ],
+    "dificultad": 2,
+    "soloOpciones": true
+  },
+  {
+    "id": "IAS-019",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántos mapas conceptuales reúne \"Simbiosis Digital 2026\"?",
+    "respuesta": "Cinco",
+    "aceptadas": [
+      "Cinco",
+      "5"
+    ],
+    "distractores": [
+      "Tres",
+      "Siete",
+      "Diez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-020",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántos niveles tiene el marco \"Niveles de Responsabilidad IA\" del Laboratorio?",
+    "respuesta": "Cinco",
+    "aceptadas": [
+      "Cinco",
+      "5"
+    ],
+    "distractores": [
+      "Tres",
+      "Siete",
+      "Diez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-021",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuántos pilares tiene el marco \"Niveles de Responsabilidad IA\" del Laboratorio?",
+    "respuesta": "Tres",
+    "aceptadas": [
+      "Tres",
+      "3"
+    ],
+    "distractores": [
+      "Cinco",
+      "Siete",
+      "Cuatro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-022",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué matemático húngaro inspira el ensayo \"Volver a las bases\" del Laboratorio?",
+    "respuesta": "Pólya",
+    "aceptadas": [
+      "Pólya",
+      "George Pólya",
+      "Polya"
+    ],
+    "distractores": [
+      "Euler",
+      "Turing",
+      "Fermat"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-023",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué día de la semana sale la columna del Laboratorio en Unilike Radio (cada 15 días)?",
+    "respuesta": "Martes",
+    "aceptadas": [
+      "Martes"
+    ],
+    "distractores": [
+      "Lunes",
+      "Miércoles",
+      "Viernes"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-024",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿En qué frecuencia de FM se emite Unilike Radio, la radio de la UNLaM?",
+    "respuesta": "89.1",
+    "aceptadas": [
+      "89.1",
+      "89,1",
+      "FM 89.1"
+    ],
+    "distractores": [
+      "91.5",
+      "99.9",
+      "104.3"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-025",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué episodio abrió la columna de radio en noviembre de 2024?",
+    "respuesta": "Sustentabilidad digital",
+    "aceptadas": [
+      "Sustentabilidad digital"
+    ],
+    "distractores": [
+      "Impresión 3D y medicina",
+      "Habilidades blandas en los equipos de trabajo",
+      "La tecnología y la simbiosis digital"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-026",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿De qué universidad es el Polo Tecnológico del episodio \"Mujeres en la tecnología y brecha de género\"?",
+    "respuesta": "UNLaM",
+    "aceptadas": [
+      "UNLaM",
+      "Universidad Nacional de La Matanza",
+      "La Matanza"
+    ],
+    "distractores": [
+      "UBA",
+      "UTN",
+      "UNLP"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-027",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Dónde se grabó en vivo el episodio de abril de 2026 sobre inteligencia artificial y polución?",
+    "respuesta": "Bioferia de Latinoamérica",
+    "aceptadas": [
+      "Bioferia de Latinoamérica",
+      "Bioferia"
+    ],
+    "distractores": [
+      "Campus Party",
+      "Expo Tecnópolis",
+      "Feria del Libro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-028",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Desde qué año existe Circo Studio, según el pie de su sitio?",
+    "respuesta": "2014",
+    "aceptadas": [
+      "2014"
+    ],
+    "distractores": [
+      "2010",
+      "2017",
+      "2020"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-029",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué disciplina combina finanzas, ingeniería y producto para gestionar el gasto en la nube?",
+    "respuesta": "FinOps",
+    "aceptadas": [
+      "FinOps"
+    ],
+    "distractores": [
+      "DevOps",
+      "SecOps",
+      "GitOps"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-030",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿En qué año formalizó la FinOps Foundation la práctica de FinOps, según el ensayo \"La eficiencia que paga\"?",
+    "respuesta": "2019",
+    "aceptadas": [
+      "2019"
+    ],
+    "distractores": [
+      "2012",
+      "2015",
+      "2022"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-031",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cómo se llama ajustar instancias sobredimensionadas a la carga real, para gastar menos y no tener cómputo ocioso?",
+    "respuesta": "Right-sizing",
+    "aceptadas": [
+      "Right-sizing",
+      "Rightsizing",
+      "Ajuste de tamaño"
+    ],
+    "distractores": [
+      "Sharding",
+      "Failover",
+      "Throttling"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-032",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué práctica agrega capacidad de cómputo solo cuando hace falta?",
+    "respuesta": "Autoscaling",
+    "aceptadas": [
+      "Autoscaling",
+      "Escalado automático",
+      "Auto scaling"
+    ],
+    "distractores": [
+      "Cacheo",
+      "Replicación",
+      "Balanceo de carga"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-033",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué técnica agrupa tareas asincrónicas para usar mejor los recursos y evitar ciclos de aprovisionamiento?",
+    "respuesta": "Procesamiento por lotes",
+    "aceptadas": [
+      "Procesamiento por lotes",
+      "Batch",
+      "Batch processing",
+      "Lotes"
+    ],
+    "distractores": [
+      "Streaming",
+      "Replicación",
+      "Particionado"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-034",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "Según el ensayo, ¿qué cuesta menos y emite menos por inferencia que un modelo de frontera, si la tarea es acotada?",
+    "respuesta": "Un modelo pequeño ajustado a esa tarea",
+    "aceptadas": [
+      "Un modelo pequeño ajustado a esa tarea",
+      "Modelo pequeño",
+      "Modelo chico",
+      "Modelo especializado"
+    ],
+    "distractores": [
+      "Un modelo más grande",
+      "Un modelo con más parámetros",
+      "Un modelo entrenado desde cero"
+    ],
+    "dificultad": 2,
+    "soloOpciones": true
+  },
+  {
+    "id": "IAS-035",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué normas europeas mencionadas en el ensayo exigen informar consumos y emisiones de forma verificable?",
+    "respuesta": "CSRD y AI Act",
+    "aceptadas": [
+      "CSRD y AI Act",
+      "CSRD",
+      "AI Act"
+    ],
+    "distractores": [
+      "GDPR y NIS2",
+      "DORA y MiCA",
+      "RoHS y REACH"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-036",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿En qué país europeo los centros de datos de hiperescala llevaron la red eléctrica al límite?",
+    "respuesta": "Irlanda",
+    "aceptadas": [
+      "Irlanda"
+    ],
+    "distractores": [
+      "Islandia",
+      "Noruega",
+      "Portugal"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-037",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuánto puede costar entrenar un modelo de IA de frontera, según el ensayo?",
+    "respuesta": "Cientos de millones de dólares",
+    "aceptadas": [
+      "Cientos de millones de dólares",
+      "Cientos de millones"
+    ],
+    "distractores": [
+      "Unos miles de dólares",
+      "Unos cientos de miles de dólares",
+      "Decenas de miles de dólares"
+    ],
+    "dificultad": 2,
+    "soloOpciones": true
+  },
+  {
+    "id": "IAS-038",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué pregunta propone el ensayo como criterio para cada decisión técnica?",
+    "respuesta": "¿Qué consume esta decisión y para qué?",
+    "aceptadas": [
+      "¿Qué consume esta decisión y para qué?"
+    ],
+    "distractores": [
+      "¿Cuánto cuesta esta decisión?",
+      "¿Quién aprueba esta decisión?",
+      "¿Cuándo se puede revertir esta decisión?"
+    ],
+    "dificultad": 2,
+    "soloOpciones": true
+  },
+  {
+    "id": "IAS-039",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué sigla designa la métrica que compara la energía total de un centro de datos con la que usan solo sus equipos informáticos?",
+    "respuesta": "PUE",
+    "aceptadas": [
+      "PUE",
+      "Power Usage Effectiveness"
+    ],
+    "distractores": [
+      "SCI",
+      "ROI",
+      "ESG"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-040",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué recurso, además de electricidad, consumen en grandes cantidades los centros de datos para refrigerarse?",
+    "respuesta": "Agua",
+    "aceptadas": [
+      "Agua"
+    ],
+    "distractores": [
+      "Helio",
+      "Litio",
+      "Gas natural"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-041",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué tipo de procesador, caro y escaso, entrena la mayoría de los modelos de IA?",
+    "respuesta": "GPU",
+    "aceptadas": [
+      "GPU",
+      "Placa de video",
+      "Placas de video",
+      "Unidad de procesamiento gráfico"
+    ],
+    "distractores": [
+      "CPU",
+      "Disco rígido",
+      "Placa de red"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-042",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué ley europea regula la inteligencia artificial según el nivel de riesgo de cada uso?",
+    "respuesta": "AI Act",
+    "aceptadas": [
+      "AI Act",
+      "Ley de IA",
+      "Ley de Inteligencia Artificial"
+    ],
+    "distractores": [
+      "GDPR",
+      "DSA",
+      "DMA"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-043",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cómo se llama la técnica que reduce el tamaño de un modelo guardando sus pesos con menos precisión numérica?",
+    "respuesta": "Cuantización",
+    "aceptadas": [
+      "Cuantización",
+      "Quantization"
+    ],
+    "distractores": [
+      "Tokenización",
+      "Regularización",
+      "Normalización"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-044",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cómo se llama la técnica en la que un modelo pequeño aprende imitando a uno grande?",
+    "respuesta": "Destilación",
+    "aceptadas": [
+      "Destilación",
+      "Distillation",
+      "Destilación de conocimiento"
+    ],
+    "distractores": [
+      "Cuantización",
+      "Tokenización",
+      "Regularización"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-045",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cómo se llama la paradoja por la que ganar eficiencia puede terminar aumentando el consumo total?",
+    "respuesta": "Paradoja de Jevons",
+    "aceptadas": [
+      "Paradoja de Jevons",
+      "Jevons",
+      "Efecto rebote"
+    ],
+    "distractores": [
+      "Paradoja de Fermi",
+      "Paradoja de Simpson",
+      "Paradoja de Moravec"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-046",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué número de ODS (Objetivos de Desarrollo Sostenible de la ONU) corresponde a \"Acción por el clima\"?",
+    "respuesta": "13",
+    "aceptadas": [
+      "13",
+      "ODS 13"
+    ],
+    "distractores": [
+      "7",
+      "9",
+      "12"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-047",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cuál es el estándar más usado para medir las emisiones de gases de efecto invernadero de una empresa?",
+    "respuesta": "GHG Protocol",
+    "aceptadas": [
+      "GHG Protocol",
+      "Greenhouse Gas Protocol",
+      "Protocolo de Gases de Efecto Invernadero"
+    ],
+    "distractores": [
+      "ISO 9001",
+      "ISO 27001",
+      "PMBOK"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-048",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué significa la \"E\" de la sigla ESG?",
+    "respuesta": "Ambiental",
+    "aceptadas": [
+      "Ambiental",
+      "Environmental",
+      "Environment",
+      "Medioambiental"
+    ],
+    "distractores": [
+      "Económica",
+      "Energética",
+      "Ética"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-049",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Qué porcentaje aproximado de la electricidad mundial consumen hoy los centros de datos?",
+    "respuesta": "Alrededor de 1,5%",
+    "aceptadas": [
+      "Alrededor de 1,5%",
+      "1,5%",
+      "1,5"
+    ],
+    "distractores": [
+      "Alrededor de 10%",
+      "Alrededor de 25%",
+      "Menos de 0,01%"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "IAS-050",
+    "categoria": "ia-y-sustentabilidad",
+    "pregunta": "¿Cómo se llama la práctica de mover cómputo a horarios o regiones con energía más limpia?",
+    "respuesta": "Computación consciente del carbono",
+    "aceptadas": [
+      "Computación consciente del carbono",
+      "Carbon-aware computing",
+      "Carbon aware computing"
+    ],
+    "distractores": [
+      "Computación en el borde",
+      "Computación sin servidor",
+      "Computación cuántica"
+    ],
+    "dificultad": 2
+  }
+]

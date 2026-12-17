@@ -525,15 +525,23 @@
   transition: width 0.3s;
 }
 .trivia .helpText {
-  margin: 28px 0 12px;
+  margin: clamp(10px, 3vh, 28px) 0 clamp(6px, 1.5vh, 12px);
   text-align: center;
   font-size: 15px;
   color: var(--muted-strong);
 }
 .trivia .wheelWrap {
   position: relative;
-  width: min(100%, 440px);
+  /* El tamaño sigue a la altura de la ventana (descontando encabezado de SharePoint, barra y textos),
+     así la ruleta nunca obliga a hacer scroll vertical. Entre 200 px y 440 px, y nunca más ancha que su caja. */
+  --ruleta: clamp(200px, calc(100vh - 430px), 440px);
+  width: min(100%, var(--ruleta));
   margin: 0 auto;
+}
+@supports (height: 100dvh) {
+  .trivia .wheelWrap {
+    --ruleta: clamp(200px, calc(100dvh - 430px), 440px);
+  }
 }
 .trivia .wheel {
   display: block;
@@ -825,7 +833,8 @@
 /* 7 · feedback */
 .trivia .feedback {
   position: relative;
-  overflow: hidden;
+  /* visible: las gotas y los brillitos saltan fuera de la caja; la banda de agua se recorta sola (clip-path). */
+  overflow: visible;
   padding: 24px 28px;
   border-radius: 20px;
   border: 1px solid var(--line);
@@ -837,6 +846,47 @@
 .trivia .feedbackBad {
   background: var(--coral-bg);
   border-color: var(--coral-line);
+}
+/* animaciones del feedback: salpicadura (perder en Modo Pileta) y brillitos (acertar en Partida de 20) */
+.trivia .splash,
+.trivia .sparkles {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+.trivia .splashRing {
+  position: absolute;
+  left: -22px;
+  top: -22px;
+  width: 44px;
+  height: 44px;
+  border: 3px solid #7fb6cf;
+  border-radius: 50%;
+  opacity: 0;
+  animation: tvRing 0.7s ease-out forwards;
+}
+.trivia .drop {
+  position: absolute;
+  left: -5px;
+  top: -5px;
+  width: 10px;
+  height: 14px;
+  border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%;
+  background: #7fb6cf;
+  opacity: 0;
+  animation: tvDrop 0.85s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+.trivia .sparkle {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: -6px 0 0 -6px;
+  opacity: 0;
+  animation: tvSparkle 0.95s ease-out forwards;
 }
 .trivia .feedbackPool {
   padding-bottom: 64px;
@@ -902,6 +952,7 @@
   width: 100%;
   height: 40px;
   pointer-events: none;
+  clip-path: inset(0 round 0 0 20px 20px);
 }
 
 /* 8 · resultado */
@@ -1210,6 +1261,50 @@
     transform: rotate(360deg);
   }
 }
+@keyframes tvRing {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+@keyframes tvDrop {
+  0% {
+    transform: translate(0, 0) scale(0.6);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  60% {
+    transform: translate(var(--dx), var(--dy)) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(var(--dx) * 1.15), calc(var(--dy) + 70px)) scale(0.8);
+    opacity: 0;
+  }
+}
+@keyframes tvSparkle {
+  0% {
+    transform: translate(0, 0) scale(0) rotate(0deg);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  60% {
+    transform: translate(var(--dx), var(--dy)) scale(1.1) rotate(90deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--dx), calc(var(--dy) - 14px)) scale(0) rotate(180deg);
+    opacity: 0;
+  }
+}
 @keyframes tvTic {
   0% {
     transform: translateX(-50%) rotate(0deg);
@@ -1226,6 +1321,10 @@
   .trivia .spinner,
   .trivia .tic {
     animation: none;
+  }
+  .trivia .splash,
+  .trivia .sparkles {
+    display: none;
   }
   .trivia * {
     transition: none;

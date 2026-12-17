@@ -220,3 +220,53 @@ describe('home', () => {
     expect(screen.queryByText('Puesto 4')).toBeNull();
   });
 });
+
+describe('ruleta', () => {
+  it('después de frenar no se puede volver a girar: el botón sigue bloqueado hasta que aparece la pregunta', async () => {
+    montar();
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 20/ }));
+    const boton = await screen.findByRole('button', { name: 'Girar la ruleta' });
+    fireEvent.click(boton);
+    const habilitadoSinPregunta: number[] = [];
+    const t0 = Date.now();
+    while (!screen.queryByRole('button', { name: /Escribir respuesta/ }) && Date.now() - t0 < 6000) {
+      if (!(boton as HTMLButtonElement).disabled) habilitadoSinPregunta.push(Date.now() - t0);
+      fireEvent.click(boton); // clics insistentes en el centro
+      await new Promise((r) => setTimeout(r, 10));
+    }
+    expect(screen.queryByRole('button', { name: /Escribir respuesta/ })).not.toBeNull();
+    expect(habilitadoSinPregunta).toEqual([]);
+  });
+});
+
+describe('animaciones del feedback', () => {
+  const hay = (clase: string): boolean => document.querySelector(`[class*="${clase}"]`) !== null;
+
+  it('Modo Pileta: al perder aparece la salpicadura y no los brillitos', async () => {
+    montar();
+    fireEvent.click(await screen.findByRole('button', { name: /Modo Pileta/ }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
+    await waitFor(() => expect(opcionesVisibles()).toHaveLength(4), { timeout: 4000 });
+    const texto = (await screen.findByRole('heading', { level: 2 })).textContent ?? '';
+    const pregunta = PREGUNTAS.find((p) => p.pregunta === texto)!;
+    expect(hay('splash')).toBe(false);
+    fireEvent.click(opcionesVisibles().find((b) => !b.textContent!.endsWith(pregunta.respuesta))!);
+    await screen.findByText(/a la pileta/);
+    expect(hay('splash')).toBe(true);
+    expect(hay('sparkles')).toBe(false);
+  });
+
+  it('Partida de 20: al acertar aparecen los brillitos y al errar no', async () => {
+    montar();
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 20/ }));
+    await girarHastaPregunta();
+    fireEvent.click(screen.getByRole('button', { name: /Ver opciones/ }));
+    const texto = (await screen.findByRole('heading', { level: 2 })).textContent ?? '';
+    const pregunta = PREGUNTAS.find((p) => p.pregunta === texto)!;
+    expect(hay('sparkles')).toBe(false);
+    fireEvent.click(opcionesVisibles().find((b) => b.textContent!.endsWith(pregunta.respuesta))!);
+    await screen.findByText(/Correcto/);
+    expect(hay('sparkles')).toBe(true);
+    expect(hay('splash')).toBe(false);
+  });
+});

@@ -40,5 +40,12 @@
     "corto": "Actualidad",
     "color": "#A8CF45",
     "icono": ""
+  },
+  {
+    "id": "ia-y-sustentabilidad",
+    "nombre": "IA y sustentabilidad",
+    "corto": "IA y sustentabilidad",
+    "color": "#A8CF45",
+    "icono": ""
   }
 ]

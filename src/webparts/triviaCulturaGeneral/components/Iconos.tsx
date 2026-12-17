@@ -22,6 +22,7 @@ const TRAZOS = {
   entretenimiento: 'M3 6h18v12H3zM10 9.5v5l4.5-2.5z',
   argentina: 'M6 9h12l-1.2 9a3 3 0 0 1-3 2.5h-3.6a3 3 0 0 1-3-2.5zM6 9a6 2 0 0 1 12 0M12 9l4.5-6',
   tecnologia: 'M5 5h14v10H5zM3 19h18',
+  sustentabilidad: 'M5 19c0-8 5-13 14-14 0 9-5 14-13 14M5 19c3-4 6-7 10-9',
   actualidad: 'M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4',
 } as const;
 
@@ -34,6 +35,7 @@ const POR_CATEGORIA: Record<string, NombreIcono> = {
   geografia: 'geografia',
   'ciencia-y-tecnologia': 'ciencia',
   actualidad: 'actualidad',
+  'ia-y-sustentabilidad': 'sustentabilidad',
 };
 
 export function trazoCategoria(id: string): string {

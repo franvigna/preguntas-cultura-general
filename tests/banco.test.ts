@@ -20,9 +20,9 @@ describe('banco de preguntas vs. corrector', () => {
     expect(pasan).toEqual([]);
   });
 
-  it('las categorias son las del banco original, tal cual', () => {
+  it('las categorias son las del banco original, tal cual, mas IA y sustentabilidad', () => {
     expect(CATEGORIAS.map((c) => c.nombre)).toEqual([
-      'Deportes', 'Entretenimiento', 'Historia', 'Geografía', 'Ciencia y tecnología', 'Actualidad',
+      'Deportes', 'Entretenimiento', 'Historia', 'Geografía', 'Ciencia y tecnología', 'Actualidad', 'IA y sustentabilidad',
     ]);
   });
 
