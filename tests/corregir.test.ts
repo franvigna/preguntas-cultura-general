@@ -47,3 +47,29 @@ describe('esCorrecta', () => {
     expect(esCorrecta('   ', bolivar)).toBe(false);
   });
 });
+
+describe('falsos negativos reportados', () => {
+  const ohmio = { respuesta: 'El ohmio', aceptadas: ['El ohmio', 'Ohm', 'Ohmio'], distractores: ['El pascal', 'El amperio', 'El voltio'] };
+  const sanMartin = {
+    respuesta: 'José de San Martín',
+    aceptadas: ['José de San Martín'],
+    distractores: ['Manuel Belgrano', 'Bernardo O’Higgins', 'Juan Manuel de Rosas'],
+  };
+  it('acepta el plural de la unidad', () => {
+    expect(esCorrecta('ohms', ohmio)).toBe(true);
+    expect(esCorrecta('ohmios', ohmio)).toBe(true);
+    expect(esCorrecta('voltios', ohmio)).toBe(false);
+  });
+  it('acepta el apellido, el final del nombre y el nombre sin "de"', () => {
+    expect(esCorrecta('San Martín', sanMartin)).toBe(true);
+    expect(esCorrecta('martin', sanMartin)).toBe(true);
+    expect(esCorrecta('José San Martín', sanMartin)).toBe(true);
+    expect(esCorrecta('Jose de San Martin', sanMartin)).toBe(true);
+    expect(esCorrecta('Belgrano', sanMartin)).toBe(false);
+  });
+  it('si la variante es ambigua con un distractor, no la acepta', () => {
+    const q = { respuesta: 'Nueva Zelanda', aceptadas: ['Nueva Zelanda'], distractores: ['Nueva York', 'Nueva Guinea', 'Nueva Caledonia'] };
+    expect(esCorrecta('Nueva', q)).toBe(false);
+    expect(esCorrecta('Zelanda', q)).toBe(true);
+  });
+});

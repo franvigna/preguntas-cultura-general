@@ -3,7 +3,7 @@
   "solution": {
     "name": "preguntas-cultura-general-client-side-solution",
     "id": "55efa0ad-d3de-425d-8ed1-9198681f2fc4",
-    "version": "1.0.0.17",
+    "version": "1.0.0.20",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "developer": {
@@ -29,7 +29,7 @@
         "title": "Trivia Cultura General",
         "description": "Registra el web part Trivia Cultura General.",
         "id": "68aa15a7-7a13-43a2-8157-e53c4b67c7f2",
-        "version": "1.0.0.17"
+        "version": "1.0.0.20"
       }
     ]
   },

@@ -293,7 +293,21 @@ export function Juego(props: JuegoProps): JSX.Element {
     return (
       <div className={styles.webpart}>
         {barra}
-        <p className={styles.helpText}>Girá la ruleta para elegir la categoría (Enter o espacio).</p>
+        <div className={styles.wheelHead}>
+          <p className={styles.helpText}>Girá la ruleta para elegir la categoría (Enter o espacio).</p>
+          {hayAgotadas ? (
+            <span className={styles.wheelLegend}>
+              <span className={styles.legendItem}>
+                <span className={`${styles.legendDot} ${styles.legendDotOn}`} />
+                Disponible
+              </span>
+              <span className={styles.legendItem}>
+                <span className={`${styles.legendDot} ${styles.legendDotOff}`} />
+                Agotada
+              </span>
+            </span>
+          ) : null}
+        </div>
         <Ruleta
           categorias={categorias}
           disponibles={disponibles}
@@ -304,29 +318,10 @@ export function Juego(props: JuegoProps): JSX.Element {
           alGirar={girar}
           alTerminar={finGiro}
         />
-        {hayAgotadas ? (
-          <div className={styles.wheelLegend}>
-            <span className={styles.legendItem}>
-              <span className={`${styles.legendDot} ${styles.legendDotOn}`} />
-              Disponible
-            </span>
-            <span className={styles.legendItem}>
-              <span className={`${styles.legendDot} ${styles.legendDotOff}`} />
-              Agotada
-            </span>
-          </div>
-        ) : null}
-        <div className={styles.pickedWrap} aria-live="polite">
-          {salio ? (
-            <>
-              <span className={styles.pickedLabel}>Salió</span>
-              <span className={styles.picked}>
-                <IconoCategoria id={salio.id} tam="lg" />
-                {salio.nombre}
-              </span>
-            </>
-          ) : null}
-        </div>
+        {/* Solo para lectores de pantalla: debajo de la ruleta no va nada visible, así no hay scroll. */}
+        <p className={styles.srOnly} aria-live="polite">
+          {salio ? `Salió ${salio.nombre}` : ''}
+        </p>
       </div>
     );
   }

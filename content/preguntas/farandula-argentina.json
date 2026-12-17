@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "FAR-001",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué stream ganó el Martín Fierro de Oro en el primer Martín Fierro de Streaming (diciembre de 2025)?",
+    "respuesta": "Stream Conicet",
+    "aceptadas": [
+      "Stream Conicet",
+      "Conicet",
+      "Fondo del Mar",
+      "Stream del Conicet"
+    ],
+    "distractores": [
+      "Nadie dice nada",
+      "Soñé que volaba",
+      "Olga"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-002",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién condujo la gala central del Martín Fierro de Streaming 2025 junto a Damián Betular?",
+    "respuesta": "Paula Chaves",
+    "aceptadas": [
+      "Paula Chaves",
+      "Chaves"
+    ],
+    "distractores": [
+      "Marley",
+      "Pampita",
+      "Florencia Peña"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-003",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué programa de Luzu TV ganó como mejor programa de interés general en el primer Martín Fierro de Streaming (diciembre de 2025)?",
+    "respuesta": "Nadie dice nada",
+    "aceptadas": [
+      "Nadie dice nada",
+      "Nadie Dice Nada"
+    ],
+    "distractores": [
+      "Antes que nadie",
+      "Se fue larga",
+      "Los del fondo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-004",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué programa de Olga ganó como mejor programa humorístico en el primer Martín Fierro de Streaming (diciembre de 2025)?",
+    "respuesta": "Soñé que volaba",
+    "aceptadas": [
+      "Soñé que volaba",
+      "Sone que volaba"
+    ],
+    "distractores": [
+      "Sería increíble",
+      "Mi primo es así",
+      "Tapados de laburo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-005",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién ganó como mejor conducción femenina en el primer Martín Fierro de Streaming (diciembre de 2025)?",
+    "respuesta": "Nati Jota",
+    "aceptadas": [
+      "Nati Jota",
+      "Natalia Jota"
+    ],
+    "distractores": [
+      "Flor Jazmín Peña",
+      "Momi Giardina",
+      "Evitta Luna"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-006",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién ganó como mejor conducción masculina en el primer Martín Fierro de Streaming (diciembre de 2025)?",
+    "respuesta": "Luquitas Rodríguez",
+    "aceptadas": [
+      "Luquitas Rodríguez",
+      "Luquitas Rodriguez",
+      "Lucas Rodríguez",
+      "Luquita Rodríguez"
+    ],
+    "distractores": [
+      "Migue Granados",
+      "Nico Occhiato",
+      "Diego Leuco"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-007",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién ganó la categoría Streamer en el primer Martín Fierro de Streaming (diciembre de 2025)?",
+    "respuesta": "Davoo Xeneize",
+    "aceptadas": [
+      "Davoo Xeneize",
+      "Davo Xeneize",
+      "Davoo",
+      "Davo"
+    ],
+    "distractores": [
+      "Coscu",
+      "Spreen",
+      "Elmillor"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-008",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué año se estrenó Nadie dice nada, el primer programa de Luzu TV, creado por Nicolás Occhiato?",
+    "respuesta": "2020",
+    "aceptadas": [
+      "2020",
+      "Noviembre de 2020"
+    ],
+    "distractores": [
+      "2019",
+      "2021",
+      "2022"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-009",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué localidad bonaerense inspiró el nombre de Luzu TV, ya que es el lugar de origen de Nico Occhiato?",
+    "respuesta": "Villa Luzuriaga",
+    "aceptadas": [
+      "Villa Luzuriaga",
+      "Luzuriaga"
+    ],
+    "distractores": [
+      "Villa Ballester",
+      "Villa Crespo",
+      "Villa Devoto"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-010",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién conduce Antes que nadie, el programa periodístico de Luzu TV?",
+    "respuesta": "Diego Leuco",
+    "aceptadas": [
+      "Diego Leuco",
+      "Leuco"
+    ],
+    "distractores": [
+      "Nico Occhiato",
+      "Rolando Barbano",
+      "Nacho Elizalde"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-011",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quiénes son los hermanos fundadores de Olga junto a Migue Granados? Indicá su apellido.",
+    "respuesta": "Cella",
+    "aceptadas": [
+      "Cella",
+      "Los Cella"
+    ],
+    "distractores": [
+      "Rivero",
+      "Pergolini",
+      "Occhiato"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-012",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién fundó Vorterix, cuya primera transmisión fue el 1 de enero de 2012?",
+    "respuesta": "Mario Pergolini",
+    "aceptadas": [
+      "Mario Pergolini",
+      "Pergolini"
+    ],
+    "distractores": [
+      "Alejandro Fantino",
+      "Migue Granados",
+      "Nico Occhiato"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-013",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué canal nació el programa Paren la mano, de Migue Granados?",
+    "respuesta": "Vorterix",
+    "aceptadas": [
+      "Vorterix"
+    ],
+    "distractores": [
+      "Olga",
+      "Luzu TV",
+      "Blender"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-014",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cómo se llamó el ciclo conjunto de Vorterix y Olga, estrenado en marzo de 2025, que unía Paren la mano y Soñé que volaba?",
+    "respuesta": "Paren a Olga",
+    "aceptadas": [
+      "Paren a Olga"
+    ],
+    "distractores": [
+      "Olga la mano",
+      "Vuelen Olga",
+      "Paren Vorterix"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-015",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién ganó la final de Gran Hermano en Telefe emitida en junio de 2025?",
+    "respuesta": "Tato Algorta",
+    "aceptadas": [
+      "Tato Algorta",
+      "Tato",
+      "Santiago Algorta",
+      "Santiago Tato Algorta",
+      "Algorta"
+    ],
+    "distractores": [
+      "Ulises Apóstolo",
+      "Luz Tito",
+      "Bautista Mascia"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-016",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién conduce Gran Hermano en Telefe?",
+    "respuesta": "Santiago del Moro",
+    "aceptadas": [
+      "Santiago del Moro",
+      "Del Moro",
+      "Santi del Moro"
+    ],
+    "distractores": [
+      "Guido Kaczka",
+      "Nicolás Occhiato",
+      "Iván de Pineda"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-017",
+    "categoria": "farandula-argentina",
+    "pregunta": "Junto a Damián Betular y Germán Martitegui, ¿qué chef integró el jurado de MasterChef Celebrity 2025?",
+    "respuesta": "Donato de Santis",
+    "aceptadas": [
+      "Donato de Santis",
+      "Donato",
+      "De Santis"
+    ],
+    "distractores": [
+      "Christophe Krywonis",
+      "Narda Lepes",
+      "Francis Mallmann"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-018",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién ganó la primera edición de Bake Off Famosos, que terminó en diciembre de 2024?",
+    "respuesta": "Cande Molfese",
+    "aceptadas": [
+      "Cande Molfese",
+      "Candelaria Molfese",
+      "Cande"
+    ],
+    "distractores": [
+      "Cami Homs",
+      "Lizy Tagliani",
+      "Tuli Acosta"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-019",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién condujo La Voz Argentina 2025 en Telefe?",
+    "respuesta": "Nico Occhiato",
+    "aceptadas": [
+      "Nico Occhiato",
+      "Nicolás Occhiato",
+      "Nicolas Occhiato",
+      "Occhiato"
+    ],
+    "distractores": [
+      "Santiago del Moro",
+      "Iván de Pineda",
+      "Marley"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-020",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué cantante pop fue coach de La Voz Argentina 2025 junto a Soledad, Luck Ra y Miranda!?",
+    "respuesta": "Lali Espósito",
+    "aceptadas": [
+      "Lali Espósito",
+      "Lali",
+      "Lali Esposito"
+    ],
+    "distractores": [
+      "Tini Stoessel",
+      "Nicki Nicole",
+      "Emilia Mernes"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-021",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué empresa estadounidense vendió Telefe en 2025 a un grupo local?",
+    "respuesta": "Paramount",
+    "aceptadas": [
+      "Paramount",
+      "Paramount Global",
+      "Paramount Skydance"
+    ],
+    "distractores": [
+      "Disney",
+      "Warner Bros. Discovery",
+      "Comcast"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-022",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién conduce Pasapalabra en Telefe?",
+    "respuesta": "Iván de Pineda",
+    "aceptadas": [
+      "Iván de Pineda",
+      "Ivan de Pineda",
+      "De Pineda"
+    ],
+    "distractores": [
+      "Guido Kaczka",
+      "Santiago del Moro",
+      "Nico Occhiato"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-023",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién condujo Got Talent Argentina en Telefe en su edición 2023?",
+    "respuesta": "Lizy Tagliani",
+    "aceptadas": [
+      "Lizy Tagliani",
+      "Lizy",
+      "Liziy Tagliani"
+    ],
+    "distractores": [
+      "Marley",
+      "Pampita",
+      "Wanda Nara"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-024",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué artista urbana integró el jurado de Got Talent Argentina 2023 junto a Abel Pintos, Emir Abdul y Flor Peña?",
+    "respuesta": "La Joaqui",
+    "aceptadas": [
+      "La Joaqui",
+      "Joaqui"
+    ],
+    "distractores": [
+      "Cazzu",
+      "Nicki Nicole",
+      "Tini Stoessel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-025",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué canal se emite LAM (Los Ángeles de la Mañana), el programa de Ángel de Brito?",
+    "respuesta": "América",
+    "aceptadas": [
+      "América",
+      "América TV",
+      "America TV"
+    ],
+    "distractores": [
+      "Telefe",
+      "eltrece",
+      "El Nueve"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-026",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién fue elegido Streamer del Año en los Coscu Army Awards de diciembre de 2020?",
+    "respuesta": "Pimpeano",
+    "aceptadas": [
+      "Pimpeano",
+      "Galo Pimpeano",
+      "Galo Blasco"
+    ],
+    "distractores": [
+      "Momo",
+      "Goncho",
+      "Davoo Xeneize"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-027",
+    "categoria": "farandula-argentina",
+    "pregunta": "En los Coscu Army Awards de diciembre de 2023, en el Luna Park, Davoo Xeneize fue elegido Streamer del Año. ¿Cómo se llama la estatuilla que recibió?",
+    "respuesta": "Picante de Oro",
+    "aceptadas": [
+      "Picante de Oro",
+      "El Picante de Oro",
+      "Picante Dorado"
+    ],
+    "distractores": [
+      "Ají de Oro",
+      "Pimiento de Oro",
+      "Chimichurri de Oro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-028",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué año se lanzó el canal de streaming Olga, de Migue Granados y los hermanos Cella?",
+    "respuesta": "2023",
+    "aceptadas": [
+      "2023",
+      "dos mil veintitres",
+      "año 2023"
+    ],
+    "distractores": [
+      "2021",
+      "2022",
+      "2024"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-029",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién creó Luzu TV?",
+    "respuesta": "Nico Occhiato",
+    "aceptadas": [
+      "Nico Occhiato",
+      "Nicolás Occhiato",
+      "Occhiato",
+      "Nicolas Occhiato"
+    ],
+    "distractores": [
+      "Migue Granados",
+      "Mario Pergolini",
+      "Luquitas Rodríguez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-030",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué empresa, creada por Gerard Piqué, organiza la Kings League y su versión Américas?",
+    "respuesta": "Kosmos",
+    "aceptadas": [
+      "Kosmos",
+      "Kosmos Holding",
+      "Grupo Kosmos"
+    ],
+    "distractores": [
+      "Mediapro",
+      "Relevent",
+      "Atlético Digital"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-031",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué dúo argentino se llevó el Gardel de Oro en los Premios Gardel 2025, con el álbum Baño María?",
+    "respuesta": "CA7RIEL & Paco Amoroso",
+    "aceptadas": [
+      "CA7RIEL & Paco Amoroso",
+      "Ca7riel y Paco Amoroso",
+      "Catriel y Paco Amoroso",
+      "Ca7riel & Paco",
+      "Catriel y Paco",
+      "Ca7riel Paco Amoroso"
+    ],
+    "distractores": [
+      "Wos y Dillom",
+      "Milo J y Trueno",
+      "Nicki Nicole y María Becerra"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-032",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién ganó el Gardel de Oro en los Premios Gardel 2026, con el álbum La vida era más corta?",
+    "respuesta": "Milo J",
+    "aceptadas": [
+      "Milo J",
+      "MiloJ",
+      "Milo"
+    ],
+    "distractores": [
+      "Trueno",
+      "Duki",
+      "Fito Páez"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-033",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué hipódromo se realiza Lollapalooza Argentina?",
+    "respuesta": "Hipódromo de San Isidro",
+    "aceptadas": [
+      "Hipódromo de San Isidro",
+      "San Isidro",
+      "Hipodromo de San Isidro",
+      "Hipódromo San Isidro"
+    ],
+    "distractores": [
+      "Hipódromo de Palermo",
+      "Hipódromo de La Plata",
+      "Hipódromo de Tandil"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-034",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué cantante estadounidense, famosa por la canción Espresso, fue una de las cabezas de cartel de Lollapalooza Argentina 2026?",
+    "respuesta": "Sabrina Carpenter",
+    "aceptadas": [
+      "Sabrina Carpenter"
+    ],
+    "distractores": [
+      "Olivia Rodrigo",
+      "Billie Eilish",
+      "Taylor Swift"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-035",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué cantante argentino fue el único headliner argentino de Lollapalooza Argentina 2026 y reunió a unas 100.000 personas?",
+    "respuesta": "Paulo Londra",
+    "aceptadas": [
+      "Paulo Londra",
+      "Londra"
+    ],
+    "distractores": [
+      "Duki",
+      "Wos",
+      "Trueno"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-036",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué localidad de Córdoba se realiza el festival Cosquín Rock desde hace años?",
+    "respuesta": "Santa María de Punilla",
+    "aceptadas": [
+      "Santa María de Punilla",
+      "Santa Maria de Punilla",
+      "Punilla"
+    ],
+    "distractores": [
+      "Villa Carlos Paz",
+      "Jesús María",
+      "La Falda"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-037",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué cantante colombiana grabó con Bizarrap la Bzrp Music Session Vol. 53, publicada en enero de 2023?",
+    "respuesta": "Shakira",
+    "aceptadas": [
+      "Shakira"
+    ],
+    "distractores": [
+      "Karol G",
+      "Greeicy",
+      "Kali Uchis"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-038",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cómo se llama la gira con la que Cazzu agotó varios Movistar Arena de Buenos Aires entre 2025 y 2026?",
+    "respuesta": "Latinaje",
+    "aceptadas": [
+      "Latinaje",
+      "Latinaje en vivo",
+      "Latinaje Tour"
+    ],
+    "distractores": [
+      "Nena Trampa",
+      "Trap Queen",
+      "Tierra Zanta"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-039",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cómo se llama el álbum debut de Emilia Mernes, lanzado en mayo de 2022?",
+    "respuesta": "Tú crees en mí?",
+    "aceptadas": [
+      "Tú crees en mí?",
+      "Tu crees en mi",
+      "Tú crees en mí",
+      "Tu crees en mi?"
+    ],
+    "distractores": [
+      ".mp3",
+      "Quimera",
+      "Alma"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-040",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cómo se llama el segundo álbum de Emilia, que da nombre a la gira con la que agotó 10 Movistar Arena en 2024?",
+    "respuesta": ".mp3",
+    "aceptadas": [
+      ".mp3",
+      "mp3",
+      "punto mp3",
+      "MP3"
+    ],
+    "distractores": [
+      "Tú crees en mí?",
+      "Futttura",
+      "Latinaje"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-041",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué ciclo de NPR se hizo viral en 2024 el show de CA7RIEL & Paco Amoroso, el más visto del año?",
+    "respuesta": "Tiny Desk",
+    "aceptadas": [
+      "Tiny Desk",
+      "NPR Tiny Desk",
+      "Tiny Desk Concert",
+      "El Tiny Desk"
+    ],
+    "distractores": [
+      "Colors",
+      "Live Lounge",
+      "MTV Unplugged"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-042",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué estadio de Madrid cantó Duki en 2024?",
+    "respuesta": "Santiago Bernabéu",
+    "aceptadas": [
+      "Santiago Bernabéu",
+      "Bernabéu",
+      "Bernabeu",
+      "Estadio Santiago Bernabéu"
+    ],
+    "distractores": [
+      "Wanda Metropolitano",
+      "Vicente Calderón",
+      "Mestalla"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-043",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién creó y dirigió la serie El Eternauta de Netflix, estrenada en 2025?",
+    "respuesta": "Bruno Stagnaro",
+    "aceptadas": [
+      "Bruno Stagnaro",
+      "Stagnaro"
+    ],
+    "distractores": [
+      "Damián Szifron",
+      "Juan José Campanella",
+      "Santiago Mitre"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-044",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué guionista escribió la historieta original de El Eternauta, publicada en 1957?",
+    "respuesta": "Héctor Germán Oesterheld",
+    "aceptadas": [
+      "Héctor Germán Oesterheld",
+      "Oesterheld",
+      "Hector German Oesterheld",
+      "Héctor Oesterheld",
+      "Hector Oesterheld"
+    ],
+    "distractores": [
+      "Quino",
+      "Roberto Fontanarrosa",
+      "Carlos Trillo"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-045",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cómo se llama el personaje que interpreta Ricardo Darín en la serie El Eternauta?",
+    "respuesta": "Juan Salvo",
+    "aceptadas": [
+      "Juan Salvo",
+      "Salvo"
+    ],
+    "distractores": [
+      "Alfredo Favalli",
+      "Omar Polsky",
+      "Julio Strassera"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-046",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué actriz interpreta a Elena, la ex pareja de Juan Salvo, en la serie El Eternauta?",
+    "respuesta": "Carla Peterson",
+    "aceptadas": [
+      "Carla Peterson",
+      "Peterson"
+    ],
+    "distractores": [
+      "Griselda Siciliani",
+      "Natalia Oreiro",
+      "Soledad Villamil"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-047",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué actor uruguayo interpreta a Favalli en la serie El Eternauta?",
+    "respuesta": "César Troncoso",
+    "aceptadas": [
+      "César Troncoso",
+      "Cesar Troncoso",
+      "Troncoso"
+    ],
+    "distractores": [
+      "Daniel Hendler",
+      "Jorge Temponi",
+      "Gustavo Saffores"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-048",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién dirigió Argentina, 1985, la película candidata al Oscar sobre el Juicio a las Juntas?",
+    "respuesta": "Santiago Mitre",
+    "aceptadas": [
+      "Santiago Mitre",
+      "Mitre"
+    ],
+    "distractores": [
+      "Juan José Campanella",
+      "Damián Szifron",
+      "Pablo Trapero"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-049",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué actor interpreta al fiscal adjunto Luis Moreno Ocampo en Argentina, 1985?",
+    "respuesta": "Peter Lanzani",
+    "aceptadas": [
+      "Peter Lanzani",
+      "Lanzani"
+    ],
+    "distractores": [
+      "Chino Darín",
+      "Benjamín Vicuña",
+      "Joaquín Furriel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-050",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué categoría de los Oscars de 2023 estuvo nominada Argentina, 1985?",
+    "respuesta": "Mejor película internacional",
+    "aceptadas": [
+      "Mejor película internacional",
+      "Mejor película extranjera",
+      "película internacional",
+      "mejor pelicula internacional",
+      "mejor película de habla no inglesa"
+    ],
+    "distractores": [
+      "Mejor guion original",
+      "Mejor actor",
+      "Mejor dirección"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-051",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué festival de cine se estrenó mundialmente Argentina, 1985 en septiembre de 2022?",
+    "respuesta": "Venecia",
+    "aceptadas": [
+      "Venecia",
+      "Festival de Venecia",
+      "Mostra de Venecia",
+      "Venice"
+    ],
+    "distractores": [
+      "Cannes",
+      "Berlín",
+      "San Sebastián"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-052",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué película argentina de Luis Puenzo ganó el Oscar a mejor película extranjera en 1986?",
+    "respuesta": "La historia oficial",
+    "aceptadas": [
+      "La historia oficial",
+      "Historia oficial",
+      "The Official Story"
+    ],
+    "distractores": [
+      "Camila",
+      "La tregua",
+      "Tango"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-053",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién dirigió El secreto de sus ojos, ganadora del Oscar a mejor película extranjera?",
+    "respuesta": "Juan José Campanella",
+    "aceptadas": [
+      "Juan José Campanella",
+      "Campanella",
+      "Juan Jose Campanella",
+      "J. J. Campanella"
+    ],
+    "distractores": [
+      "Damián Szifron",
+      "Luis Puenzo",
+      "Marcelo Piñeyro"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-054",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cuántas historias independientes componen Relatos salvajes, de Damián Szifron?",
+    "respuesta": "6",
+    "aceptadas": [
+      "6",
+      "seis"
+    ],
+    "distractores": [
+      "4",
+      "5",
+      "8"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-055",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué director español produjo Relatos salvajes a través de su productora El Deseo?",
+    "respuesta": "Pedro Almodóvar",
+    "aceptadas": [
+      "Pedro Almodóvar",
+      "Almodóvar",
+      "Almodovar",
+      "Pedro Almodovar"
+    ],
+    "distractores": [
+      "Alejandro Amenábar",
+      "Álex de la Iglesia",
+      "Julio Medem"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-056",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cuántos personajes distintos interpreta Guillermo Francella en la película Homo Argentum, estrenada en 2025?",
+    "respuesta": "16",
+    "aceptadas": [
+      "16",
+      "dieciséis",
+      "dieciseis"
+    ],
+    "distractores": [
+      "8",
+      "12",
+      "20"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-057",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué dupla de directores filmó la película Homo Argentum?",
+    "respuesta": "Cohn y Duprat",
+    "aceptadas": [
+      "Cohn y Duprat",
+      "Mariano Cohn y Gastón Duprat",
+      "Duprat y Cohn",
+      "Gastón Duprat y Mariano Cohn"
+    ],
+    "distractores": [
+      "Trapero y Fendrik",
+      "Campanella y Szifron",
+      "Mitre y Llinás"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-058",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Quién dirigió la película El jockey, protagonizada por Nahuel Pérez Biscayart?",
+    "respuesta": "Luis Ortega",
+    "aceptadas": [
+      "Luis Ortega",
+      "Ortega"
+    ],
+    "distractores": [
+      "Gastón Duprat",
+      "Pablo Trapero",
+      "Lucrecia Martel"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-059",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué institución entrega los Premios Sur, los premios anuales del cine argentino?",
+    "respuesta": "La Academia de Cine",
+    "aceptadas": [
+      "La Academia de Cine",
+      "Academia de Cine",
+      "Academia de las Artes y Ciencias Cinematográficas",
+      "Academia de Cine de Argentina",
+      "la Academia"
+    ],
+    "distractores": [
+      "El INCAA",
+      "La Fundación Konex",
+      "APTRA"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-060",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Cómo se llama el máximo premio del Festival Internacional de Cine de Mar del Plata?",
+    "respuesta": "Astor de Oro",
+    "aceptadas": [
+      "Astor de Oro",
+      "Ástor de Oro",
+      "Astor",
+      "Golden Astor",
+      "Ástor"
+    ],
+    "distractores": [
+      "Cóndor de Oro",
+      "Colón de Oro",
+      "Piazzolla de Plata"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-061",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué actriz protagoniza la serie Envidiosa, de Netflix?",
+    "respuesta": "Griselda Siciliani",
+    "aceptadas": [
+      "Griselda Siciliani",
+      "Siciliani"
+    ],
+    "distractores": [
+      "Natalia Oreiro",
+      "Carla Peterson",
+      "Florencia Peña"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-062",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué entidad organiza los Premios Martín Fierro?",
+    "respuesta": "APTRA",
+    "aceptadas": [
+      "APTRA",
+      "Aptra",
+      "Asociación de Periodistas de la Televisión y Radiofonía Argentinas"
+    ],
+    "distractores": [
+      "CAPIF",
+      "Argentores",
+      "SADAIC"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-063",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿Qué película ganó como mejor película iberoamericana de ficción en los Premios Platino 2025?",
+    "respuesta": "Aún estoy aquí",
+    "aceptadas": [
+      "Aún estoy aquí",
+      "Ainda estou aqui",
+      "Aun estoy aqui",
+      "I'm Still Here"
+    ],
+    "distractores": [
+      "La infiltrada",
+      "Pedro Páramo",
+      "Simón de la montaña"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-064",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué ciudad se realizó la 12.ª edición de los Premios Platino, en 2025?",
+    "respuesta": "Madrid",
+    "aceptadas": [
+      "Madrid",
+      "madrid"
+    ],
+    "distractores": [
+      "Punta del Este",
+      "Ciudad de México",
+      "Buenos Aires"
+    ],
+    "dificultad": 2
+  },
+  {
+    "id": "FAR-065",
+    "categoria": "farandula-argentina",
+    "pregunta": "¿En qué canal se estrenó en 1968 el ciclo de almuerzos de Mirtha Legrand, propiedad de Alejandro Romay?",
+    "respuesta": "Canal 9",
+    "aceptadas": [
+      "Canal 9",
+      "Canal Nueve",
+      "canal 9"
+    ],
+    "distractores": [
+      "Canal 13",
+      "Canal 11",
+      "Canal 7"
+    ],
+    "dificultad": 2
+  }
+]

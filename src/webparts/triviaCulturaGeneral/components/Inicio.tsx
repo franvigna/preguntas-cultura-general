@@ -23,7 +23,6 @@ export interface InicioProps {
 
 type Pestania = 'puntaje' | 'supervivencia';
 
-const TOP = 10;
 
 function Posicion(props: { indice: number }): JSX.Element {
   const { indice } = props;
@@ -57,7 +56,6 @@ function TablaRanking(props: {
     );
   }
   const propia = filas.findIndex((f) => f.login.toLowerCase() === login.toLowerCase());
-  const visibles = filas.slice(0, TOP);
   const fila = (f: FilaRanking, i: number): JSX.Element => {
     const clases = [i < 3 ? styles.rowTop : '', i === propia ? styles.rowMe : ''].filter(Boolean).join(' ');
     return (
@@ -100,8 +98,7 @@ function TablaRanking(props: {
           </tr>
         </thead>
         <tbody>
-          {visibles.map(fila)}
-          {propia >= TOP ? fila(filas[propia], propia) : null}
+          {filas.map(fila)}
         </tbody>
       </table>
     </div>
@@ -198,7 +195,7 @@ function Esqueleto(): JSX.Element {
 
 export function Inicio(props: InicioProps): JSX.Element {
   const { usuario, registros, categorias, cargando, error, totalPreguntas, alJugar, alRecargar, alReiniciar } = props;
-  const [pestania, setPestania] = React.useState<Pestania>('supervivencia');
+  const [pestania, setPestania] = React.useState<Pestania>('puntaje');
   const [detalle, setDetalle] = React.useState<{ login: string; modo: ModoJuego } | null>(null);
   const registroDetalle = detalle ? registros.find((r) => r.login.toLowerCase() === detalle.login.toLowerCase()) : undefined;
   const cerrarDetalle = React.useCallback(() => setDetalle(null), []);
@@ -254,8 +251,8 @@ export function Inicio(props: InicioProps): JSX.Element {
       <section className={styles.panel}>
         <div className={styles.panelHead}>
           <div className={styles.tabs} role="tablist" aria-label="Ranking">
-            {pestaniaBoton('supervivencia', 'Top supervivencia')}
             {pestaniaBoton('puntaje', `Top ${PREGUNTAS_POR_PARTIDA} preguntas`)}
+            {pestaniaBoton('supervivencia', 'Top supervivencia')}
           </div>
           <button type="button" className={styles.linkButton} onClick={alRecargar} disabled={cargando}>
             <Icono nombre="refrescar" tam="sm" />

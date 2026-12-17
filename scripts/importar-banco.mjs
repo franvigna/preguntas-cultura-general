@@ -8,9 +8,9 @@ const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const banco = JSON.parse(readFileSync(join(raiz, 'data', 'banco_cultura_general_opciones.json'), 'utf8'));
 // Preguntas agregadas despues, ya en el formato del contenido (respuesta, aceptadas, distractores).
 const leerAdicionales = (archivo) => JSON.parse(readFileSync(join(raiz, 'data', archivo), 'utf8')).preguntas;
-const adicionales = [...leerAdicionales('preguntas_adicionales.json'), ...leerAdicionales('preguntas_ia_sustentabilidad.json')];
+const adicionales = [...leerAdicionales('preguntas_adicionales.json'), ...leerAdicionales('preguntas_ia_sustentabilidad.json'), ...leerAdicionales('preguntas_farandula.json')];
 // Categoria agregada despues del banco original (informe y ensayos de circostudio.io).
-const CATEGORIAS_NUEVAS = ['IA y sustentabilidad'];
+const CATEGORIAS_NUEVAS = ['IA y sustentabilidad', 'Farándula argentina'];
 
 const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // El banco trae la respuesta correcta con punto final y casi todos los distractores sin punto: delataria la correcta.

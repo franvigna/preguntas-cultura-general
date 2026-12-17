@@ -25,6 +25,10 @@ function montar(repo = new RankingEnMemoria(), esAdmin = false) {
   return repo;
 }
 
+async function verSupervivencia(): Promise<void> {
+  fireEvent.click(await screen.findByRole('tab', { name: /Top supervivencia/ }));
+}
+
 function opcionesVisibles(): HTMLElement[] {
   return screen.queryAllByRole('button').filter((b) => /^\d /.test(b.textContent ?? ''));
 }
@@ -45,6 +49,7 @@ describe('reiniciar ranking', () => {
     const repo = new RankingEnMemoria();
     await repo.registrarResultado({ login: 'beto', nombre: 'Beto' }, { modo: 'Supervivencia', puntaje: 4, racha: 4, fecha: '2026-12-16T10:00:00Z' });
     montar(repo, true);
+    await verSupervivencia();
     expect(within(await screen.findByRole('table')).getByText('Beto')).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /Reiniciar ranking/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Reiniciar todo' }));
@@ -65,6 +70,7 @@ describe('detalle por categoría en el top', () => {
       },
     );
     montar(repo);
+    await verSupervivencia();
     const tabla = await screen.findByRole('table');
     fireEvent.click(within(tabla).getByRole('button', { name: /Beto/ }));
     const dialogo = await screen.findByRole('dialog', { name: 'Beto' });
@@ -82,6 +88,7 @@ describe('detalle por categoría en el top', () => {
     const repo = new RankingEnMemoria();
     await repo.registrarResultado({ login: 'beto', nombre: 'Beto' }, { modo: 'Supervivencia', puntaje: 2, racha: 2, fecha: '2026-12-16T10:00:00Z' });
     montar(repo);
+    await verSupervivencia();
     fireEvent.click(within(await screen.findByRole('table')).getByRole('button', { name: /Beto/ }));
     const dialogo = await screen.findByRole('dialog');
     expect(within(dialogo).getByText(/Todavía no hay datos por categoría/)).toBeTruthy();
@@ -211,6 +218,7 @@ describe('home', () => {
       await repo.registrarResultado({ login, nombre }, { modo: 'Supervivencia', puntaje: racha, racha, fecha: '2026-12-16T10:00:00Z' });
     }
     montar(repo);
+    await verSupervivencia();
     const partida = await screen.findByRole('button', { name: /Partida de 20/ });
     const superv = screen.getByRole('button', { name: /Modo Pileta/ });
     expect(partida.compareDocumentPosition(superv) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
@@ -268,5 +276,30 @@ describe('animaciones del feedback', () => {
     await screen.findByText(/Correcto/);
     expect(hay('sparkles')).toBe(true);
     expect(hay('splash')).toBe(false);
+  });
+});
+
+describe('ranking completo', () => {
+  it('muestra a todas las personas (no solo las 10 primeras) y el Top 20 preguntas va primero', async () => {
+    const repo = new RankingEnMemoria();
+    for (let i = 1; i <= 15; i++) {
+      await repo.registrarResultado(
+        { login: `p${i}@x.com`, nombre: `Persona${i}` },
+        { modo: 'Supervivencia', puntaje: i, racha: i, fecha: '2026-12-16T10:00:00Z' },
+      );
+      await repo.registrarResultado(
+        { login: `p${i}@x.com`, nombre: `Persona${i}` },
+        { modo: 'Partida20', puntaje: i, racha: 0, fecha: '2026-12-16T10:00:00Z' },
+      );
+    }
+    montar(repo);
+    const pestanias = await screen.findAllByRole('tab');
+    expect(pestanias.map((p) => p.textContent)).toEqual(['Top 20 preguntas', 'Top supervivencia']);
+    expect(pestanias[0].getAttribute('aria-selected')).toBe('true');
+    expect(within(await screen.findByRole('table')).getByText('Persona1')).toBeTruthy();
+    expect(within(screen.getByRole('table')).getAllByRole('row')).toHaveLength(16);
+    await verSupervivencia();
+    expect(within(screen.getByRole('table')).getAllByRole('row')).toHaveLength(16);
+    expect(within(screen.getByRole('table')).getByText('Persona1')).toBeTruthy();
   });
 });
