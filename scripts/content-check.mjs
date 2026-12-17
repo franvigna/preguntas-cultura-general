@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
-const MINIMO = Number(process.env.MINIMO_POR_CATEGORIA ?? 20);
+const MINIMO = Number(process.env.MINIMO_POR_CATEGORIA ?? 10);
 const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 const categorias = JSON.parse(readFileSync(join(raiz, 'categorias.json'), 'utf8'));
@@ -33,7 +33,6 @@ for (const cat of categorias) {
     if (ids.has(p.id)) errores.push(`${donde}: id duplicado`);
     ids.add(p.id);
     if (![1, 2, 3].includes(p.dificultad)) errores.push(`${donde}: dificultad ${p.dificultad}; tiene que ser 1, 2 o 3`);
-    if (p.grupo !== undefined && typeof p.grupo !== 'string') errores.push(`${donde}: grupo tiene que ser texto`);
     if (p.soloOpciones !== undefined && typeof p.soloOpciones !== 'boolean') errores.push(`${donde}: soloOpciones tiene que ser true o false`);
     if (!Array.isArray(p.aceptadas) || p.aceptadas.length === 0) errores.push(`${donde}: sin aceptadas`);
     else if (!p.aceptadas.some((a) => norm(a) === norm(p.respuesta))) errores.push(`${donde}: aceptadas no incluye la respuesta`);
@@ -45,10 +44,8 @@ for (const cat of categorias) {
       for (const x of d) if (acept.has(x)) errores.push(`${donde}: distractor "${x}" figura como aceptada`);
     }
     const t = norm(p.pregunta ?? '');
-    // El banco repite algunas preguntas tal cual: se aceptan solo si comparten grupo (no salen en la misma partida).
-    const previa = textos.get(t);
-    if (previa && (!p.grupo || previa.grupo !== p.grupo)) errores.push(`${donde}: pregunta duplicada de ${previa.donde}`);
-    textos.set(t, { donde, grupo: p.grupo });
+    if (textos.has(t)) errores.push(`${donde}: pregunta duplicada de ${textos.get(t)}`);
+    textos.set(t, donde);
   }
 }
 

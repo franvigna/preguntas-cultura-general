@@ -28,33 +28,13 @@ const AJUSTES = {
   },
   'CG-005': { aceptadas: ['Fangio'] },
   'CG-006': { aceptadas: ['Básquet', 'Basket', 'Básquetbol', 'Baloncesto'] },
-  'CG-008': { aceptadas: ['5'] },
-  'CG-009': { aceptadas: ['Río'] },
   'CG-010': { aceptadas: ['Argentina'] },
-  'CG-011': { aceptadas: ['Cameron'] },
-  'CG-012': { aceptadas: ['Depp'] },
   'CG-014': { aceptadas: ['Beatles'] },
-  'CG-015': { aceptadas: ['Cranston'] },
   'CG-018': { aceptadas: ['Jackson'] },
   'CG-019': { aceptadas: ['La guerra de las galaxias'] },
-  'CG-024': { aceptadas: ['Egipto', 'Antiguo Egipto', 'Egipcia', 'Egipcios', 'La civilización egipcia'] },
-  'CG-025': { aceptadas: ['Armstrong'] },
-  'CG-028': { aceptadas: ['Napoleón'] },
-  'CG-034': { aceptadas: ['Monte Everest'] },
-  'CG-035': { aceptadas: ['23', 'Veintitrés'], distractores: ['21 provincias', '22 provincias', '24 provincias'] },
-  'CG-036': { aceptadas: ['Sáhara'] },
-  'CG-038': { aceptadas: ['Pacífico'] },
-  'CG-039': { aceptadas: ['Brasil y Argentina'] },
-  'CG-044': { aceptadas: ['CO2', 'Anhídrido carbónico'] },
-  'CG-045': { aceptadas: ['Einstein'] },
-  'CG-047': { aceptadas: ['Darwin'] },
-  'CG-050': { aceptadas: ['Sputnik'], distractores: ['Explorer 1', 'Telstar 1', 'Luna 1'] },
   'CG-051': { aceptadas: ['Francia'] },
   'CG-054': { aceptadas: ['Open AI'] },
   'CG-055': { aceptadas: ['EE. UU.', 'EEUU', 'USA'] },
-  'CG-063': { aceptadas: ['Messi'] },
-  'CG-064': { aceptadas: ['Fangio'] },
-  'CG-065': { aceptadas: ['Básquet', 'Basket', 'Básquetbol', 'Baloncesto'] },
   'CG-067': { aceptadas: ['5'] },
   'CG-068': { aceptadas: ['Río'] },
   'CG-074': { aceptadas: ['Mercury'] },
@@ -87,8 +67,6 @@ const AJUSTES = {
   'CG-117': { aceptadas: ['Brasil y Argentina'] },
   'CG-119': { aceptadas: ['Los Andes', 'Cordillera de los Andes'] },
   'CG-120': { aceptadas: ['Kenya'] },
-  // Los distractores traian el nombre del elemento entre parentesis, y uno era "Au (oro)": otra correcta.
-  'CG-121': { distractores: ['Na', 'Cu', 'Ag'] },
   'CG-124': { aceptadas: ['CO2', 'Anhídrido carbónico'] },
   'CG-125': { aceptadas: ['Einstein'] },
   'CG-127': { aceptadas: ['Darwin'] },
@@ -132,26 +110,28 @@ const AJUSTES = {
 };
 
 /**
- * El banco repite varios hechos con otra redaccion (por ejemplo CG-001 y CG-061).
- * Se cargan todas, pero dentro de una misma partida no sale el mismo hecho dos veces.
+ * El banco repite 42 hechos con otra redaccion (12 con el texto identico). Se descarta una de
+ * cada par y queda la de mejores distractores o texto mas preciso. Entre parentesis, la que queda.
  */
-const MISMO_HECHO = [
-  ['CG-001', 'CG-061'], ['CG-003', 'CG-063'], ['CG-005', 'CG-064'], ['CG-006', 'CG-065'], ['CG-007', 'CG-066'],
-  ['CG-008', 'CG-067'], ['CG-009', 'CG-068'], ['CG-053', 'CG-070'], ['CG-011', 'CG-093'], ['CG-012', 'CG-094'],
-  ['CG-013', 'CG-095'], ['CG-015', 'CG-096'], ['CG-021', 'CG-097'], ['CG-022', 'CG-098'], ['CG-023', 'CG-099'],
-  ['CG-024', 'CG-100'], ['CG-025', 'CG-101'], ['CG-026', 'CG-102'], ['CG-027', 'CG-103'], ['CG-028', 'CG-104'],
-  ['CG-029', 'CG-105'], ['CG-030', 'CG-106'], ['CG-031', 'CG-109'], ['CG-032', 'CG-110'], ['CG-033', 'CG-111'],
-  ['CG-034', 'CG-112'], ['CG-035', 'CG-113'], ['CG-036', 'CG-114'], ['CG-037', 'CG-115'], ['CG-038', 'CG-116'],
-  ['CG-039', 'CG-117'], ['CG-040', 'CG-118'], ['CG-041', 'CG-121'], ['CG-042', 'CG-122'], ['CG-043', 'CG-123'],
-  ['CG-044', 'CG-124'], ['CG-045', 'CG-125'], ['CG-046', 'CG-126'], ['CG-047', 'CG-127'], ['CG-048', 'CG-128'],
-  ['CG-049', 'CG-129'], ['CG-050', 'CG-130'],
-];
-const grupoDe = new Map(MISMO_HECHO.flatMap((ids) => ids.map((id) => [id, ids[0]])));
+const REPETIDAS = new Set([
+  'CG-001', // (061)
+  'CG-063', 'CG-064', 'CG-065', // (003, 005, 006)
+  'CG-007', 'CG-008', 'CG-009', // (066, 067, 068)
+  'CG-053', // (070)
+  'CG-011', 'CG-012', 'CG-095', 'CG-015', // (093, 094, 013, 096)
+  'CG-097', 'CG-022', 'CG-099', 'CG-024', 'CG-025', // (021, 098, 023, 100, 101)
+  'CG-102', 'CG-027', 'CG-028', 'CG-029', 'CG-030', // (026, 103, 104, 105, 106)
+  'CG-031', 'CG-110', 'CG-111', 'CG-034', 'CG-035', // (109, 032, 033, 112, 113)
+  'CG-036', 'CG-115', 'CG-038', 'CG-039', 'CG-118', // (114, 037, 116, 117, 040)
+  'CG-121', 'CG-122', 'CG-123', 'CG-044', 'CG-045', // (041, 042, 043, 124, 125)
+  'CG-126', 'CG-047', 'CG-048', 'CG-129', 'CG-050', // (046, 127, 128, 049, 130)
+]);
 
 const categorias = banco.categorias.map((nombre) => ({ id: slug(nombre), nombre, corto: nombre, color: '#A8CF45', icono: '' }));
 const porCategoria = new Map(categorias.map((c) => [c.id, []]));
 
 for (const p of banco.preguntas) {
+  if (REPETIDAS.has(p.id)) continue;
   const aj = AJUSTES[p.id] ?? {};
   const cat = slug(p.categoria);
   if (!porCategoria.has(cat)) throw new Error(`${p.id}: categoria desconocida "${p.categoria}"`);
@@ -168,7 +148,6 @@ for (const p of banco.preguntas) {
     distractores,
     dificultad,
   };
-  if (grupoDe.has(p.id)) pregunta.grupo = grupoDe.get(p.id);
   if (aj.soloOpciones) pregunta.soloOpciones = true;
   porCategoria.get(cat).push(pregunta);
 }
@@ -180,4 +159,5 @@ for (const [id, preguntas] of porCategoria) {
   writeFileSync(join(dirPreguntas, `${id}.json`), `${JSON.stringify(preguntas, null, 2)}\n`);
 }
 writeFileSync(join(raiz, 'content', 'categorias.json'), `${JSON.stringify(categorias, null, 2)}\n`);
-console.log(`✓ ${banco.preguntas.length} preguntas importadas en ${categorias.length} categorias.`);
+const total = [...porCategoria.values()].reduce((n, ps) => n + ps.length, 0);
+console.log(`✓ ${total} preguntas importadas (${REPETIDAS.size} repetidas descartadas) en ${categorias.length} categorias.`);

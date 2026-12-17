@@ -1,21 +1,5 @@
 [
   {
-    "id": "CG-001",
-    "categoria": "deportes",
-    "pregunta": "¿Qué selección ganó el primer Mundial de fútbol, disputado en 1930?",
-    "respuesta": "Uruguay",
-    "aceptadas": [
-      "Uruguay"
-    ],
-    "distractores": [
-      "Argentina",
-      "Portugal",
-      "Alemania"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-001"
-  },
-  {
     "id": "CG-002",
     "categoria": "deportes",
     "pregunta": "¿Qué país organizó el Mundial de fútbol de 2014?",
@@ -44,8 +28,7 @@
       "Luis Suárez",
       "Neymar"
     ],
-    "dificultad": 1,
-    "grupo": "CG-003"
+    "dificultad": 1
   },
   {
     "id": "CG-004",
@@ -78,8 +61,7 @@
       "Max Verstappen",
       "Michael Schumacher"
     ],
-    "dificultad": 1,
-    "grupo": "CG-005"
+    "dificultad": 1
   },
   {
     "id": "CG-006",
@@ -97,58 +79,7 @@
       "Rugby",
       "Fútbol"
     ],
-    "dificultad": 1,
-    "grupo": "CG-006"
-  },
-  {
-    "id": "CG-007",
-    "categoria": "deportes",
-    "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
-    "respuesta": "Sudáfrica",
-    "aceptadas": [
-      "Sudáfrica"
-    ],
-    "distractores": [
-      "Noruega",
-      "Italia",
-      "Suiza"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-007"
-  },
-  {
-    "id": "CG-008",
-    "categoria": "deportes",
-    "pregunta": "¿Cuántos jugadores de cada equipo hay en cancha en un partido de básquetbol?",
-    "respuesta": "Cinco",
-    "aceptadas": [
-      "Cinco",
-      "5"
-    ],
-    "distractores": [
-      "Seis",
-      "Once",
-      "Ocho"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-008"
-  },
-  {
-    "id": "CG-009",
-    "categoria": "deportes",
-    "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de 2016?",
-    "respuesta": "Río de Janeiro",
-    "aceptadas": [
-      "Río de Janeiro",
-      "Río"
-    ],
-    "distractores": [
-      "Osaka",
-      "Wellington",
-      "París"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-009"
+    "dificultad": 1
   },
   {
     "id": "CG-010",
@@ -179,8 +110,7 @@
       "Italia",
       "Suecia"
     ],
-    "dificultad": 2,
-    "grupo": "CG-001"
+    "dificultad": 2
   },
   {
     "id": "CG-062",
@@ -198,59 +128,6 @@
     "dificultad": 2
   },
   {
-    "id": "CG-063",
-    "categoria": "deportes",
-    "pregunta": "¿Qué futbolista argentino es el máximo goleador histórico de la selección masculina mayor?",
-    "respuesta": "Lionel Messi",
-    "aceptadas": [
-      "Lionel Messi",
-      "Messi"
-    ],
-    "distractores": [
-      "Kylian Mbappé",
-      "Luis Suárez",
-      "Pelé"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-003"
-  },
-  {
-    "id": "CG-064",
-    "categoria": "deportes",
-    "pregunta": "¿Qué piloto argentino ganó cinco campeonatos mundiales de Fórmula 1?",
-    "respuesta": "Juan Manuel Fangio",
-    "aceptadas": [
-      "Juan Manuel Fangio",
-      "Fangio"
-    ],
-    "distractores": [
-      "Michael Schumacher",
-      "Ayrton Senna",
-      "Alain Prost"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-005"
-  },
-  {
-    "id": "CG-065",
-    "categoria": "deportes",
-    "pregunta": "¿En qué deporte se destacó la llamada Generación Dorada argentina?",
-    "respuesta": "Básquetbol",
-    "aceptadas": [
-      "Básquetbol",
-      "Básquet",
-      "Basket",
-      "Baloncesto"
-    ],
-    "distractores": [
-      "Fútbol",
-      "Rugby",
-      "Atletismo"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-006"
-  },
-  {
     "id": "CG-066",
     "categoria": "deportes",
     "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
@@ -263,8 +140,7 @@
       "España",
       "Chile"
     ],
-    "dificultad": 2,
-    "grupo": "CG-007"
+    "dificultad": 2
   },
   {
     "id": "CG-067",
@@ -280,8 +156,7 @@
       "Once",
       "Doce"
     ],
-    "dificultad": 2,
-    "grupo": "CG-008"
+    "dificultad": 2
   },
   {
     "id": "CG-068",
@@ -297,8 +172,7 @@
       "Tokio",
       "Roma"
     ],
-    "dificultad": 2,
-    "grupo": "CG-009"
+    "dificultad": 2
   },
   {
     "id": "CG-069",
@@ -328,8 +202,7 @@
       "Inglaterra",
       "Portugal"
     ],
-    "dificultad": 2,
-    "grupo": "CG-053"
+    "dificultad": 2
   },
   {
     "id": "CG-071",

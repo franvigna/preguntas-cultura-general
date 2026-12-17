@@ -12,24 +12,7 @@
       "1879",
       "1789"
     ],
-    "dificultad": 1,
-    "grupo": "CG-021"
-  },
-  {
-    "id": "CG-022",
-    "categoria": "historia",
-    "pregunta": "¿Quién cruzó los Andes para liberar Chile y Perú?",
-    "respuesta": "José de San Martín",
-    "aceptadas": [
-      "José de San Martín"
-    ],
-    "distractores": [
-      "Abraham Lincoln",
-      "Cristóbal Colón",
-      "Isabel I de Inglaterra"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-022"
+    "dificultad": 1
   },
   {
     "id": "CG-023",
@@ -44,46 +27,7 @@
       "1789",
       "1991"
     ],
-    "dificultad": 1,
-    "grupo": "CG-023"
-  },
-  {
-    "id": "CG-024",
-    "categoria": "historia",
-    "pregunta": "¿Qué civilización construyó las pirámides de Guiza?",
-    "respuesta": "La civilización del Antiguo Egipto",
-    "aceptadas": [
-      "La civilización del Antiguo Egipto",
-      "Egipto",
-      "Antiguo Egipto",
-      "Egipcia",
-      "Egipcios",
-      "La civilización egipcia"
-    ],
-    "distractores": [
-      "La civilización griega",
-      "La civilización azteca",
-      "La civilización sumeria"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-024"
-  },
-  {
-    "id": "CG-025",
-    "categoria": "historia",
-    "pregunta": "¿Quién fue el primer hombre en pisar la Luna?",
-    "respuesta": "Neil Armstrong",
-    "aceptadas": [
-      "Neil Armstrong",
-      "Armstrong"
-    ],
-    "distractores": [
-      "Cristóbal Colón",
-      "Cleopatra",
-      "Alejandro Magno"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-025"
+    "dificultad": 1
   },
   {
     "id": "CG-026",
@@ -98,89 +42,7 @@
       "1810",
       "1816"
     ],
-    "dificultad": 1,
-    "grupo": "CG-026"
-  },
-  {
-    "id": "CG-027",
-    "categoria": "historia",
-    "pregunta": "¿Qué barco se hundió en 1912 durante su viaje inaugural?",
-    "respuesta": "El Titanic",
-    "aceptadas": [
-      "El Titanic"
-    ],
-    "distractores": [
-      "El Bismarck",
-      "El Endeavour",
-      "El Lusitania"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-027"
-  },
-  {
-    "id": "CG-028",
-    "categoria": "historia",
-    "pregunta": "¿Quién fue el emperador francés derrotado en Waterloo?",
-    "respuesta": "Napoleón Bonaparte",
-    "aceptadas": [
-      "Napoleón Bonaparte",
-      "Napoleón"
-    ],
-    "distractores": [
-      "Winston Churchill",
-      "George Washington",
-      "José de San Martín"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-028"
-  },
-  {
-    "id": "CG-029",
-    "categoria": "historia",
-    "pregunta": "¿Qué acontecimiento histórico comenzó en Francia en 1789?",
-    "respuesta": "La Revolución francesa",
-    "aceptadas": [
-      "La Revolución francesa"
-    ],
-    "distractores": [
-      "La caída del Imperio romano de Occidente",
-      "La Revolución rusa",
-      "La Revolución mexicana"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-029"
-  },
-  {
-    "id": "CG-030",
-    "categoria": "historia",
-    "pregunta": "¿En qué año ocurrió la Revolución de Mayo?",
-    "respuesta": "1810",
-    "aceptadas": [
-      "1810"
-    ],
-    "distractores": [
-      "1918",
-      "1821",
-      "1945"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-030"
-  },
-  {
-    "id": "CG-097",
-    "categoria": "historia",
-    "pregunta": "¿En qué año declaró Argentina su independencia?",
-    "respuesta": "1816",
-    "aceptadas": [
-      "1816"
-    ],
-    "distractores": [
-      "2001",
-      "1918",
-      "1969"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-021"
+    "dificultad": 1
   },
   {
     "id": "CG-098",
@@ -195,24 +57,7 @@
       "Julio César",
       "Cristóbal Colón"
     ],
-    "dificultad": 2,
-    "grupo": "CG-022"
-  },
-  {
-    "id": "CG-099",
-    "categoria": "historia",
-    "pregunta": "¿En qué año comenzó la Segunda Guerra Mundial?",
-    "respuesta": "1939",
-    "aceptadas": [
-      "1939"
-    ],
-    "distractores": [
-      "1816",
-      "1945",
-      "1776"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-023"
+    "dificultad": 2
   },
   {
     "id": "CG-100",
@@ -231,8 +76,7 @@
       "La civilización maya",
       "La civilización romana"
     ],
-    "dificultad": 2,
-    "grupo": "CG-024"
+    "dificultad": 2
   },
   {
     "id": "CG-101",
@@ -248,24 +92,7 @@
       "Simón Bolívar",
       "Abraham Lincoln"
     ],
-    "dificultad": 2,
-    "grupo": "CG-025"
-  },
-  {
-    "id": "CG-102",
-    "categoria": "historia",
-    "pregunta": "¿En qué año cayó el Muro de Berlín?",
-    "respuesta": "1989",
-    "aceptadas": [
-      "1989"
-    ],
-    "distractores": [
-      "1810",
-      "1939",
-      "1816"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-026"
+    "dificultad": 2
   },
   {
     "id": "CG-103",
@@ -280,8 +107,7 @@
       "El Santa María",
       "El Lusitania"
     ],
-    "dificultad": 2,
-    "grupo": "CG-027"
+    "dificultad": 2
   },
   {
     "id": "CG-104",
@@ -297,8 +123,7 @@
       "Francisco I de Francia",
       "Carlos X de Francia"
     ],
-    "dificultad": 2,
-    "grupo": "CG-028"
+    "dificultad": 2
   },
   {
     "id": "CG-105",
@@ -313,8 +138,7 @@
       "La Revolución rusa",
       "La Revolución de Mayo"
     ],
-    "dificultad": 2,
-    "grupo": "CG-029"
+    "dificultad": 2
   },
   {
     "id": "CG-106",
@@ -329,8 +153,7 @@
       "1816",
       "1945"
     ],
-    "dificultad": 2,
-    "grupo": "CG-030"
+    "dificultad": 2
   },
   {
     "id": "CG-107",

@@ -1,39 +1,5 @@
 [
   {
-    "id": "CG-011",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Quién dirigió la película Titanic (1997)?",
-    "respuesta": "James Cameron",
-    "aceptadas": [
-      "James Cameron",
-      "Cameron"
-    ],
-    "distractores": [
-      "Peter Jackson",
-      "Quentin Tarantino",
-      "Ridley Scott"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-011"
-  },
-  {
-    "id": "CG-012",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Qué actor interpretó a Jack Sparrow en Piratas del Caribe?",
-    "respuesta": "Johnny Depp",
-    "aceptadas": [
-      "Johnny Depp",
-      "Depp"
-    ],
-    "distractores": [
-      "Harrison Ford",
-      "Matt LeBlanc",
-      "Al Pacino"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-012"
-  },
-  {
     "id": "CG-013",
     "categoria": "entretenimiento",
     "pregunta": "¿Cómo se llama el café donde se reúnen los protagonistas de Friends?",
@@ -46,8 +12,7 @@
       "Café Nervosa",
       "The Peach Pit"
     ],
-    "dificultad": 1,
-    "grupo": "CG-013"
+    "dificultad": 1
   },
   {
     "id": "CG-014",
@@ -64,23 +29,6 @@
       "Soda Stereo"
     ],
     "dificultad": 1
-  },
-  {
-    "id": "CG-015",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Quién interpretó a Walter White en Breaking Bad?",
-    "respuesta": "Bryan Cranston",
-    "aceptadas": [
-      "Bryan Cranston",
-      "Cranston"
-    ],
-    "distractores": [
-      "Johnny Depp",
-      "Harrison Ford",
-      "Robert De Niro"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-015"
   },
   {
     "id": "CG-016",
@@ -488,8 +436,7 @@
       "George Lucas",
       "Steven Spielberg"
     ],
-    "dificultad": 2,
-    "grupo": "CG-011"
+    "dificultad": 2
   },
   {
     "id": "CG-094",
@@ -505,24 +452,7 @@
       "Tom Hanks",
       "Al Pacino"
     ],
-    "dificultad": 2,
-    "grupo": "CG-012"
-  },
-  {
-    "id": "CG-095",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Cómo se llama la cafetería donde se reúnen los protagonistas de Friends?",
-    "respuesta": "Central Perk",
-    "aceptadas": [
-      "Central Perk"
-    ],
-    "distractores": [
-      "The Bronze",
-      "Monk's Café",
-      "MacLaren's Pub"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-013"
+    "dificultad": 2
   },
   {
     "id": "CG-096",
@@ -538,7 +468,6 @@
       "Al Pacino",
       "David Schwimmer"
     ],
-    "dificultad": 2,
-    "grupo": "CG-015"
+    "dificultad": 2
   }
 ]

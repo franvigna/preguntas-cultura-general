@@ -48,22 +48,6 @@ export const CATEGORIAS: readonly Categoria[] = [
 
 export const PREGUNTAS: readonly Pregunta[] = [
   {
-    "id": "CG-001",
-    "categoria": "deportes",
-    "pregunta": "¿Qué selección ganó el primer Mundial de fútbol, disputado en 1930?",
-    "respuesta": "Uruguay",
-    "aceptadas": [
-      "Uruguay"
-    ],
-    "distractores": [
-      "Argentina",
-      "Portugal",
-      "Alemania"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-001"
-  },
-  {
     "id": "CG-002",
     "categoria": "deportes",
     "pregunta": "¿Qué país organizó el Mundial de fútbol de 2014?",
@@ -92,8 +76,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Luis Suárez",
       "Neymar"
     ],
-    "dificultad": 1,
-    "grupo": "CG-003"
+    "dificultad": 1
   },
   {
     "id": "CG-004",
@@ -126,8 +109,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Max Verstappen",
       "Michael Schumacher"
     ],
-    "dificultad": 1,
-    "grupo": "CG-005"
+    "dificultad": 1
   },
   {
     "id": "CG-006",
@@ -145,58 +127,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Rugby",
       "Fútbol"
     ],
-    "dificultad": 1,
-    "grupo": "CG-006"
-  },
-  {
-    "id": "CG-007",
-    "categoria": "deportes",
-    "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
-    "respuesta": "Sudáfrica",
-    "aceptadas": [
-      "Sudáfrica"
-    ],
-    "distractores": [
-      "Noruega",
-      "Italia",
-      "Suiza"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-007"
-  },
-  {
-    "id": "CG-008",
-    "categoria": "deportes",
-    "pregunta": "¿Cuántos jugadores de cada equipo hay en cancha en un partido de básquetbol?",
-    "respuesta": "Cinco",
-    "aceptadas": [
-      "Cinco",
-      "5"
-    ],
-    "distractores": [
-      "Seis",
-      "Once",
-      "Ocho"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-008"
-  },
-  {
-    "id": "CG-009",
-    "categoria": "deportes",
-    "pregunta": "¿En qué ciudad se celebraron los Juegos Olímpicos de 2016?",
-    "respuesta": "Río de Janeiro",
-    "aceptadas": [
-      "Río de Janeiro",
-      "Río"
-    ],
-    "distractores": [
-      "Osaka",
-      "Wellington",
-      "París"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-009"
+    "dificultad": 1
   },
   {
     "id": "CG-010",
@@ -227,8 +158,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Italia",
       "Suecia"
     ],
-    "dificultad": 2,
-    "grupo": "CG-001"
+    "dificultad": 2
   },
   {
     "id": "CG-062",
@@ -246,59 +176,6 @@ export const PREGUNTAS: readonly Pregunta[] = [
     "dificultad": 2
   },
   {
-    "id": "CG-063",
-    "categoria": "deportes",
-    "pregunta": "¿Qué futbolista argentino es el máximo goleador histórico de la selección masculina mayor?",
-    "respuesta": "Lionel Messi",
-    "aceptadas": [
-      "Lionel Messi",
-      "Messi"
-    ],
-    "distractores": [
-      "Kylian Mbappé",
-      "Luis Suárez",
-      "Pelé"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-003"
-  },
-  {
-    "id": "CG-064",
-    "categoria": "deportes",
-    "pregunta": "¿Qué piloto argentino ganó cinco campeonatos mundiales de Fórmula 1?",
-    "respuesta": "Juan Manuel Fangio",
-    "aceptadas": [
-      "Juan Manuel Fangio",
-      "Fangio"
-    ],
-    "distractores": [
-      "Michael Schumacher",
-      "Ayrton Senna",
-      "Alain Prost"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-005"
-  },
-  {
-    "id": "CG-065",
-    "categoria": "deportes",
-    "pregunta": "¿En qué deporte se destacó la llamada Generación Dorada argentina?",
-    "respuesta": "Básquetbol",
-    "aceptadas": [
-      "Básquetbol",
-      "Básquet",
-      "Basket",
-      "Baloncesto"
-    ],
-    "distractores": [
-      "Fútbol",
-      "Rugby",
-      "Atletismo"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-006"
-  },
-  {
     "id": "CG-066",
     "categoria": "deportes",
     "pregunta": "¿Qué país ganó el Mundial de rugby de 2023?",
@@ -311,8 +188,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "España",
       "Chile"
     ],
-    "dificultad": 2,
-    "grupo": "CG-007"
+    "dificultad": 2
   },
   {
     "id": "CG-067",
@@ -328,8 +204,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Once",
       "Doce"
     ],
-    "dificultad": 2,
-    "grupo": "CG-008"
+    "dificultad": 2
   },
   {
     "id": "CG-068",
@@ -345,8 +220,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Tokio",
       "Roma"
     ],
-    "dificultad": 2,
-    "grupo": "CG-009"
+    "dificultad": 2
   },
   {
     "id": "CG-069",
@@ -376,8 +250,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Inglaterra",
       "Portugal"
     ],
-    "dificultad": 2,
-    "grupo": "CG-053"
+    "dificultad": 2
   },
   {
     "id": "CG-071",
@@ -410,40 +283,6 @@ export const PREGUNTAS: readonly Pregunta[] = [
     "dificultad": 2
   },
   {
-    "id": "CG-011",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Quién dirigió la película Titanic (1997)?",
-    "respuesta": "James Cameron",
-    "aceptadas": [
-      "James Cameron",
-      "Cameron"
-    ],
-    "distractores": [
-      "Peter Jackson",
-      "Quentin Tarantino",
-      "Ridley Scott"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-011"
-  },
-  {
-    "id": "CG-012",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Qué actor interpretó a Jack Sparrow en Piratas del Caribe?",
-    "respuesta": "Johnny Depp",
-    "aceptadas": [
-      "Johnny Depp",
-      "Depp"
-    ],
-    "distractores": [
-      "Harrison Ford",
-      "Matt LeBlanc",
-      "Al Pacino"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-012"
-  },
-  {
     "id": "CG-013",
     "categoria": "entretenimiento",
     "pregunta": "¿Cómo se llama el café donde se reúnen los protagonistas de Friends?",
@@ -456,8 +295,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Café Nervosa",
       "The Peach Pit"
     ],
-    "dificultad": 1,
-    "grupo": "CG-013"
+    "dificultad": 1
   },
   {
     "id": "CG-014",
@@ -474,23 +312,6 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Soda Stereo"
     ],
     "dificultad": 1
-  },
-  {
-    "id": "CG-015",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Quién interpretó a Walter White en Breaking Bad?",
-    "respuesta": "Bryan Cranston",
-    "aceptadas": [
-      "Bryan Cranston",
-      "Cranston"
-    ],
-    "distractores": [
-      "Johnny Depp",
-      "Harrison Ford",
-      "Robert De Niro"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-015"
   },
   {
     "id": "CG-016",
@@ -898,8 +719,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "George Lucas",
       "Steven Spielberg"
     ],
-    "dificultad": 2,
-    "grupo": "CG-011"
+    "dificultad": 2
   },
   {
     "id": "CG-094",
@@ -915,24 +735,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Tom Hanks",
       "Al Pacino"
     ],
-    "dificultad": 2,
-    "grupo": "CG-012"
-  },
-  {
-    "id": "CG-095",
-    "categoria": "entretenimiento",
-    "pregunta": "¿Cómo se llama la cafetería donde se reúnen los protagonistas de Friends?",
-    "respuesta": "Central Perk",
-    "aceptadas": [
-      "Central Perk"
-    ],
-    "distractores": [
-      "The Bronze",
-      "Monk's Café",
-      "MacLaren's Pub"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-013"
+    "dificultad": 2
   },
   {
     "id": "CG-096",
@@ -948,8 +751,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Al Pacino",
       "David Schwimmer"
     ],
-    "dificultad": 2,
-    "grupo": "CG-015"
+    "dificultad": 2
   },
   {
     "id": "CG-021",
@@ -964,24 +766,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "1879",
       "1789"
     ],
-    "dificultad": 1,
-    "grupo": "CG-021"
-  },
-  {
-    "id": "CG-022",
-    "categoria": "historia",
-    "pregunta": "¿Quién cruzó los Andes para liberar Chile y Perú?",
-    "respuesta": "José de San Martín",
-    "aceptadas": [
-      "José de San Martín"
-    ],
-    "distractores": [
-      "Abraham Lincoln",
-      "Cristóbal Colón",
-      "Isabel I de Inglaterra"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-022"
+    "dificultad": 1
   },
   {
     "id": "CG-023",
@@ -996,46 +781,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "1789",
       "1991"
     ],
-    "dificultad": 1,
-    "grupo": "CG-023"
-  },
-  {
-    "id": "CG-024",
-    "categoria": "historia",
-    "pregunta": "¿Qué civilización construyó las pirámides de Guiza?",
-    "respuesta": "La civilización del Antiguo Egipto",
-    "aceptadas": [
-      "La civilización del Antiguo Egipto",
-      "Egipto",
-      "Antiguo Egipto",
-      "Egipcia",
-      "Egipcios",
-      "La civilización egipcia"
-    ],
-    "distractores": [
-      "La civilización griega",
-      "La civilización azteca",
-      "La civilización sumeria"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-024"
-  },
-  {
-    "id": "CG-025",
-    "categoria": "historia",
-    "pregunta": "¿Quién fue el primer hombre en pisar la Luna?",
-    "respuesta": "Neil Armstrong",
-    "aceptadas": [
-      "Neil Armstrong",
-      "Armstrong"
-    ],
-    "distractores": [
-      "Cristóbal Colón",
-      "Cleopatra",
-      "Alejandro Magno"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-025"
+    "dificultad": 1
   },
   {
     "id": "CG-026",
@@ -1050,89 +796,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "1810",
       "1816"
     ],
-    "dificultad": 1,
-    "grupo": "CG-026"
-  },
-  {
-    "id": "CG-027",
-    "categoria": "historia",
-    "pregunta": "¿Qué barco se hundió en 1912 durante su viaje inaugural?",
-    "respuesta": "El Titanic",
-    "aceptadas": [
-      "El Titanic"
-    ],
-    "distractores": [
-      "El Bismarck",
-      "El Endeavour",
-      "El Lusitania"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-027"
-  },
-  {
-    "id": "CG-028",
-    "categoria": "historia",
-    "pregunta": "¿Quién fue el emperador francés derrotado en Waterloo?",
-    "respuesta": "Napoleón Bonaparte",
-    "aceptadas": [
-      "Napoleón Bonaparte",
-      "Napoleón"
-    ],
-    "distractores": [
-      "Winston Churchill",
-      "George Washington",
-      "José de San Martín"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-028"
-  },
-  {
-    "id": "CG-029",
-    "categoria": "historia",
-    "pregunta": "¿Qué acontecimiento histórico comenzó en Francia en 1789?",
-    "respuesta": "La Revolución francesa",
-    "aceptadas": [
-      "La Revolución francesa"
-    ],
-    "distractores": [
-      "La caída del Imperio romano de Occidente",
-      "La Revolución rusa",
-      "La Revolución mexicana"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-029"
-  },
-  {
-    "id": "CG-030",
-    "categoria": "historia",
-    "pregunta": "¿En qué año ocurrió la Revolución de Mayo?",
-    "respuesta": "1810",
-    "aceptadas": [
-      "1810"
-    ],
-    "distractores": [
-      "1918",
-      "1821",
-      "1945"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-030"
-  },
-  {
-    "id": "CG-097",
-    "categoria": "historia",
-    "pregunta": "¿En qué año declaró Argentina su independencia?",
-    "respuesta": "1816",
-    "aceptadas": [
-      "1816"
-    ],
-    "distractores": [
-      "2001",
-      "1918",
-      "1969"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-021"
+    "dificultad": 1
   },
   {
     "id": "CG-098",
@@ -1147,24 +811,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Julio César",
       "Cristóbal Colón"
     ],
-    "dificultad": 2,
-    "grupo": "CG-022"
-  },
-  {
-    "id": "CG-099",
-    "categoria": "historia",
-    "pregunta": "¿En qué año comenzó la Segunda Guerra Mundial?",
-    "respuesta": "1939",
-    "aceptadas": [
-      "1939"
-    ],
-    "distractores": [
-      "1816",
-      "1945",
-      "1776"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-023"
+    "dificultad": 2
   },
   {
     "id": "CG-100",
@@ -1183,8 +830,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "La civilización maya",
       "La civilización romana"
     ],
-    "dificultad": 2,
-    "grupo": "CG-024"
+    "dificultad": 2
   },
   {
     "id": "CG-101",
@@ -1200,24 +846,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Simón Bolívar",
       "Abraham Lincoln"
     ],
-    "dificultad": 2,
-    "grupo": "CG-025"
-  },
-  {
-    "id": "CG-102",
-    "categoria": "historia",
-    "pregunta": "¿En qué año cayó el Muro de Berlín?",
-    "respuesta": "1989",
-    "aceptadas": [
-      "1989"
-    ],
-    "distractores": [
-      "1810",
-      "1939",
-      "1816"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-026"
+    "dificultad": 2
   },
   {
     "id": "CG-103",
@@ -1232,8 +861,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "El Santa María",
       "El Lusitania"
     ],
-    "dificultad": 2,
-    "grupo": "CG-027"
+    "dificultad": 2
   },
   {
     "id": "CG-104",
@@ -1249,8 +877,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Francisco I de Francia",
       "Carlos X de Francia"
     ],
-    "dificultad": 2,
-    "grupo": "CG-028"
+    "dificultad": 2
   },
   {
     "id": "CG-105",
@@ -1265,8 +892,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "La Revolución rusa",
       "La Revolución de Mayo"
     ],
-    "dificultad": 2,
-    "grupo": "CG-029"
+    "dificultad": 2
   },
   {
     "id": "CG-106",
@@ -1281,8 +907,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "1816",
       "1945"
     ],
-    "dificultad": 2,
-    "grupo": "CG-030"
+    "dificultad": 2
   },
   {
     "id": "CG-107",
@@ -1322,22 +947,6 @@ export const PREGUNTAS: readonly Pregunta[] = [
     "dificultad": 2
   },
   {
-    "id": "CG-031",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es el país más extenso del mundo?",
-    "respuesta": "Rusia",
-    "aceptadas": [
-      "Rusia"
-    ],
-    "distractores": [
-      "Canadá",
-      "China",
-      "Estados Unidos"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-031"
-  },
-  {
     "id": "CG-032",
     "categoria": "geografia",
     "pregunta": "¿Cuál es la capital de Australia?",
@@ -1350,8 +959,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Bombay",
       "Toronto"
     ],
-    "dificultad": 1,
-    "grupo": "CG-032"
+    "dificultad": 1
   },
   {
     "id": "CG-033",
@@ -1366,60 +974,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "El Nilo",
       "El Misisipi"
     ],
-    "dificultad": 1,
-    "grupo": "CG-033"
-  },
-  {
-    "id": "CG-034",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
-    "respuesta": "El Everest",
-    "aceptadas": [
-      "El Everest",
-      "Monte Everest"
-    ],
-    "distractores": [
-      "El Kilimanjaro",
-      "El Denali",
-      "El Makalu"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-034"
-  },
-  {
-    "id": "CG-035",
-    "categoria": "geografia",
-    "pregunta": "¿Cuántas provincias tiene Argentina?",
-    "respuesta": "23 provincias",
-    "aceptadas": [
-      "23 provincias",
-      "23",
-      "Veintitrés"
-    ],
-    "distractores": [
-      "21 provincias",
-      "22 provincias",
-      "24 provincias"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-035"
-  },
-  {
-    "id": "CG-036",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es el desierto cálido más grande del mundo?",
-    "respuesta": "El Sahara",
-    "aceptadas": [
-      "El Sahara",
-      "Sáhara"
-    ],
-    "distractores": [
-      "El Gobi",
-      "El Atacama",
-      "El Kalahari"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-036"
+    "dificultad": 1
   },
   {
     "id": "CG-037",
@@ -1434,42 +989,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Grecia",
       "Portugal"
     ],
-    "dificultad": 1,
-    "grupo": "CG-037"
-  },
-  {
-    "id": "CG-038",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es el océano más grande del planeta?",
-    "respuesta": "El océano Pacífico",
-    "aceptadas": [
-      "El océano Pacífico",
-      "Pacífico"
-    ],
-    "distractores": [
-      "El océano Índico",
-      "El océano Ártico",
-      "El océano Antártico"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-038"
-  },
-  {
-    "id": "CG-039",
-    "categoria": "geografia",
-    "pregunta": "¿Qué países comparten las cataratas del Iguazú?",
-    "respuesta": "Argentina y Brasil",
-    "aceptadas": [
-      "Argentina y Brasil",
-      "Brasil y Argentina"
-    ],
-    "distractores": [
-      "Argentina y Chile",
-      "Chile y Perú",
-      "Argentina y Uruguay"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-039"
+    "dificultad": 1
   },
   {
     "id": "CG-040",
@@ -1484,8 +1004,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Melbourne",
       "Canberra"
     ],
-    "dificultad": 1,
-    "grupo": "CG-040"
+    "dificultad": 1
   },
   {
     "id": "CG-109",
@@ -1500,40 +1019,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "China",
       "Canadá"
     ],
-    "dificultad": 2,
-    "grupo": "CG-031"
-  },
-  {
-    "id": "CG-110",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la capital de Australia?",
-    "respuesta": "Canberra",
-    "aceptadas": [
-      "Canberra"
-    ],
-    "distractores": [
-      "Islamabad",
-      "Karachi",
-      "Wellington"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-032"
-  },
-  {
-    "id": "CG-111",
-    "categoria": "geografia",
-    "pregunta": "¿Qué río atraviesa París?",
-    "respuesta": "El Sena",
-    "aceptadas": [
-      "El Sena"
-    ],
-    "distractores": [
-      "El Ganges",
-      "El Yangtsé",
-      "El Tíber"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-033"
+    "dificultad": 2
   },
   {
     "id": "CG-112",
@@ -1549,8 +1035,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "El Denali",
       "El Makalu"
     ],
-    "dificultad": 2,
-    "grupo": "CG-034"
+    "dificultad": 2
   },
   {
     "id": "CG-113",
@@ -1567,8 +1052,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "25 provincias",
       "22 provincias"
     ],
-    "dificultad": 2,
-    "grupo": "CG-035"
+    "dificultad": 2
   },
   {
     "id": "CG-114",
@@ -1584,24 +1068,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "El desierto Arábigo",
       "El Gran Desierto de Victoria"
     ],
-    "dificultad": 2,
-    "grupo": "CG-036"
-  },
-  {
-    "id": "CG-115",
-    "categoria": "geografia",
-    "pregunta": "¿Qué país europeo tiene una forma que suele compararse con una bota?",
-    "respuesta": "Italia",
-    "aceptadas": [
-      "Italia"
-    ],
-    "distractores": [
-      "Brasil",
-      "Francia",
-      "Portugal"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-037"
+    "dificultad": 2
   },
   {
     "id": "CG-116",
@@ -1617,8 +1084,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "El océano Atlántico",
       "El océano Ártico"
     ],
-    "dificultad": 2,
-    "grupo": "CG-038"
+    "dificultad": 2
   },
   {
     "id": "CG-117",
@@ -1634,24 +1100,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Brasil y Bolivia",
       "Brasil y Paraguay"
     ],
-    "dificultad": 2,
-    "grupo": "CG-039"
-  },
-  {
-    "id": "CG-118",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la capital de Canadá?",
-    "respuesta": "Ottawa",
-    "aceptadas": [
-      "Ottawa"
-    ],
-    "distractores": [
-      "Wellington",
-      "Karachi",
-      "Sídney"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-040"
+    "dificultad": 2
   },
   {
     "id": "CG-119",
@@ -1699,8 +1148,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Fe",
       "Ag"
     ],
-    "dificultad": 1,
-    "grupo": "CG-041"
+    "dificultad": 1
   },
   {
     "id": "CG-042",
@@ -1715,8 +1163,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Venus",
       "Saturno"
     ],
-    "dificultad": 1,
-    "grupo": "CG-042"
+    "dificultad": 1
   },
   {
     "id": "CG-043",
@@ -1731,43 +1178,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "196",
       "208"
     ],
-    "dificultad": 1,
-    "grupo": "CG-043"
-  },
-  {
-    "id": "CG-044",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué gas absorben las plantas durante la fotosíntesis?",
-    "respuesta": "Dióxido de carbono",
-    "aceptadas": [
-      "Dióxido de carbono",
-      "CO2",
-      "Anhídrido carbónico"
-    ],
-    "distractores": [
-      "Nitrógeno",
-      "Hidrógeno",
-      "Metano"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-044"
-  },
-  {
-    "id": "CG-045",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Quién formuló la teoría de la relatividad?",
-    "respuesta": "Albert Einstein",
-    "aceptadas": [
-      "Albert Einstein",
-      "Einstein"
-    ],
-    "distractores": [
-      "Nikola Tesla",
-      "Gregor Mendel",
-      "Charles Darwin"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-045"
+    "dificultad": 1
   },
   {
     "id": "CG-046",
@@ -1782,41 +1193,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "El cerebro",
       "El corazón"
     ],
-    "dificultad": 1,
-    "grupo": "CG-046"
-  },
-  {
-    "id": "CG-047",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué científico propuso la teoría de la evolución por selección natural?",
-    "respuesta": "Charles Darwin",
-    "aceptadas": [
-      "Charles Darwin",
-      "Darwin"
-    ],
-    "distractores": [
-      "Gregor Mendel",
-      "Nikola Tesla",
-      "Albert Einstein"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-047"
-  },
-  {
-    "id": "CG-048",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el material natural más duro conocido?",
-    "respuesta": "El diamante",
-    "aceptadas": [
-      "El diamante"
-    ],
-    "distractores": [
-      "El grafito",
-      "El carburo de silicio",
-      "El cuarzo"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-048"
+    "dificultad": 1
   },
   {
     "id": "CG-049",
@@ -1831,73 +1208,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Adenosín trifosfato",
       "Ácido aminoacético"
     ],
-    "dificultad": 1,
-    "grupo": "CG-049"
-  },
-  {
-    "id": "CG-050",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál fue el primer satélite artificial enviado al espacio?",
-    "respuesta": "Sputnik 1",
-    "aceptadas": [
-      "Sputnik 1",
-      "Sputnik"
-    ],
-    "distractores": [
-      "Explorer 1",
-      "Telstar 1",
-      "Luna 1"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-050"
-  },
-  {
-    "id": "CG-121",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el símbolo químico del oro?",
-    "respuesta": "Au",
-    "aceptadas": [
-      "Au"
-    ],
-    "distractores": [
-      "Na",
-      "Cu",
-      "Ag"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-041"
-  },
-  {
-    "id": "CG-122",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
-    "respuesta": "Marte",
-    "aceptadas": [
-      "Marte"
-    ],
-    "distractores": [
-      "Mercurio",
-      "Urano",
-      "Júpiter"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-042"
-  },
-  {
-    "id": "CG-123",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuántos huesos tiene aproximadamente el cuerpo de una persona adulta?",
-    "respuesta": "206",
-    "aceptadas": [
-      "206"
-    ],
-    "distractores": [
-      "210",
-      "212",
-      "201"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-043"
+    "dificultad": 1
   },
   {
     "id": "CG-124",
@@ -1914,8 +1225,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Hidrógeno",
       "Oxígeno"
     ],
-    "dificultad": 2,
-    "grupo": "CG-044"
+    "dificultad": 2
   },
   {
     "id": "CG-125",
@@ -1931,24 +1241,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Marie Curie",
       "Dmitri Mendeléyev"
     ],
-    "dificultad": 2,
-    "grupo": "CG-045"
-  },
-  {
-    "id": "CG-126",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
-    "respuesta": "La piel",
-    "aceptadas": [
-      "La piel"
-    ],
-    "distractores": [
-      "El hígado",
-      "Los pulmones",
-      "El cerebro"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-046"
+    "dificultad": 2
   },
   {
     "id": "CG-127",
@@ -1964,8 +1257,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Rosalind Franklin",
       "Gregor Mendel"
     ],
-    "dificultad": 2,
-    "grupo": "CG-047"
+    "dificultad": 2
   },
   {
     "id": "CG-128",
@@ -1980,24 +1272,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "El topacio",
       "El corindón"
     ],
-    "dificultad": 2,
-    "grupo": "CG-048"
-  },
-  {
-    "id": "CG-129",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué significan las siglas ADN?",
-    "respuesta": "Ácido desoxirribonucleico",
-    "aceptadas": [
-      "Ácido desoxirribonucleico"
-    ],
-    "distractores": [
-      "Ácido aminoacético",
-      "Ácido ribonucleico",
-      "Adenosín trifosfato"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-049"
+    "dificultad": 2
   },
   {
     "id": "CG-130",
@@ -2012,8 +1287,7 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "Luna 1",
       "Telstar 1"
     ],
-    "dificultad": 2,
-    "grupo": "CG-050"
+    "dificultad": 2
   },
   {
     "id": "CG-131",
@@ -2080,22 +1354,6 @@ export const PREGUNTAS: readonly Pregunta[] = [
       "París"
     ],
     "dificultad": 2
-  },
-  {
-    "id": "CG-053",
-    "categoria": "actualidad",
-    "pregunta": "¿Qué país ganó el Mundial de fútbol femenino de 2023?",
-    "respuesta": "España",
-    "aceptadas": [
-      "España"
-    ],
-    "distractores": [
-      "Japón",
-      "Colombia",
-      "Canadá"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-053"
   },
   {
     "id": "CG-054",

@@ -12,8 +12,7 @@
       "Fe",
       "Ag"
     ],
-    "dificultad": 1,
-    "grupo": "CG-041"
+    "dificultad": 1
   },
   {
     "id": "CG-042",
@@ -28,8 +27,7 @@
       "Venus",
       "Saturno"
     ],
-    "dificultad": 1,
-    "grupo": "CG-042"
+    "dificultad": 1
   },
   {
     "id": "CG-043",
@@ -44,43 +42,7 @@
       "196",
       "208"
     ],
-    "dificultad": 1,
-    "grupo": "CG-043"
-  },
-  {
-    "id": "CG-044",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué gas absorben las plantas durante la fotosíntesis?",
-    "respuesta": "Dióxido de carbono",
-    "aceptadas": [
-      "Dióxido de carbono",
-      "CO2",
-      "Anhídrido carbónico"
-    ],
-    "distractores": [
-      "Nitrógeno",
-      "Hidrógeno",
-      "Metano"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-044"
-  },
-  {
-    "id": "CG-045",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Quién formuló la teoría de la relatividad?",
-    "respuesta": "Albert Einstein",
-    "aceptadas": [
-      "Albert Einstein",
-      "Einstein"
-    ],
-    "distractores": [
-      "Nikola Tesla",
-      "Gregor Mendel",
-      "Charles Darwin"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-045"
+    "dificultad": 1
   },
   {
     "id": "CG-046",
@@ -95,41 +57,7 @@
       "El cerebro",
       "El corazón"
     ],
-    "dificultad": 1,
-    "grupo": "CG-046"
-  },
-  {
-    "id": "CG-047",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué científico propuso la teoría de la evolución por selección natural?",
-    "respuesta": "Charles Darwin",
-    "aceptadas": [
-      "Charles Darwin",
-      "Darwin"
-    ],
-    "distractores": [
-      "Gregor Mendel",
-      "Nikola Tesla",
-      "Albert Einstein"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-047"
-  },
-  {
-    "id": "CG-048",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el material natural más duro conocido?",
-    "respuesta": "El diamante",
-    "aceptadas": [
-      "El diamante"
-    ],
-    "distractores": [
-      "El grafito",
-      "El carburo de silicio",
-      "El cuarzo"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-048"
+    "dificultad": 1
   },
   {
     "id": "CG-049",
@@ -144,73 +72,7 @@
       "Adenosín trifosfato",
       "Ácido aminoacético"
     ],
-    "dificultad": 1,
-    "grupo": "CG-049"
-  },
-  {
-    "id": "CG-050",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál fue el primer satélite artificial enviado al espacio?",
-    "respuesta": "Sputnik 1",
-    "aceptadas": [
-      "Sputnik 1",
-      "Sputnik"
-    ],
-    "distractores": [
-      "Explorer 1",
-      "Telstar 1",
-      "Luna 1"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-050"
-  },
-  {
-    "id": "CG-121",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el símbolo químico del oro?",
-    "respuesta": "Au",
-    "aceptadas": [
-      "Au"
-    ],
-    "distractores": [
-      "Na",
-      "Cu",
-      "Ag"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-041"
-  },
-  {
-    "id": "CG-122",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
-    "respuesta": "Marte",
-    "aceptadas": [
-      "Marte"
-    ],
-    "distractores": [
-      "Mercurio",
-      "Urano",
-      "Júpiter"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-042"
-  },
-  {
-    "id": "CG-123",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuántos huesos tiene aproximadamente el cuerpo de una persona adulta?",
-    "respuesta": "206",
-    "aceptadas": [
-      "206"
-    ],
-    "distractores": [
-      "210",
-      "212",
-      "201"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-043"
+    "dificultad": 1
   },
   {
     "id": "CG-124",
@@ -227,8 +89,7 @@
       "Hidrógeno",
       "Oxígeno"
     ],
-    "dificultad": 2,
-    "grupo": "CG-044"
+    "dificultad": 2
   },
   {
     "id": "CG-125",
@@ -244,24 +105,7 @@
       "Marie Curie",
       "Dmitri Mendeléyev"
     ],
-    "dificultad": 2,
-    "grupo": "CG-045"
-  },
-  {
-    "id": "CG-126",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Cuál es el órgano más grande del cuerpo humano?",
-    "respuesta": "La piel",
-    "aceptadas": [
-      "La piel"
-    ],
-    "distractores": [
-      "El hígado",
-      "Los pulmones",
-      "El cerebro"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-046"
+    "dificultad": 2
   },
   {
     "id": "CG-127",
@@ -277,8 +121,7 @@
       "Rosalind Franklin",
       "Gregor Mendel"
     ],
-    "dificultad": 2,
-    "grupo": "CG-047"
+    "dificultad": 2
   },
   {
     "id": "CG-128",
@@ -293,24 +136,7 @@
       "El topacio",
       "El corindón"
     ],
-    "dificultad": 2,
-    "grupo": "CG-048"
-  },
-  {
-    "id": "CG-129",
-    "categoria": "ciencia-y-tecnologia",
-    "pregunta": "¿Qué significan las siglas ADN?",
-    "respuesta": "Ácido desoxirribonucleico",
-    "aceptadas": [
-      "Ácido desoxirribonucleico"
-    ],
-    "distractores": [
-      "Ácido aminoacético",
-      "Ácido ribonucleico",
-      "Adenosín trifosfato"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-049"
+    "dificultad": 2
   },
   {
     "id": "CG-130",
@@ -325,8 +151,7 @@
       "Luna 1",
       "Telstar 1"
     ],
-    "dificultad": 2,
-    "grupo": "CG-050"
+    "dificultad": 2
   },
   {
     "id": "CG-131",

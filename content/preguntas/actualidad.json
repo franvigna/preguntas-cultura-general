@@ -31,22 +31,6 @@
     "dificultad": 2
   },
   {
-    "id": "CG-053",
-    "categoria": "actualidad",
-    "pregunta": "¿Qué país ganó el Mundial de fútbol femenino de 2023?",
-    "respuesta": "España",
-    "aceptadas": [
-      "España"
-    ],
-    "distractores": [
-      "Japón",
-      "Colombia",
-      "Canadá"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-053"
-  },
-  {
     "id": "CG-054",
     "categoria": "actualidad",
     "pregunta": "¿Qué empresa desarrolló ChatGPT?",

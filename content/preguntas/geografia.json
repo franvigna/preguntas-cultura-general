@@ -1,21 +1,5 @@
 [
   {
-    "id": "CG-031",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es el país más extenso del mundo?",
-    "respuesta": "Rusia",
-    "aceptadas": [
-      "Rusia"
-    ],
-    "distractores": [
-      "Canadá",
-      "China",
-      "Estados Unidos"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-031"
-  },
-  {
     "id": "CG-032",
     "categoria": "geografia",
     "pregunta": "¿Cuál es la capital de Australia?",
@@ -28,8 +12,7 @@
       "Bombay",
       "Toronto"
     ],
-    "dificultad": 1,
-    "grupo": "CG-032"
+    "dificultad": 1
   },
   {
     "id": "CG-033",
@@ -44,60 +27,7 @@
       "El Nilo",
       "El Misisipi"
     ],
-    "dificultad": 1,
-    "grupo": "CG-033"
-  },
-  {
-    "id": "CG-034",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
-    "respuesta": "El Everest",
-    "aceptadas": [
-      "El Everest",
-      "Monte Everest"
-    ],
-    "distractores": [
-      "El Kilimanjaro",
-      "El Denali",
-      "El Makalu"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-034"
-  },
-  {
-    "id": "CG-035",
-    "categoria": "geografia",
-    "pregunta": "¿Cuántas provincias tiene Argentina?",
-    "respuesta": "23 provincias",
-    "aceptadas": [
-      "23 provincias",
-      "23",
-      "Veintitrés"
-    ],
-    "distractores": [
-      "21 provincias",
-      "22 provincias",
-      "24 provincias"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-035"
-  },
-  {
-    "id": "CG-036",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es el desierto cálido más grande del mundo?",
-    "respuesta": "El Sahara",
-    "aceptadas": [
-      "El Sahara",
-      "Sáhara"
-    ],
-    "distractores": [
-      "El Gobi",
-      "El Atacama",
-      "El Kalahari"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-036"
+    "dificultad": 1
   },
   {
     "id": "CG-037",
@@ -112,42 +42,7 @@
       "Grecia",
       "Portugal"
     ],
-    "dificultad": 1,
-    "grupo": "CG-037"
-  },
-  {
-    "id": "CG-038",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es el océano más grande del planeta?",
-    "respuesta": "El océano Pacífico",
-    "aceptadas": [
-      "El océano Pacífico",
-      "Pacífico"
-    ],
-    "distractores": [
-      "El océano Índico",
-      "El océano Ártico",
-      "El océano Antártico"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-038"
-  },
-  {
-    "id": "CG-039",
-    "categoria": "geografia",
-    "pregunta": "¿Qué países comparten las cataratas del Iguazú?",
-    "respuesta": "Argentina y Brasil",
-    "aceptadas": [
-      "Argentina y Brasil",
-      "Brasil y Argentina"
-    ],
-    "distractores": [
-      "Argentina y Chile",
-      "Chile y Perú",
-      "Argentina y Uruguay"
-    ],
-    "dificultad": 1,
-    "grupo": "CG-039"
+    "dificultad": 1
   },
   {
     "id": "CG-040",
@@ -162,8 +57,7 @@
       "Melbourne",
       "Canberra"
     ],
-    "dificultad": 1,
-    "grupo": "CG-040"
+    "dificultad": 1
   },
   {
     "id": "CG-109",
@@ -178,40 +72,7 @@
       "China",
       "Canadá"
     ],
-    "dificultad": 2,
-    "grupo": "CG-031"
-  },
-  {
-    "id": "CG-110",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la capital de Australia?",
-    "respuesta": "Canberra",
-    "aceptadas": [
-      "Canberra"
-    ],
-    "distractores": [
-      "Islamabad",
-      "Karachi",
-      "Wellington"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-032"
-  },
-  {
-    "id": "CG-111",
-    "categoria": "geografia",
-    "pregunta": "¿Qué río atraviesa París?",
-    "respuesta": "El Sena",
-    "aceptadas": [
-      "El Sena"
-    ],
-    "distractores": [
-      "El Ganges",
-      "El Yangtsé",
-      "El Tíber"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-033"
+    "dificultad": 2
   },
   {
     "id": "CG-112",
@@ -227,8 +88,7 @@
       "El Denali",
       "El Makalu"
     ],
-    "dificultad": 2,
-    "grupo": "CG-034"
+    "dificultad": 2
   },
   {
     "id": "CG-113",
@@ -245,8 +105,7 @@
       "25 provincias",
       "22 provincias"
     ],
-    "dificultad": 2,
-    "grupo": "CG-035"
+    "dificultad": 2
   },
   {
     "id": "CG-114",
@@ -262,24 +121,7 @@
       "El desierto Arábigo",
       "El Gran Desierto de Victoria"
     ],
-    "dificultad": 2,
-    "grupo": "CG-036"
-  },
-  {
-    "id": "CG-115",
-    "categoria": "geografia",
-    "pregunta": "¿Qué país europeo tiene una forma que suele compararse con una bota?",
-    "respuesta": "Italia",
-    "aceptadas": [
-      "Italia"
-    ],
-    "distractores": [
-      "Brasil",
-      "Francia",
-      "Portugal"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-037"
+    "dificultad": 2
   },
   {
     "id": "CG-116",
@@ -295,8 +137,7 @@
       "El océano Atlántico",
       "El océano Ártico"
     ],
-    "dificultad": 2,
-    "grupo": "CG-038"
+    "dificultad": 2
   },
   {
     "id": "CG-117",
@@ -312,24 +153,7 @@
       "Brasil y Bolivia",
       "Brasil y Paraguay"
     ],
-    "dificultad": 2,
-    "grupo": "CG-039"
-  },
-  {
-    "id": "CG-118",
-    "categoria": "geografia",
-    "pregunta": "¿Cuál es la capital de Canadá?",
-    "respuesta": "Ottawa",
-    "aceptadas": [
-      "Ottawa"
-    ],
-    "distractores": [
-      "Wellington",
-      "Karachi",
-      "Sídney"
-    ],
-    "dificultad": 2,
-    "grupo": "CG-040"
+    "dificultad": 2
   },
   {
     "id": "CG-119",

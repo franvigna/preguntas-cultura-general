@@ -54,18 +54,6 @@ describe('eleccion de preguntas', () => {
   it('la ruleta solo ofrece categorias con preguntas pendientes', () => {
     expect(categoriasDisponibles(['historia', 'geografia'], banco, ['g1'])).toEqual([0]);
   });
-  it('no saca dos preguntas del mismo hecho en una partida', () => {
-    const conGrupo = [
-      { ...p('h1', 'historia'), grupo: 'h1' },
-      { ...p('h2', 'historia'), grupo: 'h1' },
-      { ...p('g1', 'geografia'), grupo: 'h1' },
-      p('g2', 'geografia'),
-    ];
-    const rng = crearRng(3);
-    expect(elegirPregunta('historia', conGrupo, ['h1'], new Set(), rng)).toBeNull();
-    expect(elegirPregunta('geografia', conGrupo, ['h1'], new Set(), rng)?.id).toBe('g2');
-    expect(categoriasDisponibles(['historia', 'geografia'], conGrupo, ['h1'])).toEqual([1]);
-  });
   it('las opciones incluyen la respuesta y 3 distractores', () => {
     const o = armarOpciones(banco[0], crearRng(7));
     expect(o).toHaveLength(4);
