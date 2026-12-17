@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { equiposConocidos, rankingPuntaje, rankingSupervivencia } from '../src/domain/ranking';
+import { rankingPuntaje, rankingSupervivencia } from '../src/domain/ranking';
 import type { RegistroJugador } from '../src/domain/types';
 
 const reg = (login: string, extra: Partial<RegistroJugador> = {}): RegistroJugador => ({
-  login, nombre: login.toUpperCase(), equipo: 'Equipo A',
+  login, nombre: login.toUpperCase(),
   mejorPuntaje: 0, intentosPartida: 0, fechaMejorPuntaje: null,
   mejorRacha: 0, intentosSupervivencia: 0, fechaMejorRacha: null, ...extra,
 });
@@ -33,9 +33,5 @@ describe('ranking', () => {
       reg('cami', { mejorPuntaje: 30, intentosPartida: 1, fechaMejorPuntaje: '2026-12-16T10:00:00Z' }),
     ]);
     expect(r.map((f) => [f.login, f.mejor])).toEqual([['beto', 12], ['ana', 7]]);
-  });
-
-  it('lista equipos sin duplicar mayusculas', () => {
-    expect(equiposConocidos([reg('a', { equipo: 'Zeta' }), reg('b', { equipo: 'zeta' }), reg('c', { equipo: 'Alfa' })])).toEqual(['Alfa', 'Zeta']);
   });
 });

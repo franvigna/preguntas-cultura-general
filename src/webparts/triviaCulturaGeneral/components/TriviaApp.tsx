@@ -1,12 +1,11 @@
 import * as React from 'react';
 import type { EstadoPartida } from '../../../domain/partida';
 import { resumir } from '../../../domain/puntaje';
-import { equiposConocidos, rankingPuntaje, rankingSupervivencia } from '../../../domain/ranking';
+import { rankingPuntaje, rankingSupervivencia } from '../../../domain/ranking';
 import { actualizarRegistro, type Actualizacion, type Jugador } from '../../../domain/registro';
 import type { Categoria, ModoJuego, Pregunta, RegistroJugador, RespuestaRegistrada, ResultadoPartida } from '../../../domain/types';
-import { agregarVistas, guardarEquipo, leerEquipo, leerVistas, reiniciarVistas } from '../../../infra/almacen-local';
+import { agregarVistas, leerVistas, reiniciarVistas } from '../../../infra/almacen-local';
 import type { RankingRepositorio } from '../../../infra/ranking-repo';
-import { ElegirEquipo } from './ElegirEquipo';
 import { Inicio } from './Inicio';
 import { Juego } from './Juego';
 import { Resultado, type EstadoGuardado } from './Resultado';
@@ -23,7 +22,6 @@ export interface TriviaAppProps {
 
 type Pantalla =
   | { tipo: 'inicio' }
-  | { tipo: 'elegirEquipo' }
   | { tipo: 'juego'; modo: ModoJuego; clave: number }
   | { tipo: 'resultado'; modo: ModoJuego; respuestas: readonly RespuestaRegistrada[] };
 
@@ -36,7 +34,6 @@ function conRegistro(registros: readonly RegistroJugador[], r: RegistroJugador):
 
 export default function TriviaApp(props: TriviaAppProps): JSX.Element {
   const { repo, usuario, categorias, preguntas, aviso } = props;
-  const [equipo, setEquipo] = React.useState(() => leerEquipo(usuario.login));
   const [pantalla, setPantalla] = React.useState<Pantalla>({ tipo: 'inicio' });
   const [registros, setRegistros] = React.useState<RegistroJugador[]>([]);
   const [cargando, setCargando] = React.useState(true);
@@ -64,7 +61,7 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
 
   const terminar = (estado: EstadoPartida): void => {
     const r = resumir(estado.respuestas);
-    const jugador: Jugador = { login: usuario.login, nombre: usuario.nombre, equipo };
+    const jugador: Jugador = { login: usuario.login, nombre: usuario.nombre };
     const resultado: ResultadoPartida = { modo: estado.modo, puntaje: r.puntaje, racha: r.racha, fecha: new Date().toISOString() };
     // Recordar las vistas; si ya vio casi todo el banco, se reinicia.
     agregarVistas(usuario.login, estado.usadas);
@@ -93,20 +90,7 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
   };
 
   let contenido: JSX.Element;
-  if (!equipo || pantalla.tipo === 'elegirEquipo') {
-    contenido = (
-      <ElegirEquipo
-        actual={equipo}
-        conocidos={equiposConocidos(registros)}
-        alGuardar={(e) => {
-          guardarEquipo(usuario.login, e);
-          setEquipo(e);
-          setPantalla({ tipo: 'inicio' });
-        }}
-        alCancelar={equipo ? () => setPantalla({ tipo: 'inicio' }) : undefined}
-      />
-    );
-  } else if (pantalla.tipo === 'juego') {
+  if (pantalla.tipo === 'juego') {
     contenido = (
       <Juego
         key={pantalla.clave}
@@ -135,13 +119,11 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
     contenido = (
       <Inicio
         usuario={usuario}
-        equipo={equipo}
         registros={registros}
         cargando={cargando}
         error={error}
         totalPreguntas={preguntas.length}
         alJugar={jugar}
-        alCambiarEquipo={() => setPantalla({ tipo: 'elegirEquipo' })}
         alRecargar={() => {
           cargar().catch(() => undefined);
         }}

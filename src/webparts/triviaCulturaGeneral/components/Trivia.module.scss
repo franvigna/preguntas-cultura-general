@@ -198,15 +198,6 @@
   background: var(--soft);
   color: var(--ink);
 }
-.trivia .linkInline {
-  display: inline;
-  min-height: 0;
-  padding: 2px 4px;
-  margin-left: 4px;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  font-weight: 500;
-}
 .trivia .kbd {
   display: inline-grid;
   place-items: center;
@@ -432,12 +423,6 @@
   gap: 8px;
   font-weight: 600;
 }
-.trivia .playerTeam {
-  display: block;
-  margin-top: 1px;
-  font-size: 13px;
-  color: var(--muted-strong);
-}
 .trivia .youTag {
   padding: 2px 8px;
   border-radius: 999px;
@@ -511,93 +496,6 @@
 .trivia .emptyText {
   font-size: 17px;
   font-weight: 600;
-}
-
-/* 2 · equipo */
-.trivia .card {
-  padding: 32px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: #fff;
-  box-shadow: var(--shadow);
-}
-.trivia .cardTitle {
-  font-size: 28px;
-  line-height: 1.2;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-.trivia .cardText {
-  margin-top: 10px;
-  font-size: 15px;
-  color: var(--muted-strong);
-}
-.trivia .field {
-  margin-top: 24px;
-}
-.trivia .fieldLabel {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 14px;
-  font-weight: 600;
-}
-.trivia .input {
-  display: block;
-  width: 100%;
-  height: 52px;
-  padding: 0 16px;
-  border: 1.5px solid var(--line-strong);
-  border-radius: var(--radius);
-  background: #fff;
-  font-size: 16px;
-}
-.trivia .input::placeholder {
-  color: var(--muted);
-}
-.trivia .input:focus-visible {
-  outline: none;
-  border-color: var(--g600);
-  box-shadow: 0 0 0 4px var(--g100);
-}
-.trivia .chipLabel {
-  margin-top: 20px;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--muted-strong);
-}
-.trivia .chipRow {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 8px;
-}
-.trivia .chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 40px;
-  padding: 0 14px;
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  background: #fff;
-  font-size: 14px;
-  font-weight: 500;
-}
-.trivia .chip:hover {
-  background: var(--g50);
-  border-color: var(--g300);
-}
-.trivia .chipOn,
-.trivia .chipOn:hover {
-  background: var(--g100);
-  border-color: var(--g500);
-  color: var(--g900);
-  font-weight: 600;
-}
-.trivia .formActions {
-  display: flex;
-  gap: 12px;
-  margin-top: 28px;
 }
 
 /* 3 · barra de juego y ruleta */
@@ -894,8 +792,15 @@
   border-color: var(--g600);
   box-shadow: 0 0 0 4px var(--g100);
 }
-.trivia .answerHint {
+.trivia .answerFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  flex-wrap: wrap;
   margin-top: 10px;
+}
+.trivia .answerHint {
   font-size: 13px;
   color: var(--muted-strong);
 }
@@ -1319,16 +1224,13 @@
   .trivia .questionText {
     font-size: 24px;
   }
-  .trivia .questionCard,
-  .trivia .card {
+  .trivia .questionCard {
     padding: 20px;
   }
-  .trivia .answerForm,
-  .trivia .formActions {
+  .trivia .answerForm {
     flex-direction: column;
   }
-  .trivia .answerForm .btn,
-  .trivia .formActions .btn {
+  .trivia .answerForm .btn {
     width: 100%;
   }
   .trivia .panelHead {

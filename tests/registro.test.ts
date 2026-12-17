@@ -3,7 +3,7 @@ import { actualizarRegistro } from '../src/domain/registro';
 import type { RegistroJugador, ResultadoPartida } from '../src/domain/types';
 import { RankingEnMemoria } from '../src/infra/ranking-repo';
 
-const ana = { login: 'ana@circo.com', nombre: 'Ana', equipo: 'Cisco' };
+const ana = { login: 'ana@circo.com', nombre: 'Ana' };
 const partida = (puntaje: number, fecha: string): ResultadoPartida => ({ modo: 'Partida20', puntaje, racha: 0, fecha });
 const sup = (racha: number, fecha: string): ResultadoPartida => ({ modo: 'Supervivencia', puntaje: racha, racha, fecha });
 
@@ -41,10 +41,10 @@ describe('registro por persona', () => {
     expect(a.registro).toMatchObject({ mejorRacha: 0, intentosSupervivencia: 1, fechaMejorRacha: '2026-12-16T10:00:00Z' });
   });
 
-  it('actualiza nombre y equipo con los ultimos datos', () => {
+  it('actualiza el nombre con los ultimos datos', () => {
     const r1 = actualizarRegistro(null, ana, partida(5, '2026-12-16T10:00:00Z')).registro;
-    const r2 = actualizarRegistro(r1, { ...ana, equipo: 'Otro' }, partida(3, '2026-12-16T11:00:00Z')).registro;
-    expect(r2.equipo).toBe('Otro');
+    const r2 = actualizarRegistro(r1, { ...ana, nombre: 'Ana García' }, partida(3, '2026-12-16T11:00:00Z')).registro;
+    expect(r2.nombre).toBe('Ana García');
   });
 
   it('el repositorio guarda una sola fila por persona', async () => {

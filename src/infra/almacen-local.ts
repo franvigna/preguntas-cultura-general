@@ -1,4 +1,4 @@
-/** Preferencias del jugador en este navegador: equipo elegido y preguntas ya vistas. */
+/** Preferencias del jugador en este navegador: preguntas ya vistas. */
 const PREFIJO = 'trivia-cg';
 
 function leer(clave: string): string | null {
@@ -15,14 +15,6 @@ function escribir(clave: string, valor: string): void {
   } catch {
     // Sin localStorage (modo privado estricto): se sigue sin recordar.
   }
-}
-
-export function leerEquipo(login: string): string {
-  return leer(`equipo:${login}`) ?? '';
-}
-
-export function guardarEquipo(login: string, equipo: string): void {
-  escribir(`equipo:${login}`, equipo);
 }
 
 export function leerVistas(login: string): Set<string> {

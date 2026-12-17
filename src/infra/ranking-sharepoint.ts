@@ -16,7 +16,6 @@ interface FilaLista {
   Id: number;
   Title: string | null;
   JugadorLogin: string | null;
-  Equipo: string | null;
   MejorPuntaje: number | null;
   IntentosPartida: number | null;
   FechaMejorPuntaje: string | null;
@@ -26,7 +25,7 @@ interface FilaLista {
 }
 
 const CAMPOS = [
-  'Id', 'Title', 'JugadorLogin', 'Equipo', 'MejorPuntaje', 'IntentosPartida', 'FechaMejorPuntaje',
+  'Id', 'Title', 'JugadorLogin', 'MejorPuntaje', 'IntentosPartida', 'FechaMejorPuntaje',
   'MejorRacha', 'IntentosSupervivencia', 'FechaMejorRacha',
 ];
 
@@ -34,7 +33,6 @@ export function filaARegistro(f: FilaLista): RegistroJugador {
   return {
     login: f.JugadorLogin ?? f.Title ?? '?',
     nombre: f.Title ?? f.JugadorLogin ?? '?',
-    equipo: f.Equipo ?? '',
     mejorPuntaje: f.MejorPuntaje ?? 0,
     intentosPartida: f.IntentosPartida ?? 0,
     fechaMejorPuntaje: f.FechaMejorPuntaje,
@@ -48,7 +46,6 @@ function registroAFila(r: RegistroJugador): Record<string, unknown> {
   return {
     Title: r.nombre,
     JugadorLogin: r.login,
-    Equipo: r.equipo,
     MejorPuntaje: r.mejorPuntaje,
     IntentosPartida: r.intentosPartida,
     FechaMejorPuntaje: r.fechaMejorPuntaje,
@@ -88,7 +85,6 @@ export class RankingSharePoint implements RankingRepositorio {
     );
     const campos = list.fields;
     await campos.addText('JugadorLogin', { MaxLength: 255, Indexed: true });
-    await campos.addText('Equipo', { MaxLength: 255 });
     await campos.addNumber('MejorPuntaje');
     await campos.addNumber('IntentosPartida');
     await campos.addDateTime('FechaMejorPuntaje', { DisplayFormat: DateTimeFieldFormatType.DateTime });

@@ -3,7 +3,6 @@ import type { RegistroJugador } from './types';
 export interface FilaRanking {
   readonly login: string;
   readonly nombre: string;
-  readonly equipo: string;
   readonly mejor: number;
   readonly intentos: number;
   readonly fechaMejor: string;
@@ -22,7 +21,6 @@ export function rankingPuntaje(registros: readonly RegistroJugador[]): FilaRanki
       .map((r) => ({
         login: r.login,
         nombre: r.nombre,
-        equipo: r.equipo,
         mejor: r.mejorPuntaje,
         intentos: r.intentosPartida,
         fechaMejor: r.fechaMejorPuntaje ?? '',
@@ -38,20 +36,9 @@ export function rankingSupervivencia(registros: readonly RegistroJugador[]): Fil
       .map((r) => ({
         login: r.login,
         nombre: r.nombre,
-        equipo: r.equipo,
         mejor: r.mejorRacha,
         intentos: r.intentosSupervivencia,
         fechaMejor: r.fechaMejorRacha ?? '',
       })),
   );
-}
-
-/** Equipos/clientes distintos cargados, ordenados (mayusculas unificadas). */
-export function equiposConocidos(registros: readonly RegistroJugador[]): string[] {
-  const vistos = new Map<string, string>();
-  for (const r of registros) {
-    const nombre = r.equipo.trim();
-    if (nombre !== '' && !vistos.has(nombre.toLowerCase())) vistos.set(nombre.toLowerCase(), nombre);
-  }
-  return Array.from(vistos.values()).sort((a, b) => a.localeCompare(b, 'es'));
 }

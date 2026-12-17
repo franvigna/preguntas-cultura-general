@@ -7,13 +7,11 @@ import styles from './Trivia.module.scss';
 
 export interface InicioProps {
   usuario: { login: string; nombre: string };
-  equipo: string;
   registros: readonly RegistroJugador[];
   cargando: boolean;
   error: string | null;
   totalPreguntas: number;
   alJugar(modo: ModoJuego): void;
-  alCambiarEquipo(): void;
   alRecargar(): void;
 }
 
@@ -61,7 +59,6 @@ function TablaRanking(props: { filas: FilaRanking[]; login: string; columna: str
             <span>{f.nombre}</span>
             {i === propia ? <span className={styles.youTag}>Vos</span> : null}
           </span>
-          {f.equipo ? <span className={styles.playerTeam}>{f.equipo}</span> : null}
         </th>
         <td>
           <span className={styles.scoreValue}>{f.mejor}</span>
@@ -123,7 +120,7 @@ function Esqueleto(): JSX.Element {
 }
 
 export function Inicio(props: InicioProps): JSX.Element {
-  const { usuario, equipo, registros, cargando, error, totalPreguntas, alJugar, alCambiarEquipo, alRecargar } = props;
+  const { usuario, registros, cargando, error, totalPreguntas, alJugar, alRecargar } = props;
   const [pestania, setPestania] = React.useState<Pestania>('supervivencia');
   const filasPuntaje = React.useMemo(() => rankingPuntaje(registros), [registros]);
   const filasSup = React.useMemo(() => rankingSupervivencia(registros), [registros]);
@@ -143,10 +140,7 @@ export function Inicio(props: InicioProps): JSX.Element {
           Preguntas y Respuestas<span className={styles.heroTitleAccent}>Cultura general</span>
         </h1>
         <p className={styles.greeting}>
-          Hola <span className={styles.greetingName}>{usuario.nombre}</span> · Equipo {equipo}
-          <button type="button" className={`${styles.linkButton} ${styles.linkInline}`} onClick={alCambiarEquipo}>
-            cambiar
-          </button>
+          Hola <span className={styles.greetingName}>{usuario.nombre}</span>
         </p>
       </header>
 

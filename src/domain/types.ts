@@ -54,7 +54,6 @@ export interface ResultadoPartida {
 export interface RegistroJugador {
   readonly login: string;
   readonly nombre: string;
-  readonly equipo: string;
   readonly mejorPuntaje: number;
   readonly intentosPartida: number;
   /** ISO 8601 de cuando logro su mejor puntaje (desempate: quien lo logro primero). */

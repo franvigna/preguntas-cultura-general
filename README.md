@@ -1,6 +1,6 @@
 # Trivia de Cultura General · CircoFest 2026
 
-Web part de SharePoint (SPFx 1.24, React 18, TypeScript) para **entrenar el concurso de preguntas y respuestas de la CircoFest 2026** (viernes 18/12, ~17 hs, modo supervivencia); el ranking muestra quiénes conviene que representen a cada equipo.
+Web part de SharePoint (SPFx 1.24, React 18, TypeScript) para **entrenar el concurso de preguntas y respuestas de la CircoFest 2026** (viernes 18/12, ~17 hs, modo supervivencia); el ranking muestra quiénes andan mejor; el armado de equipos se hace por fuera de la app.
 
 Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
 
@@ -14,7 +14,7 @@ Sitio de destino: <https://circo.sharepoint.com/sites/CircoStudia>
   - **Top supervivencia**: la mayor cantidad de respuestas correctas seguidas.
   - **Top 10 preguntas**: el mayor puntaje en una partida de 10 (máximo 30).
 
-  Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo: cada equipo elige sus representantes mirando el top.
+  Los intentos son ilimitados: sirve para practicar. **En el top queda solo el mejor resultado de cada persona**: si sacás 10 y después 15, queda 15; si después sacás 12, sigue 15. El ranking es informativo.
 - **480 preguntas** en 8 categorías: Historia, Geografía, Ciencia y Naturaleza, Arte y Literatura, Deportes, Entretenimiento, Argentina y Latam, Tecnología. Al practicar se priorizan las preguntas que todavía no viste.
 
 ## Reglas del concurso (referencia)
@@ -62,7 +62,7 @@ npm run build            # tests + bundle de producción + sharepoint/solution/p
 
 ## Lista `TriviaRanking`
 
-**Una fila por persona.** Columnas: `Title` (nombre), `JugadorLogin`, `Equipo`, `MejorPuntaje`, `IntentosPartida`, `FechaMejorPuntaje`, `MejorRacha`, `IntentosSupervivencia` y `FechaMejorRacha`.
+**Una fila por persona.** Columnas: `Title` (nombre), `JugadorLogin`, `MejorPuntaje`, `IntentosPartida`, `FechaMejorPuntaje`, `MejorRacha`, `IntentosSupervivencia` y `FechaMejorRacha`.
 
 Al terminar una partida, la app busca la fila de la persona (o la crea), suma el intento y **reescribe `MejorPuntaje` o `MejorRacha` solo si lo superó**. Si empata, no lo reescribe, así se conserva la fecha original, que sirve de desempate: a igual marca gana quien la logró primero.
 

@@ -25,11 +25,6 @@ function montar(repo = new RankingEnMemoria()) {
   return repo;
 }
 
-async function elegirEquipo(nombre: string) {
-  fireEvent.change(await screen.findByLabelText(/equipo/i), { target: { value: nombre } });
-  fireEvent.click(screen.getByRole('button', { name: 'Guardar' }));
-}
-
 function opcionesVisibles(): HTMLElement[] {
   return screen.queryAllByRole('button').filter((b) => /^\d /.test(b.textContent ?? ''));
 }
@@ -42,7 +37,6 @@ async function girarHastaPregunta() {
 describe('flujo completo de la UI', () => {
   it('supervivencia: va directo a las opciones y una mal termina la partida', async () => {
     const repo = montar();
-    await elegirEquipo('Equipo Test');
     fireEvent.click(await screen.findByRole('button', { name: /Modo supervivencia/ }));
     fireEvent.click(await screen.findByRole('button', { name: 'Girar la ruleta' }));
     // Sin paso de elegir: aparecen las 4 opciones.
@@ -56,12 +50,25 @@ describe('flujo completo de la UI', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Ver resultado' }));
     await screen.findByText('Resultado guardado');
     const [registro] = await repo.listar();
-    expect(registro).toMatchObject({ mejorRacha: 0, intentosSupervivencia: 1, equipo: 'Equipo Test', nombre: 'Ana' });
+    expect(registro).toMatchObject({ mejorRacha: 0, intentosSupervivencia: 1, nombre: 'Ana' });
+  });
+
+  it('partida de 10: después de elegir escribir se puede pasar a ver las opciones', async () => {
+    montar();
+    fireEvent.click(await screen.findByRole('button', { name: /Partida de 10/ }));
+    await girarHastaPregunta();
+    fireEvent.click(screen.getByRole('button', { name: /Escribir respuesta/ }));
+    expect(await screen.findByLabelText('Tu respuesta')).toBeTruthy();
+    expect(opcionesVisibles()).toHaveLength(0);
+    fireEvent.click(screen.getByRole('button', { name: /Mejor ver opciones/ }));
+    await waitFor(() => expect(opcionesVisibles()).toHaveLength(4));
+    expect(screen.queryByLabelText('Tu respuesta')).toBeNull();
+    fireEvent.click(opcionesVisibles()[0]);
+    expect(await screen.findByRole('status')).toBeTruthy();
   });
 
   it('partida de 10 con opciones: 10 preguntas y vuelve al ranking', async () => {
     const repo = montar();
-    await elegirEquipo('Equipo Test');
     fireEvent.click(await screen.findByRole('button', { name: /Partida de 10/ }));
     for (let i = 0; i < 10; i++) {
       await girarHastaPregunta();
@@ -85,8 +92,7 @@ describe('flujo completo de la UI', () => {
 
   it('si no supera su mejor puntaje, el ranking conserva el anterior', async () => {
     const repo = new RankingEnMemoria();
-    await repo.registrarResultado({ login: usuario.login, nombre: 'Ana', equipo: 'Equipo Test' }, { modo: 'Partida20', puntaje: 30, racha: 10, fecha: '2026-12-16T10:00:00Z' });
-    window.localStorage.setItem('trivia-cg:equipo:ana@circo.com', 'Equipo Test');
+    await repo.registrarResultado({ login: usuario.login, nombre: 'Ana' }, { modo: 'Partida20', puntaje: 30, racha: 10, fecha: '2026-12-16T10:00:00Z' });
     montar(repo);
     fireEvent.click(await screen.findByRole('button', { name: /Partida de 10/ }));
     for (let i = 0; i < 10; i++) {

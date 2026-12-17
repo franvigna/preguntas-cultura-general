@@ -317,7 +317,13 @@ export function Juego(props: JuegoProps): JSX.Element {
                 <Icono nombre="flecha" tam="sm" />
               </button>
             </form>
-            <p className={styles.answerHint}>Escribí la respuesta y apretá Enter · +{PUNTOS_ESCRITA} pts</p>
+            <div className={styles.answerFooter}>
+              <p className={styles.answerHint}>Escribí la respuesta y apretá Enter · +{PUNTOS_ESCRITA} pts</p>
+              <button type="button" className={styles.linkButton} onClick={verOpciones}>
+                <Icono nombre="lista" tam="sm" />
+                Mejor ver opciones · +{PUNTOS_OPCIONES} pt
+              </button>
+            </div>
           </>
         ) : null}
 

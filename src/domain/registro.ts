@@ -3,7 +3,6 @@ import type { RegistroJugador, ResultadoPartida } from './types';
 export interface Jugador {
   readonly login: string;
   readonly nombre: string;
-  readonly equipo: string;
 }
 
 export interface Actualizacion {
@@ -18,7 +17,6 @@ export function registroVacio(j: Jugador): RegistroJugador {
   return {
     login: j.login,
     nombre: j.nombre,
-    equipo: j.equipo,
     mejorPuntaje: 0,
     intentosPartida: 0,
     fechaMejorPuntaje: null,
@@ -33,7 +31,7 @@ export function registroVacio(j: Jugador): RegistroJugador {
  * del modo solo si la supera (empatar no la reescribe, asi se conserva la fecha original).
  */
 export function actualizarRegistro(previo: RegistroJugador | null, jugador: Jugador, r: ResultadoPartida): Actualizacion {
-  const base = { ...(previo ?? registroVacio(jugador)), nombre: jugador.nombre, equipo: jugador.equipo };
+  const base = { ...(previo ?? registroVacio(jugador)), nombre: jugador.nombre };
   if (r.modo === 'Supervivencia') {
     const primero = base.intentosSupervivencia === 0;
     const supera = primero || r.racha > base.mejorRacha;

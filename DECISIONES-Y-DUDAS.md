@@ -6,8 +6,6 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 
 1. **Permisos de App Catalog.** Para instalar el `.sppkg` en `circo.sharepoint.com/sites/CircoStudia` hace falta poder subirlo al App Catalog (de tenant o de sitio). Si no tenés permiso, hay que pedírselo hoy a quien administre el tenant.
    - Alternativa sin instalar: `npm start` + workbench hospedado. Solo te sirve a vos, porque los demás no pueden abrir tu localhost.
-2. **Lista de equipos/clientes.** Cada jugador escribe su equipo la primera vez, con sugerencias de los ya cargados. Si alguien lo escribe distinto ("Cliente X" vs "ClienteX"), se arman dos equipos. Mayúsculas y minúsculas sí se unifican.
-   - ¿Preferís una lista fija de equipos (una columna Choice o una lista aparte)? Si me pasás los nombres, la cargo.
 
 ## Decisiones de producto
 
@@ -24,7 +22,7 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 ## Armado de equipo: eliminado
 
 - La primera versión tenía una pantalla **"Armar mi equipo"** que recomendaba 3 representantes + comodín por equipo. **La saqué a pedido tuyo**: el equipo se arma mirando el top del ranking. La app queda informativa.
-- Cada jugador sigue eligiendo su equipo/cliente, que se muestra al lado de su nombre en los rankings.
+- **v1.0.0.5: también se sacó el equipo de la app.** Ya no se pregunta ni se muestra en el ranking: el armado de equipos se hace por fuera. La columna `Equipo` que quedó en la lista `TriviaRanking` ya existente no se usa (se puede borrar). En instalaciones nuevas no se crea.
 
 ## Decisiones técnicas
 
@@ -48,7 +46,6 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 
 - Modo "fiesta": un presentador proyecta las preguntas y los jugadores responden en vivo.
 - Estadísticas personales (categorías flojas, evolución).
-- Lista fija de equipos con colores.
 
 ## Verificación hecha
 
@@ -74,4 +71,9 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - La ruleta usa 4 tonos de verde alternados, así dos porciones vecinas nunca coinciden. Los colores de `content/categorias.json` ya no se usan en la UI (quedan en el contenido por si se vuelven a querer).
 - Las categorías agotadas se ven grises y rayadas. La leyenda "Disponible / Agotada" aparece solo cuando hay alguna agotada.
 - La adaptación a mobile usa container queries: responde al ancho de la columna del web part, no al de la ventana. En pantallas angostas se oculta la columna "Intentos".
-- El texto de "Elegir equipo" ya no habla de "recomendar la mejor formación", porque esa función se sacó.
+- La pantalla "Elegir equipo" se eliminó en la v1.0.0.5.
+
+## Escribir → ver opciones (v1.0.0.5)
+
+- En la partida de 10, después de elegir "Escribir respuesta" aparece el botón "Mejor ver opciones · +1 pt" para pasar a las 4 opciones.
+- El camino inverso (de opciones a escribir) **no** existe: después de ver las opciones, escribir por 3 pts sería trampa.
