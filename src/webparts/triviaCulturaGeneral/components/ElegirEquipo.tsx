@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Icono } from './Iconos';
 import styles from './Trivia.module.scss';
 
 export interface ElegirEquipoProps {
@@ -8,54 +9,65 @@ export interface ElegirEquipoProps {
   alCancelar?: () => void;
 }
 
-/** El equipo es el cliente/cuenta en el que trabaja la persona: define con quiénes se arma el team. */
+/** El equipo es el cliente/cuenta en el que trabaja la persona: aparece junto a su nombre en el ranking. */
 export function ElegirEquipo(props: ElegirEquipoProps): JSX.Element {
   const { actual, conocidos, alGuardar, alCancelar } = props;
   const [valor, setValor] = React.useState(actual);
   const limpio = valor.trim();
   return (
-    <div className={styles.inicio}>
+    <div className={styles.webpartNarrow}>
       <form
-        className={styles.panel}
+        className={styles.card}
         onSubmit={(e) => {
           e.preventDefault();
           if (limpio !== '') alGuardar(limpio);
         }}
       >
-        <h2 className={styles.subtitulo}>¿En qué equipo jugás?</h2>
-        <p>
-          En el concurso cada equipo de trabajo (por cliente) presenta hasta 3 representantes y un comodín. Elegí tu equipo para que la app
-          pueda recomendar la mejor formación.
+        <h2 className={styles.cardTitle}>¿En qué equipo jugás?</h2>
+        <p className={styles.cardText}>
+          En el concurso cada equipo de trabajo (por cliente) presenta hasta 3 representantes. Elegí tu equipo para aparecer con él en el ranking.
         </p>
-        <input
-          className={styles.input}
-          list="trivia-equipos"
-          value={valor}
-          onChange={(e) => setValor(e.target.value)}
-          placeholder="Nombre del cliente / equipo"
-          aria-label="Equipo"
-          autoFocus
-        />
-        <datalist id="trivia-equipos">
-          {conocidos.map((e) => (
-            <option key={e} value={e} />
-          ))}
-        </datalist>
-        {conocidos.length > 0 ? (
-          <div className={styles.sugerencias}>
+        <div className={styles.field}>
+          <label className={styles.fieldLabel} htmlFor="trivia-equipo">
+            Nombre del cliente / equipo
+          </label>
+          <input
+            id="trivia-equipo"
+            className={styles.input}
+            list="trivia-equipos"
+            value={valor}
+            onChange={(e) => setValor(e.target.value)}
+            autoComplete="off"
+            autoFocus
+          />
+          <datalist id="trivia-equipos">
             {conocidos.map((e) => (
-              <button key={e} type="button" className={styles.chipSugerencia} onClick={() => setValor(e)}>
-                {e}
-              </button>
+              <option key={e} value={e} />
             ))}
-          </div>
+          </datalist>
+        </div>
+        {conocidos.length > 0 ? (
+          <>
+            <p className={styles.chipLabel}>Equipos existentes</p>
+            <div className={styles.chipRow}>
+              {conocidos.map((e) => {
+                const activo = e.toLowerCase() === limpio.toLowerCase();
+                return (
+                  <button key={e} type="button" className={`${styles.chip} ${activo ? styles.chipOn : ''}`} onClick={() => setValor(e)}>
+                    {activo ? <Icono nombre="check" tam="sm" /> : null}
+                    {e}
+                  </button>
+                );
+              })}
+            </div>
+          </>
         ) : null}
-        <div className={styles.acciones}>
-          <button type="submit" className={styles.botonPrincipal} disabled={limpio === ''}>
+        <div className={styles.formActions}>
+          <button type="submit" className={`${styles.btn} ${styles.btnPrimary} ${styles.btnLg}`} disabled={limpio === ''}>
             Guardar
           </button>
           {alCancelar ? (
-            <button type="button" className={styles.botonSecundario} onClick={alCancelar}>
+            <button type="button" className={`${styles.btn} ${styles.btnGhost} ${styles.btnLg}`} onClick={alCancelar}>
               Cancelar
             </button>
           ) : null}

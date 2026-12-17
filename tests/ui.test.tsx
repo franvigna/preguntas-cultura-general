@@ -26,7 +26,7 @@ function montar(repo = new RankingEnMemoria()) {
 }
 
 async function elegirEquipo(nombre: string) {
-  fireEvent.change(await screen.findByLabelText('Equipo'), { target: { value: nombre } });
+  fireEvent.change(await screen.findByLabelText(/equipo/i), { target: { value: nombre } });
   fireEvent.click(screen.getByRole('button', { name: 'Guardar' }));
 }
 
@@ -54,7 +54,7 @@ describe('flujo completo de la UI', () => {
     fireEvent.click(mala);
     expect(await screen.findByText(/a la pileta/)).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Ver resultado' }));
-    await screen.findByText('✓ Resultado guardado');
+    await screen.findByText('Resultado guardado');
     const [registro] = await repo.listar();
     expect(registro).toMatchObject({ mejorRacha: 0, intentosSupervivencia: 1, equipo: 'Equipo Test', nombre: 'Ana' });
   });
@@ -71,7 +71,7 @@ describe('flujo completo de la UI', () => {
       fireEvent.click(opciones[0]);
       fireEvent.click(await screen.findByRole('button', { name: i === 9 ? 'Ver resultado' : 'Siguiente' }));
     }
-    await screen.findByText('✓ Resultado guardado');
+    await screen.findByText('Resultado guardado');
     const [registro] = await repo.listar();
     expect(registro.intentosPartida).toBe(1);
     expect(registro.mejorPuntaje).toBeLessThanOrEqual(10);
@@ -95,7 +95,7 @@ describe('flujo completo de la UI', () => {
       fireEvent.click(opcionesVisibles()[0]);
       fireEvent.click(await screen.findByRole('button', { name: i === 9 ? 'Ver resultado' : 'Siguiente' }));
     }
-    await screen.findByText('✓ Resultado guardado');
+    await screen.findByText('Resultado guardado');
     expect(screen.getByText(/Tu mejor marca sigue siendo/)).toBeTruthy();
     const [registro] = await repo.listar();
     expect(registro).toMatchObject({ mejorPuntaje: 30, intentosPartida: 2 });

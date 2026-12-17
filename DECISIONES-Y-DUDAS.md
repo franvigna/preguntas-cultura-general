@@ -65,3 +65,13 @@ Me pediste que no frenara a preguntar. Estas son las decisiones que tomé solo y
 - **Diferencia con Objetivos-VP:** acá se cargan **solo en modo lectura**. `fix.css` oculta la barra de edición y el botón "Editar", y la trivia está en la home del sitio (`CollabHome.aspx`). Si se cargara siempre, no podrías volver a editar ni publicar la página.
 - **Para editar la página:** abrila con `?Mode=Edit` al final de la URL (por ejemplo, `.../SitePages/CollabHome.aspx?Mode=Edit`).
 - La limpieza aplica a **toda la página** donde está el web part. Como es la home del sitio, quien entre a CircoStudia va a ver solo la trivia. Si no querés eso, conviene una página aparte (por ejemplo, `Trivia.aspx`).
+
+## Rediseño visual (v1.0.0.4)
+
+- La interfaz sale del diseño de Claude Design guardado en `design/CircoFest 2026 trivia app interface.html`, que es un HTML empaquetado. El CSS pasó tal cual a `Trivia.module.scss`, salvo las clases de la hoja de presentación: rótulos de pantalla, paleta y marcos de teléfono.
+- Regla 80/20: fondo blanco y grises. El verde `#A8CF45` y su escala de tonos (50 a 900) solo aparecen en acciones, estados activos, progreso y destacados.
+- Los emojis se reemplazaron por íconos SVG lineales (`Iconos.tsx`). Cada categoría tiene su ícono, mapeado por id.
+- La ruleta usa 4 tonos de verde alternados, así dos porciones vecinas nunca coinciden. Los colores de `content/categorias.json` ya no se usan en la UI (quedan en el contenido por si se vuelven a querer).
+- Las categorías agotadas se ven grises y rayadas. La leyenda "Disponible / Agotada" aparece solo cuando hay alguna agotada.
+- La adaptación a mobile usa container queries: responde al ancho de la columna del web part, no al de la ventana. En pantallas angostas se oculta la columna "Intentos".
+- El texto de "Elegir equipo" ya no habla de "recomendar la mejor formación", porque esa función se sacó.

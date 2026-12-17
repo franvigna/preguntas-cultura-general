@@ -1,6 +1,7 @@
 import * as React from 'react';
-import { etiquetaSegmento, pathSegmento, rotacionEn, segmentoBajoPuntero, type PlanGiro } from '../../../domain/ruleta-math';
+import { anchoSegmento, pathSegmento, rotacionEn, segmentoBajoPuntero, type PlanGiro } from '../../../domain/ruleta-math';
 import type { Categoria } from '../../../domain/types';
+import { trazoCategoria } from './Iconos';
 import styles from './Trivia.module.scss';
 
 export interface RuletaProps {
@@ -13,6 +14,13 @@ export interface RuletaProps {
   alGirar(): void;
   alTerminar(rotFinal: number): void;
 }
+
+/** Tonos de la escala verde de Circo, alternados para que dos porciones vecinas nunca coincidan. */
+const TONOS = ['#EAF4D3', '#C0DD78', '#A8CF45', '#D6EAA8'];
+const TINTA = '#33410F';
+const TINTA_AGOTADA = '#565E6C';
+const RADIO_TEXTO = 144;
+const RADIO_ICONO = 99;
 
 /** Corre el giro escribiendo el transform directo en el <g>, sin re-render por cuadro. */
 function useGiro(giro: PlanGiro | null, n: number, alTerminar: (rot: number) => void): {
@@ -50,52 +58,69 @@ function useGiro(giro: PlanGiro | null, n: number, alTerminar: (rot: number) => 
 export function Ruleta(props: RuletaProps): JSX.Element {
   const { categorias, disponibles, rot, giro, ganador, girando, alGirar, alTerminar } = props;
   const n = categorias.length;
+  const A = anchoSegmento(n);
   const { ref, tics } = useGiro(giro, n, alTerminar);
 
-  const alTeclear = (e: React.KeyboardEvent<SVGGElement>): void => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      e.stopPropagation();
-      if (!girando) alGirar();
-    }
-  };
-
-  // El ganador se dibuja al final para quedar encima.
-  const orden = categorias.map((_, i) => i).filter((i) => i !== ganador);
-  if (ganador !== null && ganador >= 0 && ganador < n) orden.push(ganador);
+  const nombres = categorias.map((c, i) => (disponibles.has(i) ? c.corto : `${c.corto} (agotada)`)).join(', ');
 
   return (
-    <div className={styles.ruedaBox}>
-      <svg key={tics} className={`${styles.puntero} ${tics > 0 ? styles.tic : ''}`} viewBox="0 0 34 44" aria-hidden="true">
-        <path d="M17 42 L3 8 Q17 -2 31 8 Z" fill="#111" stroke="#fff" strokeWidth="2" />
-        <circle cx="17" cy="11" r="4" fill="#C6F432" />
+    <div className={styles.wheelWrap}>
+      <svg key={tics} className={`${styles.pointer} ${tics > 0 ? styles.tic : ''}`} viewBox="0 0 34 36" aria-hidden="true">
+        <polygon points="2,2 32,2 17,34" fill={TINTA} stroke="#fff" strokeWidth="3" strokeLinejoin="round" />
       </svg>
-      <svg className={styles.rueda} viewBox="-10 -10 420 420" role="img" aria-label="Ruleta de categorías">
-        <circle cx="200" cy="200" r="199" fill="#111" />
+      <svg className={styles.wheel} viewBox="-10 -10 420 420" role="img" aria-label={`Ruleta de categorías: ${nombres}`}>
+        <defs>
+          <pattern id="trivia-rayado" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="8" stroke="#E2E5EA" strokeWidth="2.5" />
+          </pattern>
+        </defs>
+        <circle cx="200" cy="200" r="198" fill="#fff" stroke="#E5E7EB" strokeWidth="2" />
         <g ref={ref} transform={`rotate(${rot} 200 200)`}>
-          {orden.map((i) => {
-            const c = categorias[i];
-            const et = etiquetaSegmento(i, n);
-            const clases = [styles.seg, disponibles.has(i) ? '' : styles.completo, i === ganador ? styles.gana : '']
-              .filter(Boolean)
-              .join(' ');
+          {categorias.map((c, i) => {
+            const libre = disponibles.has(i);
+            const tinta = libre ? TINTA : TINTA_AGOTADA;
+            const d = pathSegmento(i, n);
             return (
-              <g key={c.id} className={clases}>
-                <path d={pathSegmento(i, n)} style={{ fill: c.color }} />
-                <text transform={et.transform} x={et.x} y={et.y} textAnchor={et.anchor}>
-                  {c.corto}
-                </text>
+              <g key={c.id}>
+                <path d={d} fill={libre ? TONOS[i % TONOS.length] : '#F1F3F5'} stroke="#fff" strokeWidth="2" />
+                {libre ? null : <path d={d} fill="url(#trivia-rayado)" />}
+                <g transform={`rotate(${i * A + A / 2} 200 200)`}>
+                  <g
+                    transform={`translate(${200 - 13.2} ${200 - RADIO_ICONO - 13.2}) scale(1.1)`}
+                    fill="none"
+                    stroke={tinta}
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d={trazoCategoria(c.id)} />
+                  </g>
+                  <text className={styles.wheelLabel} x="200" y={200 - RADIO_TEXTO} dy=".35em" textAnchor="middle" fill={tinta}>
+                    {c.corto}
+                  </text>
+                </g>
               </g>
             );
           })}
+          {ganador !== null && ganador >= 0 && ganador < n ? (
+            <path d={pathSegmento(ganador, n)} fill="none" stroke="#50661B" strokeWidth="3" strokeLinejoin="round" />
+          ) : null}
         </g>
-        <g className={styles.centro} role="button" tabIndex={0} aria-label="Girar la ruleta" onClick={girando ? undefined : alGirar} onKeyDown={alTeclear}>
-          <circle cx="200" cy="200" r="40" fill="#111" stroke="#C6F432" strokeWidth="4" />
-          <text x="200" y="206" textAnchor="middle">
-            {girando ? '…' : 'GIRAR'}
-          </text>
-        </g>
+        <circle cx="200" cy="200" r="56" fill="#fff" stroke="#E5E7EB" strokeWidth="2" />
       </svg>
+      <button
+        type="button"
+        className={styles.spinButton}
+        aria-label="Girar la ruleta"
+        disabled={girando}
+        onClick={alGirar}
+        onKeyDown={(e) => {
+          // El botón ya gira con Enter/espacio: que no lo repita el atajo global del juego.
+          if (e.key === 'Enter' || e.key === ' ') e.stopPropagation();
+        }}
+      >
+        {girando ? '…' : 'GIRAR'}
+      </button>
     </div>
   );
 }

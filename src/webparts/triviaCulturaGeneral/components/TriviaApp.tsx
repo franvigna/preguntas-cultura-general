@@ -50,7 +50,7 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
     try {
       setRegistros(await repo.listar());
     } catch (e) {
-      setError(`No se pudo leer el ranking de SharePoint (${e instanceof Error ? e.message : String(e)}).`);
+      setError(`No pudimos actualizar el ranking. Probá de nuevo en un momento. (${e instanceof Error ? e.message : String(e)})`);
     } finally {
       setCargando(false);
     }
@@ -151,7 +151,11 @@ export default function TriviaApp(props: TriviaAppProps): JSX.Element {
 
   return (
     <div className={styles.trivia}>
-      {aviso ? <p className={styles.aviso}>{aviso}</p> : null}
+      {aviso ? (
+        <p className={`${styles.notice} ${styles.avisoGlobal}`} role="alert">
+          <span className={styles.noticeText}>{aviso}</span>
+        </p>
+      ) : null}
       {contenido}
     </div>
   );
